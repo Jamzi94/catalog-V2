@@ -3,206 +3,293 @@
   "version": 1,
   "packages": [
     {
-      "titleId": "PPSA37001",
-      "title": "Is This Seat Taken?",
-      "version": "01.000",
+      "titleId": "PPSA20313",
+      "title": "Besiege",
+      "version": "01.000.002",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_2/Is_This_Seat_Taken.jpg",
-      "description": "Format: Backport\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
+      "posterUrl": "https://dlpsgame.com/wp-content/uploads/2026/10/2-rsw.jpg",
+      "description": "Format: PKG\nTags: PPSA20313, v01.000.002, EUR\nSize: 800 MB\nPassword: SuperPSX\nWorks on 9.xx and higher\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
-          "name": "[FIX FPKG BP 4.xx]",
-          "url": "https://link-vault.org/c/Wpk9JM2E#AkiraBox",
-          "group": "exFAT · Backport 4.xx",
-          "mirror": "Akia",
-          "fileName": "Is This Seat Taken? (v01.000) - BP 4.xx - PPSA37001 - FPKG"
+          "name": "[GAME PKG EUR]",
+          "url": "https://link-vault.org/c/uy2FHNZl",
+          "group": "Standard",
+          "version": "01.000.002",
+          "mirror": "Multihost",
+          "fileName": "[SuperPSX]-Besiege-PPSA20313-EUR-Game (v01.000.002)-PS5"
+        }
+      ],
+      "downloadSource": "https://phoenixdl.com",
+      "source": [
+        "PKG"
+      ],
+      "fileFormat": [
+        "unknown",
+        "PKG"
+      ],
+      "sizeBytes": 838860800,
+      "_enrichedAt": "2026-11-15T05:12:57.170754+00:00",
+      "_rawgMatched": false,
+      "formatLabel": "PKG"
+    },
+    {
+      "titleId": "PPSA13557",
+      "title": "VR Skater",
+      "version": "01.013",
+      "category": "game",
+      "posterUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2zh1.jpg",
+      "description": "Format: Folder · Backport 4.xx\nTags: PPSA13557, v1.013, 6.xx\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
+      "downloadLinks": [
+        {
+          "name": "[GAME Folder 16 Go EUR]",
+          "url": "https://vikingfile.com/f/QIylefoOGV",
+          "group": "Standard",
+          "version": "01.013",
+          "region": "EUR",
+          "editionId": "PPSA13557",
+          "fileName": "[DLPSGAME.COM]-PPSA13557-app0.rar",
+          "sizeBytes": 17201344020,
+          "mirror": "Viki"
         },
         {
-          "name": "[FIX exFAT Dump BP]",
-          "url": "https://link-vault.org/c/d-fRKM1c#DataNodes",
-          "group": "exFAT · Dump",
-          "mirror": "Data",
-          "fileName": "Is This Seat Taken? (v01.000) - BP 4.xx - PPSA37001 - Dump"
-        }
-      ],
-      "sizeBytes": 503316480,
-      "downloadSource": "https://phoenixdl.com",
-      "source": [
-        "Backport"
-      ],
-      "fileFormat": [
-        "Backport"
-      ],
-      "_enrichedAt": "2026-11-15T05:12:17.003918+00:00",
-      "_rawgMatched": false,
-      "formatLabel": "Backport"
-    },
-    {
-      "titleId": "PPSA19639",
-      "title": "Minecraft Preview",
-      "version": "01.024.000",
-      "category": "game",
-      "posterUrl": "https://dlpsgame.com/wp-content/uploads/2026/01/1-2.png",
-      "description": "Format: Backport 4.xx\nTags: PPSA19639, v1.024.000, 4.xx\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
-      "downloadLinks": [
-        {
-          "name": "[GAME BP 4.xx 644 Mo]",
-          "url": "https://www.mediafire.com/file/h3wewa4y7394hgm/PPSA19639-[DLPSGAME.COM].rar/file",
+          "name": "[#01 GAME Folder EUR]",
+          "url": "https://1fichier.com/?o1szuys3hoa1cytfvm5h",
           "group": "Standard",
-          "version": "01.024.000",
-          "fileName": "PPSA19639-[DLPSGAME.COM].rar",
-          "sizeBytes": 675463009,
-          "mirror": "Mediafire"
-        }
-      ],
-      "downloadSource": "https://phoenixdl.com",
-      "source": [
-        "Backport 4.xx"
-      ],
-      "fileFormat": [
-        "Backport 4.xx",
-        "RAR"
-      ],
-      "sizeBytes": 675463009,
-      "_enrichedAt": "2026-11-15T05:13:39.696312+00:00",
-      "_rawgMatched": false,
-      "metadata": {
-        "rawgSlug": "minecraft",
-        "rawgName": "Minecraft",
-        "rating": 4.44,
-        "metacritic": 83,
-        "released": "2009-05-10",
-        "genres": [
-          "Action",
-          "Arcade",
-          "Simulation",
-          "Indie",
-          "Massively Multiplayer"
-        ]
-      },
-      "_igdbEnrichedAt": "2026-07-01T05:58:20.035900+00:00",
-      "_igdbMatched": false,
-      "formatLabel": "Backport 4.xx"
-    },
-    {
-      "titleId": "PPSA05888",
-      "title": "The Talos Principle 2",
-      "version": "02.013.000",
-      "category": "game",
-      "posterUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6jbl.jpg",
-      "description": "Format: FPKG · Backport 4.xx\nTags: PPSA05888, v2.013, 4.xx, 7.xx\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
-      "downloadLinks": [
-        {
-          "name": "[GAME FPKG USA]",
-          "url": "https://1fichier.com/?zwqp3xcw49ercc8tvcvm",
-          "group": "Standard",
-          "version": "02.013.000",
-          "region": "USA",
+          "version": "01.013",
+          "region": "EUR",
+          "editionId": "PPSA13557",
           "mirror": "1File"
         },
         {
-          "name": "[GAME exFAT USA]",
-          "url": "https://vikingfile.com/f/tjI7YnjdDr",
-          "group": "exFAT",
-          "version": "02.013.000",
-          "region": "USA",
-          "mirror": "Viki"
-        },
-        {
-          "name": "[GAME exFAT USA]",
-          "url": "https://www.rootz.so/d/1qXWgy",
-          "group": "exFAT",
-          "version": "02.013.000",
-          "region": "USA",
+          "name": "[GAME Folder EUR]",
+          "url": "https://rootz.so/d/1pUjk8",
+          "group": "Standard",
+          "version": "01.013",
+          "region": "EUR",
+          "editionId": "PPSA13557",
+          "fileName": "[DLPSGAME.COM]-PPSA13557-app0.rar",
           "mirror": "Rootz"
         },
         {
-          "name": "[GAME FPKG 5 Go USA v02.013]",
-          "url": "https://vikingfile.com/f/d8AQL6M5Vq",
+          "name": "[GAME Folder 16 Go EUR]",
+          "url": "https://akirabox.com/jJD3VvV2l3a5/file",
           "group": "Standard",
-          "version": "02.013",
-          "region": "USA",
-          "mirror": "Viki",
-          "sizeBytes": 5035849154
+          "version": "01.013",
+          "region": "EUR",
+          "editionId": "PPSA13557",
+          "mirror": "Akia",
+          "fileName": "01.013 PPSA13557-[DLPSGAME.COM].rar",
+          "sizeBytes": 16804059545
         },
         {
-          "name": "[FIX BP 4.xx 57 Mo USA]",
-          "url": "https://www.mediafire.com/file/h7jh8wmtr71ntmd/[DLPSGAME.COM]-4xx[PPSA05888][02.013.000].zip/file",
+          "name": "[GAME Folder EUR]",
+          "url": "https://vikingfile.com/f/kkU5cmRpqK",
           "group": "Standard",
-          "version": "02.013.000",
-          "region": "USA",
-          "fileName": "[DLPSGAME.COM]-4xx[PPSA05888][02.013.000].zip",
-          "sizeBytes": 60178074,
+          "version": "01.013",
+          "region": "EUR",
+          "editionId": "PPSA13557",
+          "fileName": "01.013 PPSA13557-[DLPSGAME.COM].rar",
+          "mirror": "Viki"
+        },
+        {
+          "name": "[#02 GAME Folder EUR]",
+          "url": "https://1fichier.com/?6oqp38e2lm4jeayshtyu",
+          "group": "Standard",
+          "version": "01.013",
+          "region": "EUR",
+          "editionId": "PPSA13557",
+          "mirror": "1File"
+        },
+        {
+          "name": "[#03 GAME Folder EUR]",
+          "url": "https://1fichier.com/?tulmscys1kbd0hga4dok",
+          "group": "Standard",
+          "version": "01.013",
+          "region": "EUR",
+          "editionId": "PPSA13557",
+          "mirror": "1File"
+        },
+        {
+          "name": "[GAME Folder EUR]",
+          "url": "https://akirabox.com/l76mZDkKnzan/file",
+          "group": "Standard",
+          "version": "01.013",
+          "region": "EUR",
+          "editionId": "PPSA13557",
+          "mirror": "Akia"
+        },
+        {
+          "name": "[#04 GAME Folder EUR]",
+          "url": "https://1fichier.com/?7otzc0dxrgofe80904ir",
+          "group": "Standard",
+          "version": "01.013",
+          "region": "EUR",
+          "editionId": "PPSA13557",
+          "mirror": "1File"
+        },
+        {
+          "name": "[DLC Folder EUR]",
+          "url": "https://www.rootz.so/d/KSliy",
+          "group": "Standard",
+          "version": "01.013",
+          "region": "EUR",
+          "editionId": "PPSA13557",
+          "fileName": "VR.Skater.incl.DLC.VR2.PS5-DUPLEX.part1.rar",
+          "mirror": "Rootz"
+        },
+        {
+          "name": "[DLC Folder EUR]",
+          "url": "https://vikingfile.com/f/deUSxR3mUK",
+          "group": "Standard",
+          "version": "01.013",
+          "fileName": "VR.Skater.incl.DLC.VR2.PS5-DUPLEX.part1.rar",
+          "mirror": "Viki",
+          "region": "EUR",
+          "editionId": "PPSA13557"
+        },
+        {
+          "name": "[#01 FIX BP 69 Mo EUR]",
+          "url": "https://www.mediafire.com/file/avar230khrv02vq/4_XX+PPSA13557_–_EUR_v01_13_VR_Skater_backport__By_BADERLINK-[DLPSGAME.COM].zip/file",
+          "group": "Standard",
+          "version": "01.013",
+          "region": "EUR",
+          "editionId": "PPSA13557",
+          "fileName": "4_XX+PPSA13557_–_EUR_v01_13_VR_Skater_backport__By_BADERLINK-[DLPSGAME.COM].zip",
+          "sizeBytes": 72529570,
           "mirror": "Mediafire"
         },
         {
-          "name": "[FIX FPKG BP 57 Mo USA]",
-          "url": "https://akirabox.com/k0embVRoamVb/file",
+          "name": "[#01 FIX Folder BP 69 Mo EUR]",
+          "url": "https://vikingfile.com/f/1WCpvzYh0C",
           "group": "Standard",
-          "version": "02.013.000",
-          "region": "USA",
-          "mirror": "Akia",
-          "fileName": "[DLPSGAME.COM]-4xx[PPSA05888][02.013.000].zip",
-          "sizeBytes": 60177776
+          "version": "01.013",
+          "region": "EUR",
+          "editionId": "PPSA13557",
+          "fileName": "4_XX PPSA13557_–_EUR_v01_13_VR_Skater_backport__By_BADERLINK-[DLPSGAME.COM].zip",
+          "mirror": "Viki",
+          "sizeBytes": 72530001
         },
         {
-          "name": "[FIX FPKG BP 57 Mo USA]",
-          "url": "https://vikingfile.com/f/oquq8uMLJW",
+          "name": "[#01 FIX Folder BP EUR]",
+          "url": "https://www.rootz.so/d/2AAPVA",
           "group": "Standard",
-          "version": "02.013.000",
-          "region": "USA",
-          "fileName": "[DLPSGAME.COM]-4xx[PPSA05888][02.013.000].zip",
-          "sizeBytes": 60177776,
-          "mirror": "Viki"
-        },
-        {
-          "name": "[FIX FPKG BP USA]",
-          "url": "https://rootz.so/d/1MKdFY",
-          "group": "Standard",
-          "version": "02.013.000",
-          "region": "USA",
-          "fileName": "[DLPSGAME.COM]-4xx[PPSA05888][02.013.000].zip",
+          "version": "01.013",
+          "region": "EUR",
+          "editionId": "PPSA13557",
+          "fileName": "4_XX PPSA13557_–_EUR_v01_13_VR_Skater_backport__By_BADERLINK-[DLPSGAME.COM].zip",
           "mirror": "Rootz"
         },
         {
-          "name": "[FIX FPKG BP 13 Mo USA v02.013]",
-          "url": "https://akirabox.com/N2p3DqRRpzMa/file",
+          "name": "[#02 FIX BP 69 Mo EUR]",
+          "url": "https://www.mediafire.com/file/lx86n21akui73gv/5_XX+PPSA13557_–_EUR_v01_13_VR_Skater_backport__By_BADERLINK-[DLPSGAME.COM].zip/file",
           "group": "Standard",
-          "version": "02.013",
-          "region": "USA",
-          "mirror": "Akia",
-          "fileName": "PPSA15731_The_Walking_Dead_Destinies_V1_004_Backport_6_XX_By_BADERLINK.rar",
-          "sizeBytes": 13704888
+          "version": "01.013",
+          "region": "EUR",
+          "editionId": "PPSA13557",
+          "fileName": "5_XX+PPSA13557_–_EUR_v01_13_VR_Skater_backport__By_BADERLINK-[DLPSGAME.COM].zip",
+          "sizeBytes": 72529567,
+          "mirror": "Mediafire"
+        },
+        {
+          "name": "[#02 FIX Folder BP 69 Mo EUR]",
+          "url": "https://vikingfile.com/f/cXQTuIedcX",
+          "group": "Standard",
+          "version": "01.013",
+          "region": "EUR",
+          "editionId": "PPSA13557",
+          "fileName": "5_XX PPSA13557_–_EUR_v01_13_VR_Skater_backport__By_BADERLINK-[DLPSGAME.COM].zip",
+          "mirror": "Viki",
+          "sizeBytes": 72530001
+        },
+        {
+          "name": "[#02 FIX Folder BP EUR]",
+          "url": "https://www.rootz.so/d/tSJwO",
+          "group": "Standard",
+          "version": "01.013",
+          "region": "EUR",
+          "editionId": "PPSA13557",
+          "fileName": "5_XX PPSA13557_–_EUR_v01_13_VR_Skater_backport__By_BADERLINK-[DLPSGAME.COM].zip",
+          "mirror": "Rootz"
         }
       ],
       "downloadSource": "https://phoenixdl.com",
       "source": [
-        "FPKG · Backport 4.xx"
+        "Folder · Backport 4.xx"
       ],
       "fileFormat": [
-        "FPKG",
+        "Folder",
         "ZIP",
         "Backport 4.xx",
-        "RAR"
+        "Backport 5.xx"
       ],
-      "sizeBytes": 60178074,
-      "_enrichedAt": "2026-10-29T05:11:51.305337+00:00",
+      "sizeBytes": 72529570,
+      "_enrichedAt": "2026-11-15T05:14:26.919733+00:00",
+      "_rawgMatched": false,
+      "metadata": {
+        "rawgSlug": "vr-skater",
+        "rawgName": "VR Skater",
+        "rating": 0.0,
+        "metacritic": null,
+        "released": "2021-04-30",
+        "genres": [
+          "Racing",
+          "Action",
+          "Simulation",
+          "Sports",
+          "Indie"
+        ]
+      },
+      "_igdbEnrichedAt": "2026-06-28T21:57:34.573331+00:00",
+      "_igdbMatched": true,
+      "formatLabel": "Folder · Backport 4.xx"
+    },
+    {
+      "titleId": "PPSA03463",
+      "title": "Mighty Goose",
+      "version": "02.000",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Mighty_Goose.avif",
+      "description": "Format: exFAT\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
+      "downloadLinks": [
+        {
+          "name": "[GAME exFAT Dump]",
+          "url": "https://link-vault.org/c/6R3ukoS6#DataNodes",
+          "group": "exFAT · Dump",
+          "mirror": "Data",
+          "fileName": "Mighty Goose (v02.000.001) - PPSA03463 - Dump"
+        },
+        {
+          "name": "[GAME FPKG]",
+          "url": "https://link-vault.org/c/S6SQRRMK#AkiraBox",
+          "group": "exFAT",
+          "mirror": "Akia",
+          "fileName": "Mighty Goose (v02.000.001) - PPSA03463 - FPKG"
+        }
+      ],
+      "sizeBytes": 234881024,
+      "downloadSource": "https://phoenixdl.com",
+      "source": [
+        "exFAT"
+      ],
+      "fileFormat": [
+        "exFAT"
+      ],
+      "_enrichedAt": "2026-11-19T05:12:27.377068+00:00",
       "_rawgMatched": true,
       "metadata": {
-        "rawgSlug": "talos-principle-2",
-        "rawgName": "The Talos Principle 2",
-        "rating": 4.31,
-        "metacritic": null,
-        "released": "2023-11-01",
+        "rawgSlug": "mighty-goose",
+        "rawgName": "Mighty Goose",
+        "rating": 3.86,
+        "metacritic": 72,
+        "released": "2021-06-05",
         "genres": [
-          "Adventure",
+          "Platformer",
+          "Indie",
           "Action"
         ],
-        "rawgBackground": "https://media.rawg.io/media/games/4e4/4e42fc297c028630262a4abcc7769576.jpg"
+        "rawgBackground": "https://media.rawg.io/media/screenshots/b76/b761b37e518d4578f1abffc7587e25bd.jpg"
       },
-      "_igdbEnrichedAt": "2026-06-28T21:57:17.452890+00:00",
-      "_igdbMatched": true,
-      "formatLabel": "FPKG · Backport 4.xx"
+      "formatLabel": "exFAT"
     }
   ]
 }
