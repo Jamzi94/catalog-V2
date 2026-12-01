@@ -3,36 +3,6 @@
   "version": 1,
   "packages": [
     {
-      "titleId": "PPSA20313",
-      "title": "Besiege",
-      "version": "01.000.002",
-      "category": "game",
-      "posterUrl": "https://dlpsgame.com/wp-content/uploads/2026/10/2-rsw.jpg",
-      "description": "Format: PKG\nTags: PPSA20313, v01.000.002, EUR\nSize: 800 MB\nPassword: SuperPSX\nWorks on 9.xx and higher\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
-      "downloadLinks": [
-        {
-          "name": "[GAME PKG EUR]",
-          "url": "https://link-vault.org/c/uy2FHNZl",
-          "group": "Standard",
-          "version": "01.000.002",
-          "mirror": "Multihost",
-          "fileName": "[SuperPSX]-Besiege-PPSA20313-EUR-Game (v01.000.002)-PS5"
-        }
-      ],
-      "downloadSource": "https://phoenixdl.com",
-      "source": [
-        "PKG"
-      ],
-      "fileFormat": [
-        "unknown",
-        "PKG"
-      ],
-      "sizeBytes": 838860800,
-      "_enrichedAt": "2026-11-15T05:12:57.170754+00:00",
-      "_rawgMatched": false,
-      "formatLabel": "PKG"
-    },
-    {
       "titleId": "PPSA13557",
       "title": "VR Skater",
       "version": "01.013",
@@ -101,6 +71,15 @@
           "mirror": "1File"
         },
         {
+          "name": "[#01 GAME Folder EUR]",
+          "url": "https://akirabox.com/rk9zKlOVZG0l/file",
+          "group": "Standard",
+          "version": "01.013",
+          "region": "EUR",
+          "editionId": "PPSA13557",
+          "mirror": "Akia"
+        },
+        {
           "name": "[#03 GAME Folder EUR]",
           "url": "https://1fichier.com/?tulmscys1kbd0hga4dok",
           "group": "Standard",
@@ -110,7 +89,7 @@
           "mirror": "1File"
         },
         {
-          "name": "[GAME Folder EUR]",
+          "name": "[#02 GAME Folder EUR]",
           "url": "https://akirabox.com/l76mZDkKnzan/file",
           "group": "Standard",
           "version": "01.013",
@@ -244,52 +223,165 @@
       "formatLabel": "Folder · Backport 4.xx"
     },
     {
-      "titleId": "PPSA03463",
-      "title": "Mighty Goose",
-      "version": "02.000",
+      "titleId": "PPSA28061",
+      "title": "Earthion",
+      "version": "01.006",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Mighty_Goose.avif",
-      "description": "Format: exFAT\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
+      "posterUrl": "https://dlpsgame.com/wp-content/uploads/2026/07/1-edr.jpg",
+      "description": "Format: exFAT · PKG · Backport 4.xx\nTags: PPSA28061, v1.006, 4.xx, USA\nSize: 178 MB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
-          "name": "[GAME exFAT Dump]",
-          "url": "https://link-vault.org/c/6R3ukoS6#DataNodes",
-          "group": "exFAT · Dump",
-          "mirror": "Data",
-          "fileName": "Mighty Goose (v02.000.001) - PPSA03463 - Dump"
+          "name": "[GAME exFAT BP 4.xx 178 Mo]",
+          "url": "https://akirabox.com/k0emb0ovVzVb/file",
+          "group": "exFAT · Backport 4.xx",
+          "fileName": "PPSA28061.exfat",
+          "sizeBytes": 186646528,
+          "mirror": "Akia"
         },
         {
-          "name": "[GAME FPKG]",
-          "url": "https://link-vault.org/c/S6SQRRMK#AkiraBox",
-          "group": "exFAT",
-          "mirror": "Akia",
-          "fileName": "Mighty Goose (v02.000.001) - PPSA03463 - FPKG"
+          "name": "[GAME exFAT BP 4.xx 178 Mo]",
+          "url": "https://vikingfile.com/f/NXXho74hTF",
+          "group": "exFAT · Backport 4.xx",
+          "fileName": "PPSA28061.exfat",
+          "sizeBytes": 186646528,
+          "mirror": "Viki"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx 178 Mo]",
+          "url": "https://datanodes.to/5rvtggswn0qf",
+          "group": "exFAT · Backport 4.xx",
+          "fileName": "PPSA28061.exfat",
+          "sizeBytes": 186646528,
+          "mirror": "Data"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx 178 Mo]",
+          "url": "https://filekeeper.net/lctcilx7jhep",
+          "group": "exFAT · Backport 4.xx",
+          "fileName": "PPSA28061.exfat",
+          "sizeBytes": 186646528,
+          "mirror": "Filek"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx]",
+          "url": "https://datavaults.co/r3n53caidedg",
+          "group": "exFAT · Backport 4.xx",
+          "fileName": "PPSA28061 exfat",
+          "mirror": "Vault"
+        },
+        {
+          "name": "[GAME PKG USA]",
+          "url": "https://vikingfile.com/f/KnFrFTDz8h",
+          "group": "Standard",
+          "version": "01.006",
+          "fileName": "[SuperPSX]-Earthion-PPSA28061-USA-Game (v01.006)-PS5.rar",
+          "mirror": "Viki"
+        },
+        {
+          "name": "[#01 GAME PKG USA]",
+          "url": "https://www.rootz.so/d/Sw1Kq",
+          "group": "Standard",
+          "version": "01.006",
+          "fileName": "[SuperPSX]-Earthion-PPSA28061-USA-Game (v01.006)-PS5.rar",
+          "mirror": "Rootz"
+        },
+        {
+          "name": "[GAME PKG]",
+          "url": "https://1fichier.com/?bly1tpz6cewe0g7hdc9w&af=4186346",
+          "group": "Standard",
+          "version": "01.006",
+          "mirror": "1File"
+        },
+        {
+          "name": "[#02 GAME PKG USA]",
+          "url": "https://www.rootz.so/d/ma704",
+          "group": "Standard",
+          "version": "01.006",
+          "region": "USA",
+          "editionId": "PPSA28061",
+          "fileName": "[DLPSGAME.COM]-PPSA28061.rar",
+          "mirror": "Rootz"
         }
       ],
-      "sizeBytes": 234881024,
       "downloadSource": "https://phoenixdl.com",
       "source": [
-        "exFAT"
+        "exFAT · PKG · Backport 4.xx"
       ],
       "fileFormat": [
+        "exFAT",
+        "Backport 4.xx",
+        "Backport",
+        "PKG"
+      ],
+      "sizeBytes": 186646528,
+      "_enrichedAt": "2026-12-01T05:25:19.777684+00:00",
+      "_rawgMatched": false,
+      "formatLabel": "exFAT · PKG · Backport 4.xx"
+    },
+    {
+      "titleId": "PPSA22779",
+      "title": "Shogun Showdown",
+      "version": "01.004.000",
+      "category": "game",
+      "posterUrl": "https://dlpsgame.com/wp-content/uploads/2026/10/10-vnf.jpg",
+      "description": "Format: FPKG · exFAT · Backport 4.xx\nTags: PPSA22779, v01.004.000, USA\nSize: 500 MB\nPassword: SuperPSX\nDUMP – Works on 4.xx and higherPS5 FPKG only works on 11.60 or below, use EXFAT if you are above\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
+      "downloadLinks": [
+        {
+          "name": "[GAME exFAT USA]",
+          "url": "https://link-vault.org/c/FQ9-5lUz",
+          "group": "exFAT",
+          "version": "01.004.000",
+          "mirror": "Multihost",
+          "fileName": "[SuperPSX]-PPSA22779-USA-(EXFAT)-PS5"
+        },
+        {
+          "name": "[FIX exFAT Dump BP]",
+          "url": "https://link-vault.org/c/XU-githI#DataNodes",
+          "group": "exFAT · Dump",
+          "mirror": "Data",
+          "fileName": "Shogun Showdown (v01.004) – BP 4.xx – PPSA22779 - Dump"
+        },
+        {
+          "name": "[FIX FPKG BP 4.xx]",
+          "url": "https://link-vault.org/c/OzAfPsnw#AkiraBox",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Akia",
+          "fileName": "Shogun Showdown (v01.004) – BP 4.xx – PPSA22779 - FPKG"
+        },
+        {
+          "name": "[#01 FIX BP USA]",
+          "url": "https://link-vault.org/c/Ykr4KxnR",
+          "group": "Backport",
+          "version": "01.004.000",
+          "mirror": "Multihost",
+          "fileName": "[SuperPSX]-Shogun.Showdown-PPSA22779-USA-Game (v01.004.000) (Backport 4.xx+)-PS5"
+        },
+        {
+          "name": "[#02 FIX BP USA]",
+          "url": "https://link-vault.org/c/ewBRLtm9",
+          "group": "Backport",
+          "version": "01.004.000",
+          "mirror": "Multihost",
+          "fileName": "[SuperPSX]-Shogun.Showdown-PPSA22779-USA-Game (v01.004.000) (Backport 4.xx+)-(FPKG)-PS5"
+        }
+      ],
+      "downloadSource": "https://phoenixdl.com",
+      "source": [
+        "FPKG · exFAT · Backport 4.xx"
+      ],
+      "fileFormat": [
+        "FPKG",
+        "Folder",
+        "PKG",
+        "APR-EMU",
+        "Backport 4.xx",
+        "Backport",
         "exFAT"
       ],
-      "_enrichedAt": "2026-11-19T05:12:27.377068+00:00",
-      "_rawgMatched": true,
-      "metadata": {
-        "rawgSlug": "mighty-goose",
-        "rawgName": "Mighty Goose",
-        "rating": 3.86,
-        "metacritic": 72,
-        "released": "2021-06-05",
-        "genres": [
-          "Platformer",
-          "Indie",
-          "Action"
-        ],
-        "rawgBackground": "https://media.rawg.io/media/screenshots/b76/b761b37e518d4578f1abffc7587e25bd.jpg"
-      },
-      "formatLabel": "exFAT"
+      "sizeBytes": 549453824,
+      "_enrichedAt": "2026-12-01T05:26:24.120216+00:00",
+      "_rawgMatched": false,
+      "formatLabel": "FPKG · exFAT · Backport 4.xx"
     }
   ]
 }
