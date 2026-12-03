@@ -3,385 +3,301 @@
   "version": 1,
   "packages": [
     {
-      "titleId": "PPSA13557",
-      "title": "VR Skater",
-      "version": "01.013",
+      "titleId": "PPSA22520",
+      "title": "Animal Well",
+      "version": "01.000.011",
       "category": "game",
-      "posterUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2zh1.jpg",
-      "description": "Format: Folder · Backport 4.xx\nTags: PPSA13557, v1.013, 6.xx\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_2/Animal_Well.avif",
+      "description": "Format: exFAT · PKG · Backport\nTags: PPSA22520, v1.000.011, 4.xx, JPN\nSize: 214 MB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
-          "name": "[GAME Folder 16 Go EUR]",
-          "url": "https://vikingfile.com/f/QIylefoOGV",
-          "group": "Standard",
-          "version": "01.013",
-          "region": "EUR",
-          "editionId": "PPSA13557",
-          "fileName": "[DLPSGAME.COM]-PPSA13557-app0.rar",
-          "sizeBytes": 17201344020,
-          "mirror": "Viki"
-        },
-        {
-          "name": "[#01 GAME Folder EUR]",
-          "url": "https://1fichier.com/?o1szuys3hoa1cytfvm5h",
-          "group": "Standard",
-          "version": "01.013",
-          "region": "EUR",
-          "editionId": "PPSA13557",
-          "mirror": "1File"
-        },
-        {
-          "name": "[GAME Folder EUR]",
-          "url": "https://rootz.so/d/1pUjk8",
-          "group": "Standard",
-          "version": "01.013",
-          "region": "EUR",
-          "editionId": "PPSA13557",
-          "fileName": "[DLPSGAME.COM]-PPSA13557-app0.rar",
-          "mirror": "Rootz"
-        },
-        {
-          "name": "[GAME Folder 16 Go EUR]",
-          "url": "https://akirabox.com/jJD3VvV2l3a5/file",
-          "group": "Standard",
-          "version": "01.013",
-          "region": "EUR",
-          "editionId": "PPSA13557",
-          "mirror": "Akia",
-          "fileName": "01.013 PPSA13557-[DLPSGAME.COM].rar",
-          "sizeBytes": 16804059545
-        },
-        {
-          "name": "[GAME Folder EUR]",
-          "url": "https://vikingfile.com/f/kkU5cmRpqK",
-          "group": "Standard",
-          "version": "01.013",
-          "region": "EUR",
-          "editionId": "PPSA13557",
-          "fileName": "01.013 PPSA13557-[DLPSGAME.COM].rar",
-          "mirror": "Viki"
-        },
-        {
-          "name": "[#02 GAME Folder EUR]",
-          "url": "https://1fichier.com/?6oqp38e2lm4jeayshtyu",
-          "group": "Standard",
-          "version": "01.013",
-          "region": "EUR",
-          "editionId": "PPSA13557",
-          "mirror": "1File"
-        },
-        {
-          "name": "[#01 GAME Folder EUR]",
-          "url": "https://akirabox.com/rk9zKlOVZG0l/file",
-          "group": "Standard",
-          "version": "01.013",
-          "region": "EUR",
-          "editionId": "PPSA13557",
+          "name": "[GAME exFAT BP 4.xx 214 Mo]",
+          "url": "https://akirabox.com/ex5z25ZMD3Kq/file",
+          "group": "exFAT · Backport 4.xx",
+          "fileName": "PPSA22520.exfat",
+          "sizeBytes": 224395264,
           "mirror": "Akia"
         },
         {
-          "name": "[#03 GAME Folder EUR]",
-          "url": "https://1fichier.com/?tulmscys1kbd0hga4dok",
-          "group": "Standard",
-          "version": "01.013",
-          "region": "EUR",
-          "editionId": "PPSA13557",
-          "mirror": "1File"
-        },
-        {
-          "name": "[#02 GAME Folder EUR]",
-          "url": "https://akirabox.com/l76mZDkKnzan/file",
-          "group": "Standard",
-          "version": "01.013",
-          "region": "EUR",
-          "editionId": "PPSA13557",
-          "mirror": "Akia"
-        },
-        {
-          "name": "[#04 GAME Folder EUR]",
-          "url": "https://1fichier.com/?7otzc0dxrgofe80904ir",
-          "group": "Standard",
-          "version": "01.013",
-          "region": "EUR",
-          "editionId": "PPSA13557",
-          "mirror": "1File"
-        },
-        {
-          "name": "[DLC Folder EUR]",
-          "url": "https://www.rootz.so/d/KSliy",
-          "group": "Standard",
-          "version": "01.013",
-          "region": "EUR",
-          "editionId": "PPSA13557",
-          "fileName": "VR.Skater.incl.DLC.VR2.PS5-DUPLEX.part1.rar",
-          "mirror": "Rootz"
-        },
-        {
-          "name": "[DLC Folder EUR]",
-          "url": "https://vikingfile.com/f/deUSxR3mUK",
-          "group": "Standard",
-          "version": "01.013",
-          "fileName": "VR.Skater.incl.DLC.VR2.PS5-DUPLEX.part1.rar",
-          "mirror": "Viki",
-          "region": "EUR",
-          "editionId": "PPSA13557"
-        },
-        {
-          "name": "[#01 FIX BP 69 Mo EUR]",
-          "url": "https://www.mediafire.com/file/avar230khrv02vq/4_XX+PPSA13557_–_EUR_v01_13_VR_Skater_backport__By_BADERLINK-[DLPSGAME.COM].zip/file",
-          "group": "Standard",
-          "version": "01.013",
-          "region": "EUR",
-          "editionId": "PPSA13557",
-          "fileName": "4_XX+PPSA13557_–_EUR_v01_13_VR_Skater_backport__By_BADERLINK-[DLPSGAME.COM].zip",
-          "sizeBytes": 72529570,
-          "mirror": "Mediafire"
-        },
-        {
-          "name": "[#01 FIX Folder BP 69 Mo EUR]",
-          "url": "https://vikingfile.com/f/1WCpvzYh0C",
-          "group": "Standard",
-          "version": "01.013",
-          "region": "EUR",
-          "editionId": "PPSA13557",
-          "fileName": "4_XX PPSA13557_–_EUR_v01_13_VR_Skater_backport__By_BADERLINK-[DLPSGAME.COM].zip",
-          "mirror": "Viki",
-          "sizeBytes": 72530001
-        },
-        {
-          "name": "[#01 FIX Folder BP EUR]",
-          "url": "https://www.rootz.so/d/2AAPVA",
-          "group": "Standard",
-          "version": "01.013",
-          "region": "EUR",
-          "editionId": "PPSA13557",
-          "fileName": "4_XX PPSA13557_–_EUR_v01_13_VR_Skater_backport__By_BADERLINK-[DLPSGAME.COM].zip",
-          "mirror": "Rootz"
-        },
-        {
-          "name": "[#02 FIX BP 69 Mo EUR]",
-          "url": "https://www.mediafire.com/file/lx86n21akui73gv/5_XX+PPSA13557_–_EUR_v01_13_VR_Skater_backport__By_BADERLINK-[DLPSGAME.COM].zip/file",
-          "group": "Standard",
-          "version": "01.013",
-          "region": "EUR",
-          "editionId": "PPSA13557",
-          "fileName": "5_XX+PPSA13557_–_EUR_v01_13_VR_Skater_backport__By_BADERLINK-[DLPSGAME.COM].zip",
-          "sizeBytes": 72529567,
-          "mirror": "Mediafire"
-        },
-        {
-          "name": "[#02 FIX Folder BP 69 Mo EUR]",
-          "url": "https://vikingfile.com/f/cXQTuIedcX",
-          "group": "Standard",
-          "version": "01.013",
-          "region": "EUR",
-          "editionId": "PPSA13557",
-          "fileName": "5_XX PPSA13557_–_EUR_v01_13_VR_Skater_backport__By_BADERLINK-[DLPSGAME.COM].zip",
-          "mirror": "Viki",
-          "sizeBytes": 72530001
-        },
-        {
-          "name": "[#02 FIX Folder BP EUR]",
-          "url": "https://www.rootz.so/d/tSJwO",
-          "group": "Standard",
-          "version": "01.013",
-          "region": "EUR",
-          "editionId": "PPSA13557",
-          "fileName": "5_XX PPSA13557_–_EUR_v01_13_VR_Skater_backport__By_BADERLINK-[DLPSGAME.COM].zip",
-          "mirror": "Rootz"
-        }
-      ],
-      "downloadSource": "https://phoenixdl.com",
-      "source": [
-        "Folder · Backport 4.xx"
-      ],
-      "fileFormat": [
-        "Folder",
-        "ZIP",
-        "Backport 4.xx",
-        "Backport 5.xx"
-      ],
-      "sizeBytes": 72529570,
-      "_enrichedAt": "2026-11-15T05:14:26.919733+00:00",
-      "_rawgMatched": false,
-      "metadata": {
-        "rawgSlug": "vr-skater",
-        "rawgName": "VR Skater",
-        "rating": 0.0,
-        "metacritic": null,
-        "released": "2021-04-30",
-        "genres": [
-          "Racing",
-          "Action",
-          "Simulation",
-          "Sports",
-          "Indie"
-        ]
-      },
-      "_igdbEnrichedAt": "2026-06-28T21:57:34.573331+00:00",
-      "_igdbMatched": true,
-      "formatLabel": "Folder · Backport 4.xx"
-    },
-    {
-      "titleId": "PPSA28061",
-      "title": "Earthion",
-      "version": "01.006",
-      "category": "game",
-      "posterUrl": "https://dlpsgame.com/wp-content/uploads/2026/07/1-edr.jpg",
-      "description": "Format: exFAT · PKG · Backport 4.xx\nTags: PPSA28061, v1.006, 4.xx, USA\nSize: 178 MB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
-      "downloadLinks": [
-        {
-          "name": "[GAME exFAT BP 4.xx 178 Mo]",
-          "url": "https://akirabox.com/k0emb0ovVzVb/file",
+          "name": "[GAME exFAT BP 4.xx 214 Mo]",
+          "url": "https://vikingfile.com/f/43eZLaAaei",
           "group": "exFAT · Backport 4.xx",
-          "fileName": "PPSA28061.exfat",
-          "sizeBytes": 186646528,
-          "mirror": "Akia"
-        },
-        {
-          "name": "[GAME exFAT BP 4.xx 178 Mo]",
-          "url": "https://vikingfile.com/f/NXXho74hTF",
-          "group": "exFAT · Backport 4.xx",
-          "fileName": "PPSA28061.exfat",
-          "sizeBytes": 186646528,
+          "fileName": "PPSA22520.exfat",
+          "sizeBytes": 224395264,
           "mirror": "Viki"
         },
         {
-          "name": "[GAME exFAT BP 4.xx 178 Mo]",
-          "url": "https://datanodes.to/5rvtggswn0qf",
+          "name": "[GAME exFAT BP 4.xx 214 Mo]",
+          "url": "https://datanodes.to/8qybxaww5f53",
           "group": "exFAT · Backport 4.xx",
-          "fileName": "PPSA28061.exfat",
-          "sizeBytes": 186646528,
+          "fileName": "PPSA22520.exfat",
+          "sizeBytes": 224395264,
           "mirror": "Data"
         },
         {
-          "name": "[GAME exFAT BP 4.xx 178 Mo]",
-          "url": "https://filekeeper.net/lctcilx7jhep",
+          "name": "[GAME exFAT BP 4.xx 214 Mo]",
+          "url": "https://filekeeper.net/gjpncrvj6jvt",
           "group": "exFAT · Backport 4.xx",
-          "fileName": "PPSA28061.exfat",
-          "sizeBytes": 186646528,
+          "fileName": "PPSA22520.exfat",
+          "sizeBytes": 224395264,
           "mirror": "Filek"
         },
         {
           "name": "[GAME exFAT BP 4.xx]",
-          "url": "https://datavaults.co/r3n53caidedg",
+          "url": "https://datavaults.co/nc0l0xojv5vj",
           "group": "exFAT · Backport 4.xx",
-          "fileName": "PPSA28061 exfat",
+          "fileName": "PPSA22520 exfat",
           "mirror": "Vault"
         },
         {
-          "name": "[GAME PKG USA]",
-          "url": "https://vikingfile.com/f/KnFrFTDz8h",
+          "name": "[GAME PKG APR-EMU JPN]",
+          "url": "https://vikingfile.com/f/uAHfeN39mn",
           "group": "Standard",
-          "version": "01.006",
-          "fileName": "[SuperPSX]-Earthion-PPSA28061-USA-Game (v01.006)-PS5.rar",
+          "version": "01.000.011",
+          "fileName": "[SuperPSX]-Animal.Well-PPSA22520-JPN-Game (v01.000.011)-PS5.rar",
           "mirror": "Viki"
         },
         {
-          "name": "[#01 GAME PKG USA]",
-          "url": "https://www.rootz.so/d/Sw1Kq",
+          "name": "[GAME PKG APR-EMU JPN]",
+          "url": "https://www.rootz.so/d/1pYZlI",
           "group": "Standard",
-          "version": "01.006",
-          "fileName": "[SuperPSX]-Earthion-PPSA28061-USA-Game (v01.006)-PS5.rar",
+          "version": "01.000.011",
+          "region": "JPN",
+          "editionId": "PPSA22520",
+          "fileName": "[DLPSGAME.COM]-01.000.011 PPSA22520.rar",
           "mirror": "Rootz"
         },
         {
-          "name": "[GAME PKG]",
-          "url": "https://1fichier.com/?bly1tpz6cewe0g7hdc9w&af=4186346",
+          "name": "[FIX PKG APR-EMU 99 Mo JPN]",
+          "url": "https://1fichier.com/?gjo6ih3qljohps27y0v9&af=4186346",
           "group": "Standard",
-          "version": "01.006",
+          "version": "01.000.011",
+          "fileName": "[SuperPSX]-Animal.Well-PPSA22520-JPN-Game (v01.000.011)-PS5.rar",
+          "sizeBytes": 103934853,
+          "mirror": "1File"
+        }
+      ],
+      "sizeBytes": 224395264,
+      "downloadSource": "https://phoenixdl.com",
+      "source": [
+        "exFAT · PKG · Backport"
+      ],
+      "fileFormat": [
+        "Backport",
+        "exFAT",
+        "APR-EMU",
+        "Backport 4.xx",
+        "PKG"
+      ],
+      "_enrichedAt": "2026-11-19T05:12:28.338900+00:00",
+      "_rawgMatched": true,
+      "metadata": {
+        "rawgSlug": "animal-well",
+        "rawgName": "Animal Well",
+        "rating": 4.24,
+        "metacritic": null,
+        "released": "2024-05-09",
+        "genres": [
+          "Indie",
+          "Adventure",
+          "Action"
+        ],
+        "rawgBackground": "https://media.rawg.io/media/games/f0a/f0ae5322f985cda91e871adcfcb91f6f.jpg"
+      },
+      "formatLabel": "exFAT · PKG · Backport"
+    },
+    {
+      "titleId": "PPSA06699",
+      "title": "Everybodys Golf 2",
+      "version": "01.000.004",
+      "category": "game",
+      "posterUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9qpn.jpg",
+      "description": "Format: exFAT · Backport\nTags: PPSA06699, v1.004, 4.xx, USA\nSize: 751 MB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
+      "downloadLinks": [
+        {
+          "name": "[GAME exFAT BP 4.xx 751 Mo]",
+          "url": "https://akirabox.com/QN9mEq687m6d/file",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Akia",
+          "fileName": "PPSA06699.exfat",
+          "sizeBytes": 787480576
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx 751 Mo]",
+          "url": "https://vikingfile.com/f/VQhBzhgvuh",
+          "group": "exFAT · Backport 4.xx",
+          "fileName": "PPSA06699.exfat",
+          "sizeBytes": 787480576,
+          "mirror": "Viki"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx 751 Mo]",
+          "url": "https://datanodes.to/lpmkq80yag3j",
+          "group": "exFAT · Backport 4.xx",
+          "fileName": "PPSA06699.exfat",
+          "sizeBytes": 787480576,
+          "mirror": "Data"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx 751 Mo]",
+          "url": "https://filekeeper.net/cjyih8c56n51",
+          "group": "exFAT · Backport 4.xx",
+          "fileName": "PPSA06699.exfat",
+          "sizeBytes": 787480576,
+          "mirror": "Filek"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx]",
+          "url": "https://datavaults.co/vncxbzln1i6p",
+          "group": "exFAT · Backport 4.xx",
+          "fileName": "PPSA06699 exfat",
+          "mirror": "Vault"
+        },
+        {
+          "name": "[GAME exFAT BP]",
+          "url": "https://1fichier.com/?72pge2ro1228cx6nz2s0",
+          "version": "01.000.004",
           "mirror": "1File"
         },
         {
-          "name": "[#02 GAME PKG USA]",
-          "url": "https://www.rootz.so/d/ma704",
+          "name": "[FIX exFAT BP 324 Mo USA v1.004]",
+          "url": "https://www.mediafire.com/file/nyrtwfi3hjn9q0c/[DLPSGAME.COM]-PPSA06699-app0.rar/file",
           "group": "Standard",
-          "version": "01.006",
+          "version": "01.004",
           "region": "USA",
-          "editionId": "PPSA28061",
-          "fileName": "[DLPSGAME.COM]-PPSA28061.rar",
+          "editionId": "PPSA06699",
+          "fileName": "[DLPSGAME.COM]-PPSA06699-app0.rar",
+          "sizeBytes": 340148578,
+          "mirror": "Mediafire"
+        },
+        {
+          "name": "[FIX BP 4.xx 3 Mo]",
+          "url": "https://www.mediafire.com/file/xzea5twwwkselo1/[DLPSGAME.COM]-PPSA06699+Backport+4.xx+By+baderlink.zip/file",
+          "version": "01.000.004",
+          "fileName": "[DLPSGAME.COM]-PPSA06699+Backport+4.xx+By+baderlink.zip",
+          "sizeBytes": 2926760,
+          "mirror": "Mediafire"
+        },
+        {
+          "name": "[FIX exFAT BP 3 Mo]",
+          "url": "https://vikingfile.com/f/wElHmJaIcp",
+          "version": "01.000.004",
+          "fileName": "[DLPSGAME.COM]-PPSA06699 Backport 4.xx By baderlink.zip",
+          "sizeBytes": 2925527,
+          "mirror": "Viki"
+        },
+        {
+          "name": "[FIX exFAT BP]",
+          "url": "https://rootz.so/d/wO4P2",
+          "version": "01.000.004",
+          "fileName": "[DLPSGAME.COM]-PPSA06699 Backport 4.xx By baderlink.zip",
           "mirror": "Rootz"
         }
       ],
+      "sizeBytes": 787480576,
       "downloadSource": "https://phoenixdl.com",
       "source": [
-        "exFAT · PKG · Backport 4.xx"
+        "exFAT · Backport"
       ],
       "fileFormat": [
+        "Backport",
         "exFAT",
         "Backport 4.xx",
-        "Backport",
-        "PKG"
+        "RAR",
+        "ZIP"
       ],
-      "sizeBytes": 186646528,
-      "_enrichedAt": "2026-12-01T05:25:19.777684+00:00",
-      "_rawgMatched": false,
-      "formatLabel": "exFAT · PKG · Backport 4.xx"
+      "_enrichedAt": "2026-12-01T05:25:38.561928+00:00",
+      "_rawgMatched": true,
+      "metadata": {
+        "rawgSlug": "hot-shots-golf-2",
+        "rawgName": "Hot Shots Golf 2",
+        "rating": 3.67,
+        "metacritic": null,
+        "released": "1999-07-29",
+        "genres": [
+          "Simulation",
+          "Sports"
+        ],
+        "rawgBackground": "https://media.rawg.io/media/games/e59/e59c0f47261587323dc4d58ab78e5216.jpg"
+      },
+      "_igdbEnrichedAt": "2026-06-28T21:58:13.224057+00:00",
+      "_igdbMatched": true,
+      "formatLabel": "exFAT · Backport"
     },
     {
-      "titleId": "PPSA22779",
-      "title": "Shogun Showdown",
-      "version": "01.004.000",
+      "titleId": "PPSA02608",
+      "title": "Winter Sports Games 4K Edition",
+      "version": "01.000",
       "category": "game",
-      "posterUrl": "https://dlpsgame.com/wp-content/uploads/2026/10/10-vnf.jpg",
-      "description": "Format: FPKG · exFAT · Backport 4.xx\nTags: PPSA22779, v01.004.000, USA\nSize: 500 MB\nPassword: SuperPSX\nDUMP – Works on 4.xx and higherPS5 FPKG only works on 11.60 or below, use EXFAT if you are above\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
+      "posterUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4iq8.jpg",
+      "description": "Format: APR-EMU\nTags: PPSA02608, v1.000, 3.xx\nSize: 2 to\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
-          "name": "[GAME exFAT USA]",
-          "url": "https://link-vault.org/c/FQ9-5lUz",
-          "group": "exFAT",
-          "version": "01.004.000",
-          "mirror": "Multihost",
-          "fileName": "[SuperPSX]-PPSA22779-USA-(EXFAT)-PS5"
+          "name": "[GAME APR-EMU]",
+          "url": "https://www.mediafire.com/file/69hjdowhycjhh37/[DLPSGAME.COM]-PPSA02608-app0.rar/file",
+          "group": "Standard",
+          "version": "01.000",
+          "fileName": "[DLPSGAME.COM]-PPSA02608-app0.rar",
+          "mirror": "Mediafire"
         },
         {
-          "name": "[FIX exFAT Dump BP]",
-          "url": "https://link-vault.org/c/XU-githI#DataNodes",
-          "group": "exFAT · Dump",
-          "mirror": "Data",
-          "fileName": "Shogun Showdown (v01.004) – BP 4.xx – PPSA22779 - Dump"
-        },
-        {
-          "name": "[FIX FPKG BP 4.xx]",
-          "url": "https://link-vault.org/c/OzAfPsnw#AkiraBox",
-          "group": "exFAT · Backport 4.xx",
+          "name": "[GAME APR-EMU 30 Go]",
+          "url": "https://akirabox.com/l76mZNvxpman/file",
+          "group": "Standard",
+          "version": "01.000",
           "mirror": "Akia",
-          "fileName": "Shogun Showdown (v01.004) – BP 4.xx – PPSA22779 - FPKG"
+          "fileName": "[ Wo Long Fallen Dynasty ]-[DLPSGAME.COM] (1).rar",
+          "sizeBytes": 31857919918
         },
         {
-          "name": "[#01 FIX BP USA]",
-          "url": "https://link-vault.org/c/Ykr4KxnR",
-          "group": "Backport",
-          "version": "01.004.000",
-          "mirror": "Multihost",
-          "fileName": "[SuperPSX]-Shogun.Showdown-PPSA22779-USA-Game (v01.004.000) (Backport 4.xx+)-PS5"
+          "name": "[GAME APR-EMU]",
+          "url": "https://vikingfile.com/f/eG4UsuVM1S",
+          "group": "Standard",
+          "version": "01.000",
+          "fileName": "[DLPSGAME.COM]-PPSA02608-app0.rar",
+          "mirror": "Viki"
         },
         {
-          "name": "[#02 FIX BP USA]",
-          "url": "https://link-vault.org/c/ewBRLtm9",
-          "group": "Backport",
-          "version": "01.004.000",
-          "mirror": "Multihost",
-          "fileName": "[SuperPSX]-Shogun.Showdown-PPSA22779-USA-Game (v01.004.000) (Backport 4.xx+)-(FPKG)-PS5"
+          "name": "[GAME APR-EMU]",
+          "url": "https://1fichier.com/?29tate08sp0z400mtbsx",
+          "group": "Standard",
+          "version": "01.000",
+          "mirror": "1File"
+        },
+        {
+          "name": "[GAME APR-EMU]",
+          "url": "https://buzzheavier.com/4wufi76eqoea",
+          "group": "Standard",
+          "version": "01.000",
+          "mirror": "Buzz"
         }
       ],
       "downloadSource": "https://phoenixdl.com",
       "source": [
-        "FPKG · exFAT · Backport 4.xx"
+        "APR-EMU"
       ],
       "fileFormat": [
-        "FPKG",
-        "Folder",
-        "PKG",
         "APR-EMU",
-        "Backport 4.xx",
-        "Backport",
-        "exFAT"
+        "RAR"
       ],
-      "sizeBytes": 549453824,
-      "_enrichedAt": "2026-12-01T05:26:24.120216+00:00",
+      "sizeBytes": 569350002,
+      "_enrichedAt": "2026-12-03T05:13:25.301674+00:00",
       "_rawgMatched": false,
-      "formatLabel": "FPKG · exFAT · Backport 4.xx"
+      "metadata": {
+        "rawgSlug": "the-games-winter-edition",
+        "rawgName": "The Games: Winter Edition",
+        "rating": 0.0,
+        "metacritic": null,
+        "released": "2020-10-28",
+        "genres": [
+          "Racing",
+          "Simulation",
+          "Sports"
+        ]
+      },
+      "_igdbEnrichedAt": "2026-06-28T21:57:38.105642+00:00",
+      "_igdbMatched": true,
+      "formatLabel": "APR-EMU"
     }
   ]
 }
