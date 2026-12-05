@@ -365,7 +365,7 @@ Directive 8020 Deluxe Edition,PPSA16384,exFAT · PKG · Backport 4.xx,"exFAT, PK
 DIRT 5,PPSA01551,PKG,PKG,06.003
 DiRT 5 Year One Edition,PPSA01552,FPKG · exFAT,"exFAT, FPKG, RAR",06.005
 Disciples Liberation,PPSA02650,exFAT · PKG,"exFAT, PKG",01.600.700
-Disco Elysium The Final Cut,PPSA03329,unknown,unknown,01.025.000
+Disco Elysium The Final Cut,PPSA03329,exFAT,"exFAT, unknown",01.025.000
 Disgaea 6 Complete,PPSA06228,exFAT · PKG · Backport,"exFAT, RAR, Backport, PKG",01.001
 Disgaea 7 Vows of The Virtueless,PPSA13844,exFAT · Folder · Backport,"Backport, exFAT, Folder, PKG, ZIP, Backport 4.xx",01.050.000
 Disgaea Mayhem,PPSA36222,unknown,unknown,01.120.000
@@ -402,6 +402,7 @@ Dragon Age The Veilguard,PPSA01390,FPKG · exFAT · Backport,"Backport, FPKG, ex
 Dragon Ball Fighter Z,PPSA09790,exFAT · PKG · Backport,"Backport, exFAT, PKG, APR-EMU, Backport 4.xx",01.010
 Dragon Ball Sparking Zero,PPSA15210,FPKG · FFPFSC · Backport 4.xx,"FPKG, FFPFSC, exFAT, Folder, PKG, Backport 4.xx, Backport 9.xx",03.000.005
 Dragon Ball Xenoverse 2,PPSA08587,FPKG · exFAT · Backport,"Backport, FPKG, exFAT, PKG, APR-EMU, Backport 4.xx, Folder, RAR",01.004.002
+DRAGON BALL XENOVERSE 2 Special Edition,PPSA08586,Backport,Backport,01.006
 Dragon Ball Z Kakarot,PPSA08083,PKG,PKG,01.000
 Dragon Ball Z: Kakarot,PPSA08084,exFAT · PKG · Backport,"Backport, exFAT, PKG, Backport 4.xx, ZIP",01.040
 DRAGON BALL: Sparking! ZERO,PPSA15211,FPKG · FFPFSC · Backport 4.xx,"exFAT, FPKG, FFPFSC, Folder, PKG, Backport 4.xx, ZIP, RAR, Backport 5.xx",02.017
@@ -882,6 +883,7 @@ Marvel’s Spider-Man: Miles Morales,PPSA01461,exFAT · PKG,"APR-EMU, exFAT, PKG
 Master Detective Archives RAIN CODE Plus,PPSA18629,exFAT · Backport,"Backport, exFAT, Backport 4.xx, RAR",01.010
 Master Detective Archives: RAIN CODE Plus,PPSA18133,PKG,PKG,01.010
 Matchbox Driving Adventures,PPSA18089,exFAT · PKG · Backport,"Backport, exFAT, Backport 4.xx, PKG, RAR, unknown",01.001
+Max Payne 3 Complete Edition RePrescribed,PPSA95454,exFAT,exFAT,01.005
 Mayhem Brawler,PPSA14464,exFAT · Backport 4.xx,"exFAT, Backport 4.xx, unknown",02.000
 McPixel 3,PPSA09719,unknown,unknown,01.001.000
 MechWarrior 5 Mercenaries,PPSA03859,exFAT · PKG · Backport,"Backport, exFAT, Backport 4.xx, PKG, RAR, unknown",01.0019
@@ -1363,7 +1365,7 @@ SpellForce Conquest of Eo,PPSA17231,exFAT · Backport,"Backport, exFAT, Backport
 Spirit of The Island,PPSA13934,unknown,unknown,01.000
 Spirit of The North 2,PPSA28617,exFAT · PKG · Backport 4.xx,"exFAT, PKG, Backport 4.xx, RAR",01.000.019
 Spirit of The North Enhanced Edition,PPSA02306,exFAT · PKG,"exFAT, RAR, PKG",01.000
-Spiritfall,PPSA28158,unknown,unknown,01.001
+Spiritfall,PPSA28158,Backport,"Backport, unknown",01.001
 Split Fiction,PPSA08560,FPKG · FFPKG · Backport,"Backport, FPKG, FFPKG, FFPFSC, exFAT, Folder, PKG, Backport 4.xx, RAR",01.005
 SpongeBob SquarePants Titans of The Tide Ghostly Edition,PPSA26893,exFAT · PKG · Backport,"Backport, exFAT, PKG, Backport 4.xx, Backport 5.xx",01.400
 SPY X ANYA Operation Memories Deluxe Edition,PPSA15209,exFAT,exFAT,01.001

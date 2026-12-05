@@ -3,301 +3,172 @@
   "version": 1,
   "packages": [
     {
-      "titleId": "PPSA22520",
-      "title": "Animal Well",
-      "version": "01.000.011",
+      "titleId": "PPSA04354",
+      "title": "TOEM",
+      "version": "03.000.010",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_2/Animal_Well.avif",
-      "description": "Format: exFAT · PKG · Backport\nTags: PPSA22520, v1.000.011, 4.xx, JPN\nSize: 214 MB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_1/TOEM.webp",
+      "description": "Format: FPKG · exFAT · Backport\nTags: PPSA04354, v03.000.010, USA\nSize: 500 MB\nPassword: SuperPSX\nDUMP – Works on 4.xx and higherPS5 FPKG only works on 11.60 or below, use EXFAT if you are above\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
-          "name": "[GAME exFAT BP 4.xx 214 Mo]",
-          "url": "https://akirabox.com/ex5z25ZMD3Kq/file",
+          "name": "[GAME exFAT USA]",
+          "url": "https://link-vault.org/c/NpDf2r3c",
+          "group": "exFAT",
+          "version": "03.000.010",
+          "mirror": "Multihost",
+          "fileName": "[SuperPSX]-TOEM-PPSA04354-USA-(EXFAT)-PS5"
+        },
+        {
+          "name": "[FIX exFAT Dump BP]",
+          "url": "https://link-vault.org/c/08VbF4si#DataNodes",
+          "group": "exFAT · Dump",
+          "mirror": "Data",
+          "fileName": "TOEM (v03.000.010) – BP 4.xx – PPSA04354 - Dump"
+        },
+        {
+          "name": "[FIX FPKG BP 4.xx]",
+          "url": "https://link-vault.org/c/7StKbVRy#AkiraBox",
           "group": "exFAT · Backport 4.xx",
-          "fileName": "PPSA22520.exfat",
-          "sizeBytes": 224395264,
-          "mirror": "Akia"
+          "mirror": "Akia",
+          "fileName": "TOEM (v03.000.010) – BP 4.xx – PPSA04354 - FPKG"
         },
         {
-          "name": "[GAME exFAT BP 4.xx 214 Mo]",
-          "url": "https://vikingfile.com/f/43eZLaAaei",
-          "group": "exFAT · Backport 4.xx",
-          "fileName": "PPSA22520.exfat",
-          "sizeBytes": 224395264,
-          "mirror": "Viki"
+          "name": "[#01 FIX BP USA]",
+          "url": "https://link-vault.org/c/DPrTCxiv",
+          "group": "Backport",
+          "version": "03.000.010",
+          "mirror": "Multihost",
+          "fileName": "[SuperPSX]-TOEM-PPSA04354-USA-Game (v03.000.010) (Backport 4.xx+)-PS5"
         },
         {
-          "name": "[GAME exFAT BP 4.xx 214 Mo]",
-          "url": "https://datanodes.to/8qybxaww5f53",
-          "group": "exFAT · Backport 4.xx",
-          "fileName": "PPSA22520.exfat",
-          "sizeBytes": 224395264,
-          "mirror": "Data"
-        },
-        {
-          "name": "[GAME exFAT BP 4.xx 214 Mo]",
-          "url": "https://filekeeper.net/gjpncrvj6jvt",
-          "group": "exFAT · Backport 4.xx",
-          "fileName": "PPSA22520.exfat",
-          "sizeBytes": 224395264,
-          "mirror": "Filek"
-        },
-        {
-          "name": "[GAME exFAT BP 4.xx]",
-          "url": "https://datavaults.co/nc0l0xojv5vj",
-          "group": "exFAT · Backport 4.xx",
-          "fileName": "PPSA22520 exfat",
-          "mirror": "Vault"
-        },
-        {
-          "name": "[GAME PKG APR-EMU JPN]",
-          "url": "https://vikingfile.com/f/uAHfeN39mn",
-          "group": "Standard",
-          "version": "01.000.011",
-          "fileName": "[SuperPSX]-Animal.Well-PPSA22520-JPN-Game (v01.000.011)-PS5.rar",
-          "mirror": "Viki"
-        },
-        {
-          "name": "[GAME PKG APR-EMU JPN]",
-          "url": "https://www.rootz.so/d/1pYZlI",
-          "group": "Standard",
-          "version": "01.000.011",
-          "region": "JPN",
-          "editionId": "PPSA22520",
-          "fileName": "[DLPSGAME.COM]-01.000.011 PPSA22520.rar",
-          "mirror": "Rootz"
-        },
-        {
-          "name": "[FIX PKG APR-EMU 99 Mo JPN]",
-          "url": "https://1fichier.com/?gjo6ih3qljohps27y0v9&af=4186346",
-          "group": "Standard",
-          "version": "01.000.011",
-          "fileName": "[SuperPSX]-Animal.Well-PPSA22520-JPN-Game (v01.000.011)-PS5.rar",
-          "sizeBytes": 103934853,
-          "mirror": "1File"
+          "name": "[#02 FIX BP USA]",
+          "url": "https://link-vault.org/c/GKLB53qp",
+          "group": "Backport",
+          "version": "03.000.010",
+          "mirror": "Multihost",
+          "fileName": "[SuperPSX]-TOEM-PPSA04354-USA-Game (v03.000.010) (Backport 4.xx+)-(FPKG)-PS5"
         }
       ],
-      "sizeBytes": 224395264,
+      "sizeBytes": 556793856,
       "downloadSource": "https://phoenixdl.com",
       "source": [
-        "exFAT · PKG · Backport"
+        "FPKG · exFAT · Backport"
       ],
       "fileFormat": [
         "Backport",
-        "exFAT",
+        "FPKG",
+        "Folder",
+        "PKG",
         "APR-EMU",
         "Backport 4.xx",
-        "PKG"
+        "exFAT"
       ],
-      "_enrichedAt": "2026-11-19T05:12:28.338900+00:00",
+      "_enrichedAt": "2026-11-19T05:12:46.113121+00:00",
       "_rawgMatched": true,
       "metadata": {
-        "rawgSlug": "animal-well",
-        "rawgName": "Animal Well",
-        "rating": 4.24,
-        "metacritic": null,
-        "released": "2024-05-09",
+        "rawgSlug": "toem",
+        "rawgName": "TOEM",
+        "rating": 4.06,
+        "metacritic": 79,
+        "released": "2021-09-16",
         "genres": [
+          "Casual",
           "Indie",
-          "Adventure",
-          "Action"
+          "Adventure"
         ],
-        "rawgBackground": "https://media.rawg.io/media/games/f0a/f0ae5322f985cda91e871adcfcb91f6f.jpg"
+        "rawgBackground": "https://media.rawg.io/media/games/1e5/1e59099701f55d861ae26905164156fa.jpg"
       },
-      "formatLabel": "exFAT · PKG · Backport"
+      "formatLabel": "FPKG · exFAT · Backport"
     },
     {
-      "titleId": "PPSA06699",
-      "title": "Everybodys Golf 2",
-      "version": "01.000.004",
+      "titleId": "PPSA03463",
+      "title": "Mighty Goose",
+      "version": "02.000.001",
       "category": "game",
-      "posterUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9qpn.jpg",
-      "description": "Format: exFAT · Backport\nTags: PPSA06699, v1.004, 4.xx, USA\nSize: 751 MB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Mighty_Goose.avif",
+      "description": "Format: FPKG · exFAT\nTags: PPSA03463, v2.000.001, 4.xx, EUR\nSize: 224 MB\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
-          "name": "[GAME exFAT BP 4.xx 751 Mo]",
-          "url": "https://akirabox.com/QN9mEq687m6d/file",
-          "group": "exFAT · Backport 4.xx",
+          "name": "[GAME exFAT Dump]",
+          "url": "https://link-vault.org/c/6R3ukoS6#DataNodes",
+          "group": "exFAT · Dump",
+          "mirror": "Data",
+          "fileName": "Mighty Goose (v02.000.001) - PPSA03463 - Dump"
+        },
+        {
+          "name": "[GAME FPKG]",
+          "url": "https://link-vault.org/c/S6SQRRMK#AkiraBox",
+          "group": "exFAT",
           "mirror": "Akia",
-          "fileName": "PPSA06699.exfat",
-          "sizeBytes": 787480576
-        },
-        {
-          "name": "[GAME exFAT BP 4.xx 751 Mo]",
-          "url": "https://vikingfile.com/f/VQhBzhgvuh",
-          "group": "exFAT · Backport 4.xx",
-          "fileName": "PPSA06699.exfat",
-          "sizeBytes": 787480576,
-          "mirror": "Viki"
-        },
-        {
-          "name": "[GAME exFAT BP 4.xx 751 Mo]",
-          "url": "https://datanodes.to/lpmkq80yag3j",
-          "group": "exFAT · Backport 4.xx",
-          "fileName": "PPSA06699.exfat",
-          "sizeBytes": 787480576,
-          "mirror": "Data"
-        },
-        {
-          "name": "[GAME exFAT BP 4.xx 751 Mo]",
-          "url": "https://filekeeper.net/cjyih8c56n51",
-          "group": "exFAT · Backport 4.xx",
-          "fileName": "PPSA06699.exfat",
-          "sizeBytes": 787480576,
-          "mirror": "Filek"
-        },
-        {
-          "name": "[GAME exFAT BP 4.xx]",
-          "url": "https://datavaults.co/vncxbzln1i6p",
-          "group": "exFAT · Backport 4.xx",
-          "fileName": "PPSA06699 exfat",
-          "mirror": "Vault"
-        },
-        {
-          "name": "[GAME exFAT BP]",
-          "url": "https://1fichier.com/?72pge2ro1228cx6nz2s0",
-          "version": "01.000.004",
-          "mirror": "1File"
-        },
-        {
-          "name": "[FIX exFAT BP 324 Mo USA v1.004]",
-          "url": "https://www.mediafire.com/file/nyrtwfi3hjn9q0c/[DLPSGAME.COM]-PPSA06699-app0.rar/file",
-          "group": "Standard",
-          "version": "01.004",
-          "region": "USA",
-          "editionId": "PPSA06699",
-          "fileName": "[DLPSGAME.COM]-PPSA06699-app0.rar",
-          "sizeBytes": 340148578,
-          "mirror": "Mediafire"
-        },
-        {
-          "name": "[FIX BP 4.xx 3 Mo]",
-          "url": "https://www.mediafire.com/file/xzea5twwwkselo1/[DLPSGAME.COM]-PPSA06699+Backport+4.xx+By+baderlink.zip/file",
-          "version": "01.000.004",
-          "fileName": "[DLPSGAME.COM]-PPSA06699+Backport+4.xx+By+baderlink.zip",
-          "sizeBytes": 2926760,
-          "mirror": "Mediafire"
-        },
-        {
-          "name": "[FIX exFAT BP 3 Mo]",
-          "url": "https://vikingfile.com/f/wElHmJaIcp",
-          "version": "01.000.004",
-          "fileName": "[DLPSGAME.COM]-PPSA06699 Backport 4.xx By baderlink.zip",
-          "sizeBytes": 2925527,
-          "mirror": "Viki"
-        },
-        {
-          "name": "[FIX exFAT BP]",
-          "url": "https://rootz.so/d/wO4P2",
-          "version": "01.000.004",
-          "fileName": "[DLPSGAME.COM]-PPSA06699 Backport 4.xx By baderlink.zip",
-          "mirror": "Rootz"
+          "fileName": "Mighty Goose (v02.000.001) - PPSA03463 - FPKG"
         }
       ],
-      "sizeBytes": 787480576,
+      "sizeBytes": 234881024,
       "downloadSource": "https://phoenixdl.com",
       "source": [
-        "exFAT · Backport"
+        "FPKG · exFAT"
       ],
       "fileFormat": [
-        "Backport",
         "exFAT",
-        "Backport 4.xx",
-        "RAR",
-        "ZIP"
-      ],
-      "_enrichedAt": "2026-12-01T05:25:38.561928+00:00",
-      "_rawgMatched": true,
-      "metadata": {
-        "rawgSlug": "hot-shots-golf-2",
-        "rawgName": "Hot Shots Golf 2",
-        "rating": 3.67,
-        "metacritic": null,
-        "released": "1999-07-29",
-        "genres": [
-          "Simulation",
-          "Sports"
-        ],
-        "rawgBackground": "https://media.rawg.io/media/games/e59/e59c0f47261587323dc4d58ab78e5216.jpg"
-      },
-      "_igdbEnrichedAt": "2026-06-28T21:58:13.224057+00:00",
-      "_igdbMatched": true,
-      "formatLabel": "exFAT · Backport"
-    },
-    {
-      "titleId": "PPSA02608",
-      "title": "Winter Sports Games 4K Edition",
-      "version": "01.000",
-      "category": "game",
-      "posterUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4iq8.jpg",
-      "description": "Format: APR-EMU\nTags: PPSA02608, v1.000, 3.xx\nSize: 2 to\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
-      "downloadLinks": [
-        {
-          "name": "[GAME APR-EMU]",
-          "url": "https://www.mediafire.com/file/69hjdowhycjhh37/[DLPSGAME.COM]-PPSA02608-app0.rar/file",
-          "group": "Standard",
-          "version": "01.000",
-          "fileName": "[DLPSGAME.COM]-PPSA02608-app0.rar",
-          "mirror": "Mediafire"
-        },
-        {
-          "name": "[GAME APR-EMU 30 Go]",
-          "url": "https://akirabox.com/l76mZNvxpman/file",
-          "group": "Standard",
-          "version": "01.000",
-          "mirror": "Akia",
-          "fileName": "[ Wo Long Fallen Dynasty ]-[DLPSGAME.COM] (1).rar",
-          "sizeBytes": 31857919918
-        },
-        {
-          "name": "[GAME APR-EMU]",
-          "url": "https://vikingfile.com/f/eG4UsuVM1S",
-          "group": "Standard",
-          "version": "01.000",
-          "fileName": "[DLPSGAME.COM]-PPSA02608-app0.rar",
-          "mirror": "Viki"
-        },
-        {
-          "name": "[GAME APR-EMU]",
-          "url": "https://1fichier.com/?29tate08sp0z400mtbsx",
-          "group": "Standard",
-          "version": "01.000",
-          "mirror": "1File"
-        },
-        {
-          "name": "[GAME APR-EMU]",
-          "url": "https://buzzheavier.com/4wufi76eqoea",
-          "group": "Standard",
-          "version": "01.000",
-          "mirror": "Buzz"
-        }
-      ],
-      "downloadSource": "https://phoenixdl.com",
-      "source": [
+        "FPKG",
         "APR-EMU"
       ],
-      "fileFormat": [
-        "APR-EMU",
-        "RAR"
-      ],
-      "sizeBytes": 569350002,
-      "_enrichedAt": "2026-12-03T05:13:25.301674+00:00",
-      "_rawgMatched": false,
+      "_enrichedAt": "2026-11-19T05:12:27.377068+00:00",
+      "_rawgMatched": true,
       "metadata": {
-        "rawgSlug": "the-games-winter-edition",
-        "rawgName": "The Games: Winter Edition",
-        "rating": 0.0,
-        "metacritic": null,
-        "released": "2020-10-28",
+        "rawgSlug": "mighty-goose",
+        "rawgName": "Mighty Goose",
+        "rating": 3.86,
+        "metacritic": 72,
+        "released": "2021-06-05",
         "genres": [
-          "Racing",
-          "Simulation",
-          "Sports"
-        ]
+          "Platformer",
+          "Indie",
+          "Action"
+        ],
+        "rawgBackground": "https://media.rawg.io/media/screenshots/b76/b761b37e518d4578f1abffc7587e25bd.jpg"
       },
-      "_igdbEnrichedAt": "2026-06-28T21:57:38.105642+00:00",
-      "_igdbMatched": true,
-      "formatLabel": "APR-EMU"
+      "formatLabel": "FPKG · exFAT"
+    },
+    {
+      "titleId": "PPSA37001",
+      "title": "Is This Seat Taken?",
+      "version": "01.000",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_2/Is_This_Seat_Taken.jpg",
+      "description": "Format: FPKG · Folder · Backport\nTags: PPSA37001, v1.000, 4.xx, JPN\nSize: 480 MB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
+      "downloadLinks": [
+        {
+          "name": "[FIX FPKG BP 4.xx]",
+          "url": "https://link-vault.org/c/Wpk9JM2E#AkiraBox",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Akia",
+          "fileName": "Is This Seat Taken? (v01.000) - BP 4.xx - PPSA37001 - FPKG"
+        },
+        {
+          "name": "[FIX exFAT Dump BP]",
+          "url": "https://link-vault.org/c/d-fRKM1c#DataNodes",
+          "group": "exFAT · Dump",
+          "mirror": "Data",
+          "fileName": "Is This Seat Taken? (v01.000) - BP 4.xx - PPSA37001 - Dump"
+        }
+      ],
+      "sizeBytes": 503316480,
+      "downloadSource": "https://phoenixdl.com",
+      "source": [
+        "FPKG · Folder · Backport"
+      ],
+      "fileFormat": [
+        "Backport",
+        "FPKG",
+        "Folder",
+        "PKG",
+        "APR-EMU",
+        "Backport 4.xx"
+      ],
+      "_enrichedAt": "2026-11-29T05:12:58.092939+00:00",
+      "_rawgMatched": false,
+      "formatLabel": "FPKG · Folder · Backport"
     }
   ]
 }

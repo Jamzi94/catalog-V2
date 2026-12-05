@@ -197,9 +197,9 @@
       "downloadLinks": [
         {
           "name": "[GAME exFAT Dump]",
-          "url": "https://link-vault.org/c/XaCXztl5#FileKeeper",
+          "url": "https://link-vault.org/c/XaCXztl5#DataNodes",
           "group": "exFAT · Dump",
-          "mirror": "Filek"
+          "mirror": "Data"
         },
         {
           "name": "[GAME exFAT BP 4.xx]",
@@ -826,20 +826,20 @@
       "title": "A Game About Digging A Hole",
       "version": "01.100.000",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/A_Game_About_Digging_A_Hole.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/A_Game_About_Digging_A_Hole.avif",
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA30552, v1.100.000, 4.xx, USA\nSize: 970 MB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
           "name": "[GAME exFAT Dump]",
-          "url": "https://link-vault.org/c/HThBY8-g#FileKeeper",
+          "url": "https://link-vault.org/c/HThBY8-g#DataNodes",
           "group": "exFAT · Dump",
-          "mirror": "Filek"
+          "mirror": "Data"
         },
         {
           "name": "[GAME exFAT BP 4.xx]",
-          "url": "https://link-vault.org/c/oVqvG42X#VikingFile",
+          "url": "https://link-vault.org/c/oVqvG42X#AkiraBox",
           "group": "exFAT · Backport 4.xx",
-          "mirror": "Viki"
+          "mirror": "Akia"
         }
       ],
       "sizeBytes": 1017118720,
@@ -2413,7 +2413,7 @@
       "title": "Abyssus Brine Edition",
       "version": "02.000.005",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Abyssus_BE.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Abyssus_BE.avif",
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA32559, v2.000.005, 4.xx, 5.xx, EUR\nSize: 13 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -2509,7 +2509,7 @@
       "title": "Achilles Legends Untold",
       "version": "01.014.000",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Achilles_Legends_Untold.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Achilles_Legends_Untold.avif",
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA16626, v1.014.000, 4.xx, EUR\nSize: 29 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -2547,7 +2547,7 @@
       "title": "Achilles Survivor",
       "version": "01.007.000",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Achilles_Survivor.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Achilles_Survivor.avif",
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA30454, v1.007.000, 4.xx, 5.xx, USA\nSize: 12 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -3837,7 +3837,7 @@
       "title": "Agefield High Rock the School",
       "version": "01.000.000",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Agefield_High_Rock_the_School.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Agefield_High_Rock_the_School.avif",
       "description": "Format: Backport\nTags: PPSA37142, v1.000.000\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -7635,6 +7635,15 @@
           "mirror": "Akia"
         },
         {
+          "name": "[DLC Fix 1 Mo]",
+          "url": "https://akirabox.com/RMKGJDVOw31o/file",
+          "group": "Fix",
+          "version": "01.000",
+          "mirror": "Akia",
+          "fileName": "DLC_DUPLEX.rar",
+          "sizeBytes": 701306
+        },
+        {
           "name": "[FIX PKG 822 Mo EUR]",
           "url": "https://akirabox.com/9QWmp6VDJzEB/file",
           "group": "Standard",
@@ -7704,13 +7713,6 @@
           "fileName": "PPSA06409_Arcade_Spirits_The_New_Challengers_Backport_4_XX_By_BADERLINK.zip",
           "sizeBytes": 5725224,
           "mirror": "1File"
-        },
-        {
-          "name": "[FIX]",
-          "url": "https://akirabox.com/RMKGJDVOw31o/file",
-          "group": "Fix",
-          "version": "01.000",
-          "mirror": "Akia"
         }
       ],
       "sizeBytes": 18253611008,
@@ -9474,16 +9476,20 @@
           "mirror": "Viki"
         },
         {
-          "name": "[DLC exFAT]",
+          "name": "[DLC exFAT 1 Mo]",
           "url": "https://akirabox.com/LK0G14dpYz91/file",
           "group": "exFAT · DLC",
-          "mirror": "Akia"
+          "mirror": "Akia",
+          "fileName": "DLC_DUPLEX.rar",
+          "sizeBytes": 701306
         },
         {
-          "name": "[DLC exFAT]",
+          "name": "[DLC exFAT 1 Mo]",
           "url": "https://datanodes.to/vdaaaj813sca",
           "group": "exFAT · DLC",
-          "mirror": "Data"
+          "mirror": "Data",
+          "fileName": "DLC_DUPLEX.rar",
+          "sizeBytes": 701440
         },
         {
           "name": "[DLC exFAT 1 Mo]",
@@ -15093,21 +15099,15 @@
       "downloadLinks": [
         {
           "name": "[GAME exFAT BP 4.xx]",
-          "url": "https://vikingfile.com/f/1Uh2ipiv9q",
+          "url": "https://akirabox.com/LJlGnWOAVm15/file",
           "group": "exFAT · Backport 4.xx",
-          "mirror": "Viki"
+          "mirror": "Akia"
         },
         {
           "name": "[GAME exFAT BP 4.xx]",
-          "url": "https://filekeeper.net/3hfvafqkpr1m",
+          "url": "https://datanodes.to/nrrph9im59cx",
           "group": "exFAT · Backport 4.xx",
-          "mirror": "Filek"
-        },
-        {
-          "name": "[GAME exFAT BP 4.xx]",
-          "url": "https://datavaults.co/raxfki3lzc7r",
-          "group": "exFAT · Backport 4.xx",
-          "mirror": "Vault"
+          "mirror": "Data"
         },
         {
           "name": "[#01 GAME PKG EUR]",
@@ -18916,15 +18916,6 @@
           "mirror": "1File"
         },
         {
-          "name": "[UPD PKG APR-EMU EUR v1.002]",
-          "url": "https://buzzheavier.com/ns5lppzcbzah",
-          "group": "Standard",
-          "version": "01.002",
-          "region": "EUR",
-          "editionId": "PPSA27616",
-          "mirror": "Buzz"
-        },
-        {
           "name": "[UPD APR-EMU EUR]",
           "url": "https://www.mediafire.com/file/7eik15ztq69uaap/[DLPSGAME.COM]-PPSA27616-Game+(v01.000.100)+[APR-EMU].rar/file",
           "group": "Standard",
@@ -18969,6 +18960,17 @@
           "sizeBytes": 3586297692,
           "group": "Standard",
           "version": "01.002"
+        },
+        {
+          "name": "[DLC PKG APR-EMU 1 Mo EUR v1.002]",
+          "url": "https://buzzheavier.com/ns5lppzcbzah",
+          "group": "Standard",
+          "version": "01.002",
+          "region": "EUR",
+          "editionId": "PPSA27616",
+          "mirror": "Buzz",
+          "fileName": "DLC_DUPLEX.rar",
+          "sizeBytes": 701306
         },
         {
           "url": "https://gofile.io/d/grxJN66s",
@@ -24882,7 +24884,7 @@
       "title": "Cairn Deluxe Edition",
       "version": "01.001.393",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Cairn_DE.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Cairn_DE.jpg",
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA28769, v1.001.393, 4.xx, EUR\nSize: 12 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -30062,7 +30064,7 @@
       "title": "CODENAME VICE",
       "version": "1.0",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/CODENAMEVI.webp",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/CODENAMEVI.webp",
       "description": "Format: Backport\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -34142,6 +34144,26 @@
           "fileName": "(DLPSGAME.COM)-PPSA06465_(DLC).rar"
         },
         {
+          "name": "[DLC PKG 3 Go v1.004]",
+          "url": "https://akirabox.com/0Pdzyja0GeAR/file",
+          "group": "Standard",
+          "version": "01.004",
+          "mirror": "Akia",
+          "fileName": "(DLPSGAME.COM)-PPSA06465 (DLC) (1).rar",
+          "sizeBytes": 3038689361
+        },
+        {
+          "name": "[DLC BP 4.xx 3 Go EUR v1.009]",
+          "url": "https://akirabox.to/downloads",
+          "group": "Backport 4.xx",
+          "version": "01.009.000",
+          "region": "EUR",
+          "editionId": "PPSA20560",
+          "mirror": "Akia",
+          "fileName": "(DLPSGAME.COM)-PPSA06465 (DLC) (1).rar",
+          "sizeBytes": 3038689361
+        },
+        {
           "name": "[FIX BP 4.xx 49 Mo v1.023]",
           "url": "https://www.mediafire.com/file/zmh48nxckbc6vca/[DLPSGAME.COM]+-+PPSA06465+Backport+4.xx+By+baderlink.zip/file",
           "version": "01.023",
@@ -36451,15 +36473,9 @@
       "title": "Darwins Paradox",
       "version": "01.000.003",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Darwins_Paradox.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Darwins_Paradox.avif",
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA28608, v1.000.003, 4.xx, EUR\nSize: 17 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
-        {
-          "name": "[GAME exFAT Dump]",
-          "url": "https://link-vault.org/c/79hawb6y#DataNodes",
-          "group": "exFAT · Dump",
-          "mirror": "Data"
-        },
         {
           "name": "[GAME FPKG PKG APR-EMU Folder 7 Go]",
           "url": "https://akirabox.com/jar3XlKAQ32d/file",
@@ -36475,6 +36491,13 @@
           "group": "Standard",
           "version": "01.000.003",
           "mirror": "Rootz"
+        },
+        {
+          "name": "[FIX exFAT Dump BP]",
+          "url": "https://link-vault.org/c/79hawb6y#DataNodes",
+          "group": "exFAT · Dump",
+          "mirror": "Data",
+          "fileName": "Darwins Paradox (v01.000.003) - BP 4.xx - PPSA28608 - Dump"
         },
         {
           "name": "[FIX FPKG BP 4.xx]",
@@ -36533,10 +36556,11 @@
           "fileName": "DAVE THE DIVER (Complete Edition)(v01.041)(FIXED DLCs) - BP 4.xx - PPSA19115 - FPKG"
         },
         {
-          "name": "[DLC exFAT]",
+          "name": "[DLC FPKG]",
           "url": "https://link-vault.org/c/Gwd3Ai08#DataNodes",
           "group": "exFAT · DLC",
-          "mirror": "Data"
+          "mirror": "Data",
+          "fileName": "DAVE THE DIVER (Complete Edition)(v01.041)(FIXED DLCs) - DLCs (PKG) - PPSA19115 - FPKG + Dump"
         },
         {
           "name": "[DLC FPKG PKG APR-EMU Folder BP fix]",
@@ -38728,12 +38752,6 @@
           "mirror": "Akia"
         },
         {
-          "name": "[GAME exFAT BP 4.xx]",
-          "url": "https://vikingfile.com/f/wwt22u6ycT",
-          "group": "exFAT · Backport 4.xx",
-          "mirror": "Viki"
-        },
-        {
           "name": "[GAME exFAT BP 4.xx USA]",
           "url": "https://buzzheavier.com/k771uobz5dkl",
           "group": "exFAT · Backport 4.xx",
@@ -38845,12 +38863,6 @@
           "fileName": "DLC_Psykzhack.rar",
           "sizeBytes": 824064,
           "mirror": "Akia"
-        },
-        {
-          "name": "[DLC exFAT]",
-          "url": "https://vikingfile.com/f/fp8UM6vz9P",
-          "group": "exFAT · DLC",
-          "mirror": "Viki"
         },
         {
           "name": "[DLC FPKG PKG 1 Mo USA]",
@@ -39010,7 +39022,7 @@
       "title": "Deadzone Rogue",
       "version": "01.001.022",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Deadzone_Rogue.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Deadzone_Rogue.avif",
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA26767, v1.001.022, 4.xx, USA\nSize: 22 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -39056,7 +39068,7 @@
       "title": "Death Howl",
       "version": "01.000.004",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Death_Howl.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Death_Howl.avif",
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA30896, v1.000.004, 4.xx, USA\nSize: 3 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -40719,12 +40731,6 @@
           "mirror": "Akia"
         },
         {
-          "name": "[GAME exFAT]",
-          "url": "https://vikingfile.com/f/zmdHhtGsWO",
-          "group": "exFAT",
-          "mirror": "Viki"
-        },
-        {
           "name": "[GAME exFAT 72 Go]",
           "url": "https://datanodes.to/8h9nchfj11cq",
           "group": "exFAT",
@@ -42110,13 +42116,6 @@
           "version": "01.005",
           "fileName": "[DLPSGAME.COM]-4xx[PPSA01342][01.005.000].rar",
           "mirror": "Rootz"
-        },
-        {
-          "name": "[UPD FPKG PKG Folder v1.004]",
-          "url": "https://akirabox.com/0Pdzyja0GeAR/file",
-          "group": "Standard",
-          "version": "01.004",
-          "mirror": "Akia"
         },
         {
           "name": "[UPD FPKG PKG Folder v1.007]",
@@ -43972,16 +43971,11 @@
       "description": "Format: FPKG · exFAT\nTags: PPSA01552, v6.005, 2.xx, 9.xx, USA\nSize: 44 GB\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
-          "name": "[GAME exFAT Dump]",
-          "url": "https://link-vault.org/c/nnm1680X#DataNodes",
-          "group": "exFAT · Dump",
-          "mirror": "Data"
-        },
-        {
-          "name": "[GAME exFAT]",
+          "name": "[GAME FPKG]",
           "url": "https://link-vault.org/c/TfgkOHxW#AkiraBox",
           "group": "exFAT",
-          "mirror": "Akia"
+          "mirror": "Akia",
+          "fileName": "DiRT 5 Year One Edition (v06.005) - PPSA01552 - FPKG"
         },
         {
           "name": "[GAME exFAT 45 Go]",
@@ -44104,6 +44098,13 @@
           "editionId": "PPSA01552",
           "fileName": "PPSA01552 [ 06.004 ]-[DLPSGAME.COM].rar",
           "mirror": "Viki"
+        },
+        {
+          "name": "[DLC FPKG Dump]",
+          "url": "https://link-vault.org/c/nnm1680X#DataNodes",
+          "group": "exFAT · Dump",
+          "mirror": "Data",
+          "fileName": "DOOM The Dark Ages Premium Edition (v01.016) - DLCs (PKG) - PPSA20560 - FPKG + Dump"
         }
       ],
       "sizeBytes": 107374182400,
@@ -44282,14 +44283,29 @@
       "title": "Disco Elysium The Final Cut",
       "version": "01.025.000",
       "category": "game",
-      "posterUrl": "https://dlpsgame.com/wp-content/uploads/2026/11/4-vdb.jpg",
-      "description": "Tags: PPSA03329, v1.025.000, 4.xx",
-      "downloadLinks": [],
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Disco_Elysium.avif",
+      "description": "Format: exFAT\nTags: PPSA03329, v1.025.000, 4.xx\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
+      "downloadLinks": [
+        {
+          "name": "[GAME exFAT Dump]",
+          "url": "https://link-vault.org/c/zlbPvMV9#DataNodes",
+          "group": "exFAT · Dump",
+          "mirror": "Data"
+        },
+        {
+          "name": "[GAME exFAT]",
+          "url": "https://link-vault.org/c/oQ0dKlhp#AkiraBox",
+          "group": "exFAT",
+          "mirror": "Akia"
+        }
+      ],
+      "sizeBytes": 9663676416,
       "downloadSource": "https://phoenixdl.com",
       "source": [
-        "PS5"
+        "exFAT"
       ],
       "fileFormat": [
+        "exFAT",
         "unknown"
       ],
       "_enrichedAt": "2026-12-01T05:23:23.283814+00:00",
@@ -44305,7 +44321,8 @@
           "RPG"
         ],
         "rawgBackground": "https://media.rawg.io/media/games/0af/0afe9e8ace196123d8c7cf22172cec63.jpg"
-      }
+      },
+      "formatLabel": "exFAT"
     },
     {
       "titleId": "PPSA06228",
@@ -44690,7 +44707,7 @@
       "title": "Disney Dreamlight Valley",
       "version": "25.000.000",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Disney_Dreamlight_Valley.webp",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Disney_Dreamlight_Valley.webp",
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA08591, v25.000.000, 4.xx, 9.xx, EUR\nSize: 28 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -46975,7 +46992,7 @@
       "description": "Format: FPKG · exFAT · Backport\nTags: PPSA20560, v01.009, 12.xx – 11.xx, EUR\nSize: 96 GB\nPassword: SuperPSX\nFW Compat: 12.xx – 11.xx\nVoices: English, French (France), German, Italian, Japanese, Polish, Portuguese (Brazil), Russian, Spanish\nWorking 12.xx – 11.xx – 10.xxBackport  9.xx – 8.xx – 7.xx – 6.xx – 5.xx – 4.xx – 3.xx – 2.xx (Copy all files to folder game)\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
-          "name": "[GAME BP 7.xx exFAT 163 Go EUR v01.009]",
+          "name": "[GAME BP 7.xx exFAT 163 Go EUR v1.009]",
           "url": "https://akirabox.com/LJlGnljX6315/file",
           "group": "Backport 7.xx",
           "version": "01.009",
@@ -47088,7 +47105,7 @@
         },
         {
           "url": "https://vikingfile.com/f/oAyhGzeWcN",
-          "name": "[01/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v01.009]",
+          "name": "[01/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v1.009]",
           "mirror": "Vikingfile",
           "fileName": "[SuperPSX]-DOOM.The.Dark.Ages-PPSA20560-EUR-Game (v01.009)-PS5.part01.rar",
           "sizeBytes": 10737418240,
@@ -47097,7 +47114,7 @@
         },
         {
           "url": "https://vikingfile.com/f/e3oE90dcsE",
-          "name": "[02/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v01.009]",
+          "name": "[02/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v1.009]",
           "mirror": "Vikingfile",
           "fileName": "[SuperPSX]-DOOM.The.Dark.Ages-PPSA20560-EUR-Game (v01.009)-PS5.part02.rar",
           "sizeBytes": 10737418240,
@@ -47106,7 +47123,7 @@
         },
         {
           "url": "https://vikingfile.com/f/rnF8lRf5vG",
-          "name": "[03/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v01.009]",
+          "name": "[03/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v1.009]",
           "mirror": "Vikingfile",
           "fileName": "[SuperPSX]-DOOM.The.Dark.Ages-PPSA20560-EUR-Game (v01.009)-PS5.part03.rar",
           "sizeBytes": 10737418240,
@@ -47115,7 +47132,7 @@
         },
         {
           "url": "https://vikingfile.com/f/ie6Mx6E3Wq",
-          "name": "[04/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v01.009]",
+          "name": "[04/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v1.009]",
           "mirror": "Vikingfile",
           "fileName": "[SuperPSX]-DOOM.The.Dark.Ages-PPSA20560-EUR-Game (v01.009)-PS5.part04.rar",
           "sizeBytes": 10737418240,
@@ -47124,7 +47141,7 @@
         },
         {
           "url": "https://vikingfile.com/f/POFRKEprVQ",
-          "name": "[05/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v01.009]",
+          "name": "[05/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v1.009]",
           "mirror": "Vikingfile",
           "fileName": "[SuperPSX]-DOOM.The.Dark.Ages-PPSA20560-EUR-Game (v01.009)-PS5.part05.rar",
           "sizeBytes": 10737418240,
@@ -47133,7 +47150,7 @@
         },
         {
           "url": "https://vikingfile.com/f/BAKRR68p5D",
-          "name": "[06/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v01.009]",
+          "name": "[06/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v1.009]",
           "mirror": "Vikingfile",
           "fileName": "[SuperPSX]-DOOM.The.Dark.Ages-PPSA20560-EUR-Game (v01.009)-PS5.part06.rar",
           "sizeBytes": 10737418240,
@@ -47142,7 +47159,7 @@
         },
         {
           "url": "https://vikingfile.com/f/llGneJl3OD",
-          "name": "[07/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v01.009]",
+          "name": "[07/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v1.009]",
           "mirror": "Vikingfile",
           "fileName": "[SuperPSX]-DOOM.The.Dark.Ages-PPSA20560-EUR-Game (v01.009)-PS5.part07.rar",
           "sizeBytes": 10737418240,
@@ -47151,7 +47168,7 @@
         },
         {
           "url": "https://vikingfile.com/f/Xx2DTxlkbV",
-          "name": "[08/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v01.009]",
+          "name": "[08/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v1.009]",
           "mirror": "Vikingfile",
           "fileName": "[SuperPSX]-DOOM.The.Dark.Ages-PPSA20560-EUR-Game (v01.009)-PS5.part08.rar",
           "sizeBytes": 10737418240,
@@ -47160,7 +47177,7 @@
         },
         {
           "url": "https://vikingfile.com/f/tCVEb8SEKY",
-          "name": "[09/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v01.009]",
+          "name": "[09/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v1.009]",
           "mirror": "Vikingfile",
           "fileName": "[SuperPSX]-DOOM.The.Dark.Ages-PPSA20560-EUR-Game (v01.009)-PS5.part09.rar",
           "sizeBytes": 10737418240,
@@ -47169,7 +47186,7 @@
         },
         {
           "url": "https://vikingfile.com/f/pMB6gGufnl",
-          "name": "[GAME FPKG PKG APR-EMU Folder 6 Go EUR v01.009]",
+          "name": "[GAME FPKG PKG APR-EMU Folder 6 Go EUR v1.009]",
           "mirror": "Vikingfile",
           "fileName": "[SuperPSX]-DOOM.The.Dark.Ages-PPSA20560-EUR-Game (v01.009)-PS5.part10.rar",
           "sizeBytes": 6549825126,
@@ -47178,7 +47195,7 @@
         },
         {
           "url": "https://1fichier.com/?shqixouh7g1ty2yk6a79&af=4186346",
-          "name": "[01/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v01.009]",
+          "name": "[01/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v1.009]",
           "mirror": "1Fichier",
           "fileName": "[SuperPSX]-DOOM.The.Dark.Ages-PPSA20560-EUR-Game (v01.009)-PS5.part01.rar",
           "sizeBytes": 10737418240,
@@ -47187,7 +47204,7 @@
         },
         {
           "url": "https://1fichier.com/?cjlo510xm0870zeihe06&af=4186346",
-          "name": "[02/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v01.009]",
+          "name": "[02/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v1.009]",
           "mirror": "1Fichier",
           "fileName": "[SuperPSX]-DOOM.The.Dark.Ages-PPSA20560-EUR-Game (v01.009)-PS5.part02.rar",
           "sizeBytes": 10737418240,
@@ -47196,7 +47213,7 @@
         },
         {
           "url": "https://1fichier.com/?k7z41kr46q93p7npar32&af=4186346",
-          "name": "[03/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v01.009]",
+          "name": "[03/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v1.009]",
           "mirror": "1Fichier",
           "fileName": "[SuperPSX]-DOOM.The.Dark.Ages-PPSA20560-EUR-Game (v01.009)-PS5.part03.rar",
           "sizeBytes": 10737418240,
@@ -47205,7 +47222,7 @@
         },
         {
           "url": "https://1fichier.com/?w86lfckegzgonnmdp2f4&af=4186346",
-          "name": "[04/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v01.009]",
+          "name": "[04/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v1.009]",
           "mirror": "1Fichier",
           "fileName": "[SuperPSX]-DOOM.The.Dark.Ages-PPSA20560-EUR-Game (v01.009)-PS5.part04.rar",
           "sizeBytes": 10737418240,
@@ -47214,7 +47231,7 @@
         },
         {
           "url": "https://1fichier.com/?u87jmd988rewgbudrswt&af=4186346",
-          "name": "[05/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v01.009]",
+          "name": "[05/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v1.009]",
           "mirror": "1Fichier",
           "fileName": "[SuperPSX]-DOOM.The.Dark.Ages-PPSA20560-EUR-Game (v01.009)-PS5.part05.rar",
           "sizeBytes": 10737418240,
@@ -47223,7 +47240,7 @@
         },
         {
           "url": "https://1fichier.com/?nz585u8rtege33cbgxs0&af=4186346",
-          "name": "[06/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v01.009]",
+          "name": "[06/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v1.009]",
           "mirror": "1Fichier",
           "fileName": "[SuperPSX]-DOOM.The.Dark.Ages-PPSA20560-EUR-Game (v01.009)-PS5.part06.rar",
           "sizeBytes": 10737418240,
@@ -47232,7 +47249,7 @@
         },
         {
           "url": "https://1fichier.com/?ji4lq2h1knakwv3usszq&af=4186346",
-          "name": "[07/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v01.009]",
+          "name": "[07/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v1.009]",
           "mirror": "1Fichier",
           "fileName": "[SuperPSX]-DOOM.The.Dark.Ages-PPSA20560-EUR-Game (v01.009)-PS5.part07.rar",
           "sizeBytes": 10737418240,
@@ -47241,7 +47258,7 @@
         },
         {
           "url": "https://1fichier.com/?wcjui9dl7zrbi6hflc40&af=4186346",
-          "name": "[08/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v01.009]",
+          "name": "[08/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v1.009]",
           "mirror": "1Fichier",
           "fileName": "[SuperPSX]-DOOM.The.Dark.Ages-PPSA20560-EUR-Game (v01.009)-PS5.part08.rar",
           "sizeBytes": 10737418240,
@@ -47250,7 +47267,7 @@
         },
         {
           "url": "https://1fichier.com/?ecfzxyd635jc88xem9yz&af=4186346",
-          "name": "[09/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v01.009]",
+          "name": "[09/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v1.009]",
           "mirror": "1Fichier",
           "fileName": "[SuperPSX]-DOOM.The.Dark.Ages-PPSA20560-EUR-Game (v01.009)-PS5.part09.rar",
           "sizeBytes": 10737418240,
@@ -47259,7 +47276,7 @@
         },
         {
           "url": "https://1fichier.com/?ye5aam23w5uivtmbwaw9&af=4186346",
-          "name": "[GAME FPKG PKG APR-EMU Folder 6 Go EUR v01.009]",
+          "name": "[GAME FPKG PKG APR-EMU Folder 6 Go EUR v1.009]",
           "mirror": "1Fichier",
           "fileName": "[SuperPSX]-DOOM.The.Dark.Ages-PPSA20560-EUR-Game (v01.009)-PS5.part10.rar",
           "sizeBytes": 6549825126,
@@ -47268,7 +47285,7 @@
         },
         {
           "url": "https://www.rootz.so/d/1uoklM",
-          "name": "[06/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v01.009]",
+          "name": "[06/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v1.009]",
           "mirror": "Rootz",
           "fileName": "[SuperPSX]-DOOM.The.Dark.Ages-PPSA20560-EUR-Game (v01.009)-PS5.part06.rar",
           "sizeBytes": 10737418240,
@@ -47277,7 +47294,7 @@
         },
         {
           "url": "https://www.rootz.so/d/i8W48",
-          "name": "[05/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v01.009]",
+          "name": "[05/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v1.009]",
           "mirror": "Rootz",
           "fileName": "[SuperPSX]-DOOM.The.Dark.Ages-PPSA20560-EUR-Game (v01.009)-PS5.part05.rar",
           "sizeBytes": 10737418240,
@@ -47286,7 +47303,7 @@
         },
         {
           "url": "https://www.rootz.so/d/1ehLNI",
-          "name": "[04/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v01.009]",
+          "name": "[04/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v1.009]",
           "mirror": "Rootz",
           "fileName": "[SuperPSX]-DOOM.The.Dark.Ages-PPSA20560-EUR-Game (v01.009)-PS5.part04.rar",
           "sizeBytes": 10737418240,
@@ -47295,7 +47312,7 @@
         },
         {
           "url": "https://www.rootz.so/d/a4oL2",
-          "name": "[03/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v01.009]",
+          "name": "[03/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v1.009]",
           "mirror": "Rootz",
           "fileName": "[SuperPSX]-DOOM.The.Dark.Ages-PPSA20560-EUR-Game (v01.009)-PS5.part03.rar",
           "sizeBytes": 10737418240,
@@ -47304,7 +47321,7 @@
         },
         {
           "url": "https://www.rootz.so/d/1ml32G",
-          "name": "[02/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v01.009]",
+          "name": "[02/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v1.009]",
           "mirror": "Rootz",
           "fileName": "[SuperPSX]-DOOM.The.Dark.Ages-PPSA20560-EUR-Game (v01.009)-PS5.part02.rar",
           "sizeBytes": 10737418240,
@@ -47313,7 +47330,7 @@
         },
         {
           "url": "https://www.rootz.so/d/mAMrY",
-          "name": "[01/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v01.009]",
+          "name": "[01/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v1.009]",
           "mirror": "Rootz",
           "fileName": "[SuperPSX]-DOOM.The.Dark.Ages-PPSA20560-EUR-Game (v01.009)-PS5.part01.rar",
           "sizeBytes": 10737418240,
@@ -47322,7 +47339,7 @@
         },
         {
           "url": "https://www.rootz.so/d/S16bw",
-          "name": "[GAME FPKG PKG APR-EMU Folder 6 Go EUR v01.009]",
+          "name": "[GAME FPKG PKG APR-EMU Folder 6 Go EUR v1.009]",
           "mirror": "Rootz",
           "fileName": "[SuperPSX]-DOOM.The.Dark.Ages-PPSA20560-EUR-Game (v01.009)-PS5.part10.rar",
           "sizeBytes": 6549825126,
@@ -47331,7 +47348,7 @@
         },
         {
           "url": "https://www.rootz.so/d/1qmtto",
-          "name": "[09/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v01.009]",
+          "name": "[09/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v1.009]",
           "mirror": "Rootz",
           "fileName": "[SuperPSX]-DOOM.The.Dark.Ages-PPSA20560-EUR-Game (v01.009)-PS5.part09.rar",
           "sizeBytes": 10737418240,
@@ -47340,7 +47357,7 @@
         },
         {
           "url": "https://www.rootz.so/d/1ijCEq",
-          "name": "[08/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v01.009]",
+          "name": "[08/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v1.009]",
           "mirror": "Rootz",
           "fileName": "[SuperPSX]-DOOM.The.Dark.Ages-PPSA20560-EUR-Game (v01.009)-PS5.part08.rar",
           "sizeBytes": 10737418240,
@@ -47349,7 +47366,7 @@
         },
         {
           "url": "https://www.rootz.so/d/e6fCa",
-          "name": "[07/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v01.009]",
+          "name": "[07/09 GAME FPKG PKG APR-EMU Folder 10 Go EUR v1.009]",
           "mirror": "Rootz",
           "fileName": "[SuperPSX]-DOOM.The.Dark.Ages-PPSA20560-EUR-Game (v01.009)-PS5.part07.rar",
           "sizeBytes": 10737418240,
@@ -47366,16 +47383,7 @@
           "mirror": "Gofile"
         },
         {
-          "name": "[UPD BP 4.xx EUR v01.009.000]",
-          "url": "https://akirabox.to/downloads",
-          "group": "Backport 4.xx",
-          "version": "01.009.000",
-          "region": "EUR",
-          "editionId": "PPSA20560",
-          "mirror": "Akia"
-        },
-        {
-          "name": "[UPD FPKG PKG APR-EMU Folder EUR v01.009]",
+          "name": "[UPD FPKG PKG APR-EMU Folder EUR v1.009]",
           "url": "https://gofile.io/d/c3DJ4y",
           "group": "Standard",
           "version": "01.009",
@@ -47384,7 +47392,7 @@
           "mirror": "Gofile"
         },
         {
-          "name": "[UPD FPKG PKG APR-EMU Folder EUR v01.009]",
+          "name": "[UPD FPKG PKG APR-EMU Folder EUR v1.009]",
           "url": "https://www.mediafire.com/file/ill22hs2x6vwgxp/[DLPSGAME.COM]-PPSA20560.rar/file",
           "group": "Standard",
           "version": "01.009",
@@ -47394,7 +47402,7 @@
           "mirror": "Mediafire"
         },
         {
-          "name": "[UPD FPKG PKG APR-EMU Folder EUR v01.009]",
+          "name": "[UPD FPKG PKG APR-EMU Folder EUR v1.009]",
           "url": "https://rootz.so/d/2FbSKm",
           "group": "Standard",
           "version": "01.009",
@@ -47404,17 +47412,18 @@
           "mirror": "Rootz"
         },
         {
-          "name": "[UPD FPKG PKG APR-EMU Folder v01.009]",
+          "name": "[UPD FPKG PKG APR-EMU Folder v1.009]",
           "url": "https://www.keepshield.org/safe/0aed0b8b",
           "group": "Standard",
           "version": "01.009",
           "mirror": "Mulithost"
         },
         {
-          "name": "[DLC exFAT]",
+          "name": "[DLC FPKG]",
           "url": "https://link-vault.org/c/y9S7KEEG#DataNodes",
           "group": "exFAT · DLC",
-          "mirror": "Data"
+          "mirror": "Data",
+          "fileName": "DOOM The Dark Ages Premium Edition (v01.016) - DLCs (PKG) - PPSA20560 - FPKG + Dump"
         },
         {
           "name": "[DLC exFAT 2 Mo]",
@@ -47433,7 +47442,7 @@
           "mirror": "Filek"
         },
         {
-          "name": "[DLC BP 28 Mo EUR v01.009]",
+          "name": "[DLC BP 28 Mo EUR v1.009]",
           "url": "https://www.mediafire.com/file/erihnt86ecj1ctk/[DLPSGAME.COM]-PPSA20560_4xx+_dlc_by_kira.rar/file",
           "group": "Standard",
           "version": "01.009",
@@ -47444,7 +47453,7 @@
           "sizeBytes": 29739714
         },
         {
-          "name": "[DLC FPKG PKG APR-EMU Folder BP 28 Mo EUR v01.009]",
+          "name": "[DLC FPKG PKG APR-EMU Folder BP 28 Mo EUR v1.009]",
           "url": "https://akirabox.com/rk9zKao85m0l/file",
           "group": "Standard",
           "version": "01.009",
@@ -47455,7 +47464,7 @@
           "mirror": "Akia"
         },
         {
-          "name": "[DLC FPKG PKG APR-EMU Folder BP 30 Mo EUR v01.009]",
+          "name": "[DLC FPKG PKG APR-EMU Folder BP 30 Mo EUR v1.009]",
           "url": "https://1fichier.com/?c66x4geuc6zsw4ga8pi4",
           "group": "Standard",
           "version": "01.009",
@@ -47466,7 +47475,7 @@
           "mirror": "1File"
         },
         {
-          "name": "[DLC FPKG PKG APR-EMU Folder BP EUR v01.009]",
+          "name": "[DLC FPKG PKG APR-EMU Folder BP EUR v1.009]",
           "url": "https://rootz.so/d/yXeuO",
           "group": "Standard",
           "version": "01.009",
@@ -47476,7 +47485,7 @@
           "mirror": "Rootz"
         },
         {
-          "name": "[DLC BP 37 Mo EUR v01.009]",
+          "name": "[DLC BP 37 Mo EUR v1.009]",
           "url": "https://vikingfile.com/f/Y0IjV3281D",
           "group": "Backport",
           "version": "01.009",
@@ -47485,7 +47494,7 @@
           "sizeBytes": 38965084
         },
         {
-          "name": "[DLC BP fix EUR v01.009]",
+          "name": "[DLC BP fix EUR v1.009]",
           "url": "https://www.rootz.so/d/1Q7X4y",
           "group": "Backport",
           "version": "01.009",
@@ -47493,7 +47502,7 @@
           "mirror": "Rootz"
         },
         {
-          "name": "[DLC BP 39 Mo EUR v01.009]",
+          "name": "[DLC BP 39 Mo EUR v1.009]",
           "url": "https://1fichier.com/?y3cslt5jzlhw33nhsoz0&af=4186346",
           "group": "Backport",
           "version": "01.009",
@@ -47502,7 +47511,7 @@
           "mirror": "1File"
         },
         {
-          "name": "[DLC FPKG PKG APR-EMU Folder 92 Go EUR v01.009]",
+          "name": "[DLC FPKG PKG APR-EMU Folder 92 Go EUR v1.009]",
           "url": "https://1fichier.com/?tbpas9dpv4rggkoms1j3",
           "group": "Standard",
           "version": "01.009",
@@ -47527,7 +47536,7 @@
           "fileName": "DOOM The Dark Ages Premium Edition (v01.016) - BP 4.xx - PPSA20560 - FPKG"
         },
         {
-          "name": "[FIX BP 9.xx 28 Mo EUR v01.009]",
+          "name": "[FIX BP 9.xx 28 Mo EUR v1.009]",
           "url": "https://www.mediafire.com/file/8af34gt5hrfq70p/[DLPSGAME.COM]-PPSA20560-backport+[+9.xx+to+2.xx+].rar/file",
           "group": "Standard",
           "version": "01.009",
@@ -47538,7 +47547,7 @@
           "mirror": "Mediafire"
         },
         {
-          "name": "[FIX FPKG PKG APR-EMU Folder BP 28 Mo EUR v01.009]",
+          "name": "[FIX FPKG PKG APR-EMU Folder BP 28 Mo EUR v1.009]",
           "url": "https://akirabox.com/2WVGrBa1WGkx/file",
           "group": "Standard",
           "version": "01.009",
@@ -47549,7 +47558,7 @@
           "mirror": "Akia"
         },
         {
-          "name": "[FIX FPKG PKG APR-EMU Folder BP 30 Mo EUR v01.009]",
+          "name": "[FIX FPKG PKG APR-EMU Folder BP 30 Mo EUR v1.009]",
           "url": "https://1fichier.com/?9kaidna97imtqnbg17my",
           "group": "Standard",
           "version": "01.009",
@@ -47560,7 +47569,7 @@
           "mirror": "1File"
         },
         {
-          "name": "[FIX FPKG PKG APR-EMU Folder BP EUR v01.009]",
+          "name": "[FIX FPKG PKG APR-EMU Folder BP EUR v1.009]",
           "url": "https://rootz.so/d/u2in2",
           "group": "Standard",
           "version": "01.009",
@@ -47570,7 +47579,7 @@
           "mirror": "Rootz"
         },
         {
-          "name": "[FIX FPKG PKG APR-EMU Folder 30 Mo EUR v01.009]",
+          "name": "[FIX FPKG PKG APR-EMU Folder 30 Mo EUR v1.009]",
           "url": "https://1fichier.com/?hvv0g8y7ihm8wfglwagv",
           "group": "Standard",
           "version": "01.009",
@@ -47581,7 +47590,7 @@
           "mirror": "1File"
         },
         {
-          "name": "[#01 FIX BP 37 Mo EUR v01.009]",
+          "name": "[#01 FIX BP 37 Mo EUR v1.009]",
           "url": "https://vikingfile.com/f/4xOaGqLHwt",
           "group": "Backport",
           "version": "01.009",
@@ -47590,7 +47599,7 @@
           "sizeBytes": 38839255
         },
         {
-          "name": "[#01 FIX BP EUR v01.009]",
+          "name": "[#01 FIX BP EUR v1.009]",
           "url": "https://www.rootz.so/d/1U9NwW",
           "group": "Backport",
           "version": "01.009",
@@ -47598,7 +47607,7 @@
           "mirror": "Rootz"
         },
         {
-          "name": "[#01 FIX BP 39 Mo EUR v01.009]",
+          "name": "[#01 FIX BP 39 Mo EUR v1.009]",
           "url": "https://1fichier.com/?le7fi6bu9lyfaf9928br&af=4186346",
           "group": "Backport",
           "version": "01.009",
@@ -47607,7 +47616,7 @@
           "mirror": "1File"
         },
         {
-          "name": "[#02 FIX BP 37 Mo EUR v01.009]",
+          "name": "[#02 FIX BP 37 Mo EUR v1.009]",
           "url": "https://vikingfile.com/f/Tijaqr3jyT",
           "group": "Backport",
           "version": "01.009",
@@ -47616,7 +47625,7 @@
           "sizeBytes": 39311114
         },
         {
-          "name": "[#02 FIX BP EUR v01.009]",
+          "name": "[#02 FIX BP EUR v1.009]",
           "url": "https://www.rootz.so/d/LV06q",
           "group": "Backport",
           "version": "01.009",
@@ -47624,7 +47633,7 @@
           "mirror": "Rootz"
         },
         {
-          "name": "[#02 FIX BP 39 Mo EUR v01.009]",
+          "name": "[#02 FIX BP 39 Mo EUR v1.009]",
           "url": "https://1fichier.com/?ezwr66zwyq1qegnq15cy&af=4186346",
           "group": "Backport",
           "version": "01.009",
@@ -49336,6 +49345,39 @@
       "formatLabel": "FPKG · exFAT · Backport"
     },
     {
+      "titleId": "PPSA08586",
+      "title": "DRAGON BALL XENOVERSE 2 Special Edition",
+      "version": "01.006",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/DRAGON_BALL_XENOVERSE_2_SE.avif",
+      "description": "Format: Backport\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
+      "downloadLinks": [
+        {
+          "name": "[GAME exFAT Dump]",
+          "url": "https://link-vault.org/c/ygFRpxMH#DataNodes",
+          "group": "exFAT · Dump",
+          "mirror": "Data"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx]",
+          "url": "https://link-vault.org/c/3eeagwlQ#AkiraBox",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Akia"
+        }
+      ],
+      "sizeBytes": 41875931136,
+      "downloadSource": "https://phoenixdl.com",
+      "source": [
+        "Backport"
+      ],
+      "fileFormat": [
+        "Backport"
+      ],
+      "_enrichedAt": "2026-12-05T05:12:23.505940+00:00",
+      "_rawgMatched": false,
+      "formatLabel": "Backport"
+    },
+    {
       "titleId": "PPSA08083",
       "title": "Dragon Ball Z Kakarot",
       "version": "01.000",
@@ -49483,12 +49525,6 @@
           "mirror": "Akia"
         },
         {
-          "name": "[GAME exFAT]",
-          "url": "https://vikingfile.com/f/FsPFEuqPjp",
-          "group": "exFAT",
-          "mirror": "Viki"
-        },
-        {
           "name": "[GAME exFAT 79 Go USA]",
           "url": "https://datanodes.to/26w9yvhheume",
           "group": "exFAT",
@@ -49609,12 +49645,6 @@
           "fileName": "PPSA15211.exfat",
           "sizeBytes": 67753109094,
           "mirror": "Akia"
-        },
-        {
-          "name": "[GAME exFAT]",
-          "url": "https://vikingfile.com/f/y0U3kEUnkk",
-          "group": "exFAT",
-          "mirror": "Viki"
         },
         {
           "name": "[GAME exFAT 63 Go USA]",
@@ -50900,7 +50930,7 @@
       "title": "Dragons Dogma 2 Dark Arisen",
       "version": "04.000",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Dragons_Dogma_2_DA.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Dragons_Dogma_2_DA.avif",
       "description": "Format: FPKG · exFAT · Backport\nTags: PPSA09663, v4.000, 4.xx, EUR\nSize: 55 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -55579,7 +55609,7 @@
       "title": "EA SPORTS UFC 6 Ultimate Edition",
       "version": "01.005.000",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/EA_SPORTS_UFC_6_UE.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/EA_SPORTS_UFC_6_UE.avif",
       "description": "Format: FPKG · APR-EMU · Backport\nTags: PPSA23566, v1.005.000, 4.xx, EUR\nSize: 167 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -56320,9 +56350,21 @@
       "downloadLinks": [
         {
           "name": "[GAME exFAT BP 4.xx]",
-          "url": "https://vikingfile.com/f/rkEjlTYtBu",
+          "url": "https://akirabox.com/obj3j7OdPzDx/file",
           "group": "exFAT · Backport 4.xx",
-          "mirror": "Viki"
+          "mirror": "Akia"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx]",
+          "url": "https://datanodes.to/xj024ppcyjni",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Data"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx]",
+          "url": "https://datavaults.co/9oh5if0dzuek",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Vault"
         },
         {
           "name": "[GAME exFAT BP EUR v1.000]",
@@ -59186,12 +59228,6 @@
           "editionId": "PPSA15671"
         },
         {
-          "name": "[GAME PKG Folder]",
-          "url": "https://akirabox.com/1RgzR7ARGbpB/file",
-          "group": "Standard",
-          "mirror": "Akia"
-        },
-        {
           "name": "[UPD PKG Folder USA v1.027]",
           "url": "https://gofile.io/d/PfmwTt",
           "group": "Standard",
@@ -59513,7 +59549,7 @@
       "title": "EVERYBODYS GOLF Hot Shots",
       "version": "01.017.000",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/EVERYBODYS_GOLF_Hot_Shots.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/EVERYBODYS_GOLF_Hot_Shots.avif",
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA26145, v1.017.000, 4.xx, USA\nSize: 45 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -61152,15 +61188,45 @@
         },
         {
           "name": "[GAME exFAT Dump]",
-          "url": "https://vikingfile.com/f/4bsjoMRrxp",
+          "url": "https://datanodes.to/cdstxasfxx3z",
           "group": "exFAT · Dump",
+          "mirror": "Data"
+        },
+        {
+          "name": "[GAME exFAT Dump]",
+          "url": "https://filekeeper.net/9molr4f65p9q",
+          "group": "exFAT · Dump",
+          "mirror": "Filek"
+        },
+        {
+          "name": "[GAME exFAT Dump]",
+          "url": "https://datavaults.co/w6wp9dwciny2",
+          "group": "exFAT · Dump",
+          "mirror": "Vault"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx]",
+          "url": "https://vikingfile.com/f/MQOHVfDwMx",
+          "group": "exFAT · Backport 4.xx",
           "mirror": "Viki"
         },
         {
           "name": "[GAME exFAT BP 4.xx]",
-          "url": "https://akirabox.com/9QWmpAr7L3EB/file",
+          "url": "https://datanodes.to/xk905zjezp5g",
           "group": "exFAT · Backport 4.xx",
-          "mirror": "Akia"
+          "mirror": "Data"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx]",
+          "url": "https://filekeeper.net/9jnmq8g8wh8o",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Filek"
+        },
+        {
+          "name": "[#01 GAME exFAT BP 4.xx]",
+          "url": "https://datavaults.co/xf2bqbiefu3e",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Vault"
         },
         {
           "name": "[GAME exFAT BP 4.xx 76 Go]",
@@ -61195,7 +61261,7 @@
           "mirror": "Filek"
         },
         {
-          "name": "[#01 GAME exFAT BP 4.xx]",
+          "name": "[#02 GAME exFAT BP 4.xx]",
           "url": "https://datavaults.co/160fyetpz3wy",
           "group": "exFAT · Backport 4.xx",
           "fileName": "PPSA24662 exfat",
@@ -61234,7 +61300,7 @@
           "sizeBytes": 71725953843
         },
         {
-          "name": "[#02 GAME exFAT BP 4.xx]",
+          "name": "[#03 GAME exFAT BP 4.xx]",
           "url": "https://datavaults.co/z1f4anuzbu73",
           "group": "exFAT · Backport 4.xx",
           "mirror": "Vault",
@@ -61622,7 +61688,7 @@
       "title": "F1 Manager 2022",
       "version": "01.013.000",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/F1_Manager_2022.webp",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/F1_Manager_2022.webp",
       "description": "Format: FPKG · exFAT\nTags: PPSA06139, v1.013.000, 4.xx, EUR\nSize: 36 GB\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -62230,13 +62296,15 @@
           "mirror": "Rootz"
         },
         {
-          "name": "[UPD exFAT BP JPN v2.020]",
+          "name": "[UPD exFAT BP 11 Go JPN v2.020]",
           "url": "https://akirabox.to/Z9dzBXVwPmk1/file",
           "group": "Standard",
           "version": "02.020.000",
           "region": "JPN",
           "editionId": "PPSA27625",
-          "mirror": "Akia"
+          "mirror": "Akia",
+          "fileName": "(DLPSGAME.COM)-PPSA27625 ZSTD.rar",
+          "sizeBytes": 11574936862
         },
         {
           "name": "[UPD exFAT BP JPN v2.020]",
@@ -66345,7 +66413,7 @@
       "title": "Five Nights at Freddys Into the Pit",
       "version": "02.000.001",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Five_Nights_at_Freddys_Into_the_Pit.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Five_Nights_at_Freddys_Into_the_Pit.avif",
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA18431, v2.000.001, 4.xx, 9.xx, USA\nSize: 4 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -67187,7 +67255,7 @@
       "title": "Foreclosed",
       "version": "01.002.000",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Foreclosed.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Foreclosed.avif",
       "description": "Format: FPKG · exFAT\nTags: PPSA02483, v1.002.000, 3.xx, 2.xx, USA\nSize: 1 GB\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -67237,7 +67305,7 @@
       "title": "Forest Grove",
       "version": "01.001.000",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Forest_Grove.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Forest_Grove.avif",
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA07663, v1.001.000, 4.xx, 6.xx, EUR\nSize: 2 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -68763,7 +68831,7 @@
       "title": "Front Mission 1st Remake",
       "version": "03.001.000",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Front_Mission_1st_Remake.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Front_Mission_1st_Remake.avif",
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA16439, v3.001.000, 4.xx, 6.xx, USA\nSize: 15 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -73968,7 +74036,7 @@
       "title": "Godzilla Destroy All Monsters Melee Remastered",
       "version": "01.000.000",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Godzilla_Destroy_All_Monsters_Melee_Remastered.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Godzilla_Destroy_All_Monsters_Melee_Remastered.avif",
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA35245, v1.000.000, 4.xx, 5.xx, USA\nSize: 10 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -74007,7 +74075,7 @@
       "title": "Golfing Over It with Alva Majo",
       "version": "01.000.000",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Golfing_Over_It_with_Alva_Majo.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Golfing_Over_It_with_Alva_Majo.avif",
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA27950, v1.000.000, 4.xx, USA\nSize: 266 MB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -74047,7 +74115,7 @@
       "title": "Goodnight Universe",
       "version": "01.002",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Goodnight_Universe.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Goodnight_Universe.avif",
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA29727, v1.002, 4.xx, USA\nSize: 5 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -75826,26 +75894,29 @@
       "title": "Grand Theft Auto IV Complete Edition (Unofficial Port)",
       "version": "01.000",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/GTA4.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/GTA4.jpg",
       "description": "Format: exFAT\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
           "name": "[GAME exFAT Dump]",
           "url": "https://link-vault.org/c/syGA7eFa#DataNodes",
           "group": "exFAT · Dump",
-          "mirror": "Data"
+          "mirror": "Data",
+          "fileName": "Grand Theft Auto IV Complete Edition (Unofficial Port)(v01.000) - PPSA94004 - Dump"
         },
         {
-          "name": "[#01 GAME exFAT]",
+          "name": "[GAME FPKG]",
           "url": "https://link-vault.org/c/2Fswo5th#AkiraBox",
           "group": "exFAT",
-          "mirror": "Akia"
+          "mirror": "Akia",
+          "fileName": "Grand Theft Auto IV Complete Edition (Unofficial Port)(v01.000) - PPSA94004 - FPKG"
         },
         {
-          "name": "[#02 GAME exFAT]",
+          "name": "[GAME exFAT]",
           "url": "https://link-vault.org/c/lVizDAog#AkiraBox",
           "group": "exFAT",
-          "mirror": "Akia"
+          "mirror": "Akia",
+          "fileName": "Grand Theft Auto IV Complete Edition (Unofficial Port)(v01.000) - PPSA94004 - exFAT"
         }
       ],
       "sizeBytes": 19327352832,
@@ -78163,14 +78234,15 @@
       "title": "Grounded Fully Yoked Edition",
       "version": "02.000.018",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Grounded.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Grounded.avif",
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA17008, v2.000.018, 4.xx, 9.xx, EUR\nSize: 23 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
-          "name": "[GAME exFAT Dump]",
+          "name": "[FIX exFAT Dump BP]",
           "url": "https://link-vault.org/c/KNmRNuuq#DataNodes",
           "group": "exFAT · Dump",
-          "mirror": "Data"
+          "mirror": "Data",
+          "fileName": "Grounded Fully Yoked Edition (v02.000.018) - BP 4.xx - PPSA17008 - Dump"
         },
         {
           "name": "[FIX FPKG BP 4.xx]",
@@ -79900,7 +79972,7 @@
       "title": "Haste",
       "version": "01.002",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Haste.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Haste.avif",
       "description": "Format: FPKG · APR-EMU · Backport\nTags: PPSA30035, v1.002, 4.xx, EUR\nSize: 6 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -83056,12 +83128,6 @@
           "sizeBytes": 124543314165
         },
         {
-          "name": "[GAME exFAT BP]",
-          "url": "https://vikingfile.com/f/ytlAdbExPm",
-          "group": "exFAT · Backport",
-          "mirror": "Viki"
-        },
-        {
           "name": "[GAME exFAT BP 116 Go]",
           "url": "https://datanodes.to/w815mry9bvvk",
           "group": "exFAT · Backport",
@@ -85745,7 +85811,7 @@
       "title": "Human Fall Flat",
       "version": "01.017.000",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Human_Fall_Flat.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Human_Fall_Flat.avif",
       "description": "Format: FPKG · exFAT\nTags: PPSA02429, v1.017.000, 4.xx\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -93046,7 +93112,7 @@
       "title": "Keylocker",
       "version": "01.000.008",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Keylocker.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Keylocker.avif",
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA23172, v1.000.008, 4.xx, USA\nSize: 774 MB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -94592,7 +94658,7 @@
       "title": "Kunitsu-Gami Path of the Goddess",
       "version": "01.410",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Kunitsu-Gami_Path_of_the_Goddess.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Kunitsu-Gami_Path_of_the_Goddess.avif",
       "description": "Format: FPKG · APR-EMU · Backport\nTags: PPSA19577, v1.410, 8.xx, 4.xx, EUR\nSize: 36 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -94649,7 +94715,7 @@
       "title": "Kusan City of Wolves",
       "version": "01.001.004",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Kusan_City_of_Wolves.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Kusan_City_of_Wolves.avif",
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA29617, v1.001.004, 4.xx, USA\nSize: 13 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -94725,7 +94791,7 @@
       "title": "Laika Aged Through Blood",
       "version": "04.000.000",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Laika_Aged_Through_Blood.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Laika_Aged_Through_Blood.avif",
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA17775, v4.000.000, 4.xx, 7.xx, EUR\nSize: 15 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -100433,12 +100499,6 @@
           "sizeBytes": 27992449351
         },
         {
-          "name": "[GAME exFAT BP]",
-          "url": "https://vikingfile.com/f/XkiG2vMkBp",
-          "group": "exFAT · Backport",
-          "mirror": "Viki"
-        },
-        {
           "name": "[GAME PKG USA]",
           "url": "https://vikingfile.com/f/2hlmuAlxRy",
           "group": "Standard",
@@ -100479,12 +100539,6 @@
           "mirror": "Akia",
           "fileName": "All_6DLCs_Pkykzhack.rar",
           "sizeBytes": 5788139
-        },
-        {
-          "name": "[DLC exFAT]",
-          "url": "https://vikingfile.com/f/Sx06PutuWZ",
-          "group": "exFAT · DLC",
-          "mirror": "Viki"
         },
         {
           "name": "[FIX BP 39 Mo USA]",
@@ -102190,7 +102244,7 @@
       "title": "Lost Ember Rekindled Edition",
       "version": "01.100.011",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Lost_Ember_Rekindled_Edition.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Lost_Ember_Rekindled_Edition.avif",
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA33829, v1.100.011, 4.xx, 5.xx, EUR\nSize: 17 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -109001,6 +109055,45 @@
       "formatLabel": "exFAT · PKG · Backport"
     },
     {
+      "titleId": "PPSA95454",
+      "title": "Max Payne 3 Complete Edition RePrescribed",
+      "version": "01.005",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Max_Payne_3_RePrescribed.webp",
+      "description": "Format: exFAT\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
+      "downloadLinks": [
+        {
+          "name": "[GAME exFAT Dump]",
+          "url": "https://link-vault.org/c/NTrqm8-9#DataNodes",
+          "group": "exFAT · Dump",
+          "mirror": "Data"
+        },
+        {
+          "name": "[#01 GAME exFAT]",
+          "url": "https://link-vault.org/c/i7llhIyR#AkiraBox",
+          "group": "exFAT",
+          "mirror": "Akia"
+        },
+        {
+          "name": "[#02 GAME exFAT]",
+          "url": "https://link-vault.org/c/N-D01fp7#AkiraBox",
+          "group": "exFAT",
+          "mirror": "Akia"
+        }
+      ],
+      "sizeBytes": 21474836480,
+      "downloadSource": "https://phoenixdl.com",
+      "source": [
+        "exFAT"
+      ],
+      "fileFormat": [
+        "exFAT"
+      ],
+      "_enrichedAt": "2026-12-05T05:12:23.619219+00:00",
+      "_rawgMatched": false,
+      "formatLabel": "exFAT"
+    },
+    {
       "titleId": "PPSA14464",
       "title": "Mayhem Brawler",
       "version": "02.000",
@@ -111392,7 +111485,7 @@
       "title": "METAL SLUG ATTACK RELOADED",
       "version": "01.001.000",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/METAL_SLUG_ATTACK_RELOADED.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/METAL_SLUG_ATTACK_RELOADED.avif",
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA15476, v1.001.000, 4.xx, JPN\nSize: 7 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -112591,7 +112684,7 @@
       "title": "Mighty Goose",
       "version": "02.000.001",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Mighty_Goose.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Mighty_Goose.avif",
       "description": "Format: FPKG · exFAT\nTags: PPSA03463, v2.000.001, 4.xx, EUR\nSize: 224 MB\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -115017,7 +115110,7 @@
       "title": "Monster Hunter Rise + Sunbreak Deluxe",
       "version": "16.000.002",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Monster_Hunter_Rise_Sunbreak_Deluxe.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Monster_Hunter_Rise_Sunbreak_Deluxe.avif",
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA08035, v16.000.002, 5.xx, 4.xx, EUR\nSize: 40 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -118484,7 +118577,7 @@
       "title": "MudRunner American Wilds Edition",
       "version": "01.000.000",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/MudRunner_AWE.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/MudRunner_AWE.avif",
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA35314, v1.000.000, 4.xx, USA\nSize: 2 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -119477,20 +119570,21 @@
       "title": "MY HERO ACADEMIA Alls Justice Ultimate Edition",
       "version": "01.000.007",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/MY_HERO_ACADEMIA_Alls_Justice_UE.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/MY_HERO_ACADEMIA_Alls_Justice_UE.avif",
       "description": "Format: Backport\nTags: PPSA26175, v1.000.007\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
-        {
-          "name": "[GAME exFAT Dump]",
-          "url": "https://link-vault.org/c/9bYFXzUs#DataNodes",
-          "group": "exFAT · Dump",
-          "mirror": "Data"
-        },
         {
           "name": "[GAME exFAT BP 4.xx]",
           "url": "https://link-vault.org/c/4YF5XbqD#AkiraBox",
           "group": "exFAT · Backport 4.xx",
           "mirror": "Akia"
+        },
+        {
+          "name": "[FIX exFAT Dump BP]",
+          "url": "https://link-vault.org/c/9bYFXzUs#DataNodes",
+          "group": "exFAT · Dump",
+          "mirror": "Data",
+          "fileName": "MY HERO ACADEMIA Alls Justice Ultimate Edition (v01.000.007) - BP 4.xx - PPSA26175 - Dump"
         }
       ],
       "sizeBytes": 48318382080,
@@ -122624,6 +122718,12 @@
           "sizeBytes": 33264521707
         },
         {
+          "name": "[GAME exFAT BP 4.xx]",
+          "url": "https://vikingfile.com/f/89suBBgK5i",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Viki"
+        },
+        {
           "name": "[GAME exFAT BP 4.xx 31 Go]",
           "url": "https://datanodes.to/cljk2miv2ylt",
           "group": "exFAT · Backport 4.xx",
@@ -123039,7 +123139,7 @@
       "title": "Neon Inferno",
       "version": "01.000.003",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Neon_Inferno.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Neon_Inferno.avif",
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA31665, v1.000.003, 4.xx, USA\nSize: 3 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -125349,7 +125449,7 @@
       "title": "Nine Sols",
       "version": "01.600.000",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Nine_Sols.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Nine_Sols.avif",
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA25414, v1.600.000, 4.xx, 9.xx, JPN\nSize: 28 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -127848,6 +127948,14 @@
           "mirror": "Buzz",
           "fileName": "PPSA22652.7z",
           "sizeBytes": 8772470702
+        },
+        {
+          "name": "[GAME FPKG 9 Go]",
+          "url": "https://akirabox.com/1RgzR7ARGbpB/file",
+          "group": "Standard",
+          "mirror": "Akia",
+          "fileName": "PPSA22652-Compressed.7z",
+          "sizeBytes": 9244917104
         },
         {
           "name": "[UPD FPKG 9 Go v2.003.245]",
@@ -131329,7 +131437,7 @@
       "title": "Oxide Room 208",
       "version": "01.007.000",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Oxide_Room_208.png",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Oxide_Room_208.png",
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA28979, v1.007.000, 4.xx, 5.xx, EUR\nSize: 18 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -132985,7 +133093,7 @@
       "title": "Patapon 3",
       "version": "01.000.003",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Patapon_3.webp",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Patapon_3.webp",
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA14322, v1.000.003, 4.xx, USA\nSize: 2 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -134881,7 +134989,7 @@
       "title": "Planet Zoo 2 Deluxe Edition",
       "version": "01.000.000",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Planet_Zoo_2_DE.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Planet_Zoo_2_DE.avif",
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA29934, v1.000.000, 4.xx, EUR\nSize: 49 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -136229,12 +136337,6 @@
           "mirror": "Filek"
         },
         {
-          "name": "[GAME exFAT Dump]",
-          "url": "https://akirabox.com/gXeGOAwaA3Aa/file",
-          "group": "exFAT · Dump",
-          "mirror": "Akia"
-        },
-        {
           "name": "[#01 GAME exFAT Dump]",
           "url": "https://fileditchfiles.st/balpha25/47f8c8cfe7361e9a491f/PPSA25063.7z",
           "group": "exFAT · Dump",
@@ -136245,12 +136347,6 @@
           "url": "https://vikingfile.com/f/W1MP1dRI4L",
           "group": "exFAT · Dump",
           "mirror": "Viki"
-        },
-        {
-          "name": "[GAME exFAT BP 4.xx]",
-          "url": "https://akirabox.com/0rpmvpBYgzRg/file",
-          "group": "exFAT · Backport 4.xx",
-          "mirror": "Akia"
         },
         {
           "name": "[#01 GAME exFAT BP 4.xx]",
@@ -136586,7 +136682,7 @@
       "title": "Port World (Unofficial Port)",
       "version": "01.000",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Port_World.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Port_World.jpg",
       "description": "Format: exFAT\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -136596,16 +136692,18 @@
           "mirror": "Data"
         },
         {
-          "name": "[#01 GAME exFAT]",
+          "name": "[GAME FPKG]",
           "url": "https://link-vault.org/c/47ypYjQS#AkiraBox",
           "group": "exFAT",
-          "mirror": "Akia"
+          "mirror": "Akia",
+          "fileName": "Port World (Unofficial Port)(v01.000) - PPSA99180 - FPKG"
         },
         {
-          "name": "[#02 GAME exFAT]",
+          "name": "[GAME exFAT]",
           "url": "https://link-vault.org/c/bsK4x9fv#AkiraBox",
           "group": "exFAT",
-          "mirror": "Akia"
+          "mirror": "Akia",
+          "fileName": "Port World (Unofficial Port)(v01.000) - PPSA99180 - exFAT"
         }
       ],
       "sizeBytes": 25769803776,
@@ -136763,7 +136861,7 @@
       "title": "POSTAL Brain Damaged",
       "version": "01.000.007",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/POSTAL_Brain_Damaged.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/POSTAL_Brain_Damaged.avif",
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA18144, v1.000.007, 4.xx, 7.xx, USA\nSize: 13 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -139662,7 +139760,7 @@
       "title": "QUBE 2 Ultimate Edition",
       "version": "01.000.001",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Q.U.B.E.2_Ultimate_Edition.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Q.U.B.E.2_Ultimate_Edition.avif",
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA06246, v1.000.001, 4.xx, USA\nSize: 6 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -148999,7 +149097,7 @@
       "title": "Risk of Rain 2",
       "version": "01.004.100",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Risk_of_Rain_2.webp",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Risk_of_Rain_2.webp",
       "description": "Format: FPKG · PKG · Backport\nTags: PPSA06516, v1.004.100, 4.xx, EUR\nSize: 3 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -155102,7 +155200,7 @@
       "title": "Serious Sam Siberian Mayhem",
       "version": "01.000.002",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Serious_Sam_Siberian_Mayhem.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Serious_Sam_Siberian_Mayhem.avif",
       "description": "Format: FPKG · exFAT · Backport 4.xx\nTags: PPSA07020, v1.000.002, 4.xx, USA\nSize: 20 GB\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -155378,7 +155476,7 @@
       "title": "Shadow Gambit The Cursed Crew Complete Edition",
       "version": "01.002.004",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Shadow_Gambit_The_Cursed_Crew_CE.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Shadow_Gambit_The_Cursed_Crew_CE.avif",
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA13896, v1.002.004, 4.xx, ASIA\nSize: 27 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -156477,7 +156575,7 @@
       "title": "Sherlock Holmes The Awakened Deluxe Edition",
       "version": "01.002",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Sherlock_Holmes_The_Awakened_DE.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Sherlock_Holmes_The_Awakened_DE.avif",
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA08069, v1.002, 4.xx, EUR\nSize: 40 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -156843,7 +156941,7 @@
       "title": "Shing!",
       "version": "01.003.000",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Shing.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Shing.avif",
       "description": "Format: FPKG · exFAT\nTags: PPSA02957, v1.003.000, 6.xx, 2.xx, USA\nSize: 7 GB\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -160374,20 +160472,21 @@
       "title": "Slime Rancher 2",
       "version": "01.010.000",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Slime_Rancher_2.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Slime_Rancher_2.avif",
       "description": "Format: Backport\nTags: PPSA20153, v1.010.000\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
-        {
-          "name": "[GAME exFAT Dump]",
-          "url": "https://link-vault.org/c/Vcn7ZOLp#DataNodes",
-          "group": "exFAT · Dump",
-          "mirror": "Data"
-        },
         {
           "name": "[GAME exFAT BP 4.xx]",
           "url": "https://link-vault.org/c/nmlRwM7T#AkiraBox",
           "group": "exFAT · Backport 4.xx",
           "mirror": "Akia"
+        },
+        {
+          "name": "[FIX exFAT Dump BP]",
+          "url": "https://link-vault.org/c/Vcn7ZOLp#DataNodes",
+          "group": "exFAT · Dump",
+          "mirror": "Data",
+          "fileName": "Slime Rancher 2 (v01.010) - BP 4.xx - PPSA20153 - Dump"
         }
       ],
       "sizeBytes": 4294967296,
@@ -165442,18 +165541,34 @@
       "title": "Spiritfall",
       "version": "01.001",
       "category": "game",
-      "posterUrl": "https://dlpsgame.com/wp-content/uploads/2026/11/9-vsa.jpg",
-      "description": "Tags: PPSA28158, v1.001",
-      "downloadLinks": [],
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Spiritfall.avif",
+      "description": "Format: Backport\nTags: PPSA28158, v1.001\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
+      "downloadLinks": [
+        {
+          "name": "[GAME exFAT Dump]",
+          "url": "https://link-vault.org/c/7IjqYNSf#DataNodes",
+          "group": "exFAT · Dump",
+          "mirror": "Data"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx]",
+          "url": "https://link-vault.org/c/gvUoFrTD#AkiraBox",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Akia"
+        }
+      ],
+      "sizeBytes": 8589934592,
       "downloadSource": "https://phoenixdl.com",
       "source": [
-        "PS5"
+        "Backport"
       ],
       "fileFormat": [
+        "Backport",
         "unknown"
       ],
       "_enrichedAt": "2026-12-01T05:24:07.868248+00:00",
-      "_rawgMatched": false
+      "_rawgMatched": false,
+      "formatLabel": "Backport"
     },
     {
       "titleId": "PPSA08560",
@@ -180219,7 +180334,7 @@
       "title": "TCG Card Shop Simulator",
       "version": "01.300.000",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/TCG_Card_Shop_Simulator.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/TCG_Card_Shop_Simulator.jpg",
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA36301, v1.300.000, 4.xx, USA\nSize: 6 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -180946,7 +181061,7 @@
       "title": "Teenage Mutant Ninja Turtles Shredders Revenge Ultimate Edition",
       "version": "01.010.000",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/TMNT_Shredders_Revenge_UE.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/TMNT_Shredders_Revenge_UE.avif",
       "description": "Format: FPKG · Folder · Backport\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -191197,7 +191312,7 @@
       "title": "The Legend of Heroes Trails through Daybreak 2 Ultimate Edition",
       "version": "01.002.000",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/The_Legend_of_Heroes_Trails_through_Daybreak_2_UE.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/The_Legend_of_Heroes_Trails_through_Daybreak_2_UE.avif",
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA24326, v1.002.000, 4.xx, 5.xx, USA\nSize: 47 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -191235,7 +191350,7 @@
       "title": "The Legend of Heroes Trails through Daybreak Ultimate Edition",
       "version": "01.002.000",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/The_Legend_of_Heroes_Trails_through_Daybreak_UE.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/The_Legend_of_Heroes_Trails_through_Daybreak_UE.avif",
       "description": "Format: FPKG · exFAT\nTags: PPSA18986, v1.002.000, 4.xx, USA\nSize: 35 GB\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -195112,7 +195227,7 @@
       "title": "The Sinking Forest",
       "version": "01.000.008",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/The_Sinking_Forest.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/The_Sinking_Forest.avif",
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA27102, v1.000.008, 4.xx, USA\nSize: 12 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -196090,7 +196205,7 @@
       "title": "The Thaumaturge",
       "version": "01.200.000",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/The_Thaumaturge.webp",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/The_Thaumaturge.webp",
       "description": "Format: Backport\nTags: PPSA13245, v1.200.000, 4.xx, 9.xx\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -197390,7 +197505,7 @@
       "title": "This War of Mine Final Cut",
       "version": "01.001.000",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/This_War_of_Mine_Final_Cut.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/This_War_of_Mine_Final_Cut.avif",
       "description": "Format: FPKG · exFAT\nTags: PPSA05103, v1.001.000, 4.xx, USA\nSize: 2 GB\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -211425,7 +211540,7 @@
         "Backport 4.xx",
         "unknown"
       ],
-      "_enrichedAt": "2026-11-19T05:12:47.274454+00:00",
+      "_enrichedAt": "2026-12-05T05:12:23.619256+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "warhammer-40000-boltgun",
@@ -213070,7 +213185,7 @@
       "title": "What Remains of Edith Finch",
       "version": "01.001.000",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/What_Remains_of_Edith_Finch.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/What_Remains_of_Edith_Finch.avif",
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA06207, v1.001.000, 4.xx, USA\nSize: 6 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -213638,12 +213753,6 @@
         },
         {
           "name": "[GAME exFAT BP]",
-          "url": "https://akirabox.com/Z9dzBPQ85mk1/file",
-          "group": "exFAT · Backport",
-          "mirror": "Akia"
-        },
-        {
-          "name": "[GAME exFAT BP]",
           "url": "https://vikingfile.com/f/lGE0geMH6Z",
           "group": "exFAT · Backport",
           "mirror": "Viki"
@@ -213855,7 +213964,7 @@
       "title": "WinX Club The Magic is Back",
       "version": "01.050.000",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/WinX_Club_The_Magic_is_Back.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/WinX_Club_The_Magic_is_Back.avif",
       "description": "Format: Backport\nTags: PPSA31885, v1.050.000\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -219181,7 +219290,7 @@
       "title": "YinYang Street",
       "version": "01.000.002",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/YinYang_Street.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/YinYang_Street.jpg",
       "description": "Format: FPKG · Folder · Backport\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
@@ -219528,7 +219637,7 @@
       "title": "Ys IX Monstrum Nox Deluxe Edition",
       "version": "01.001.000",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/November_2026/Ys_IX_Monstrum_Nox_DE.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Ys_IX_Monstrum_Nox_DE.avif",
       "description": "Format: FPKG · Folder · Backport\nTags: PPSA07528, v1.001.000, 4.xx, 5.xx, EUR\nSize: 9 GB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
