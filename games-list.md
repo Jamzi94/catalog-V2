@@ -1,6 +1,6 @@
 # Liste des jeux PS5 disponibles — Phoenix DL PS5
 
-_**1826** jeux · généré le 2026-12-05 05:28 UTC · régénéré et enrichi à chaque run_
+_**1827** jeux · généré le 2026-12-07 05:27 UTC · régénéré et enrichi à chaque run_
 
 ## Répartition par format
 
@@ -14,16 +14,16 @@ _**1826** jeux · généré le 2026-12-05 05:28 UTC · régénéré et enrichi �
 | exFAT · PKG | 107 |
 | FPKG · exFAT | 87 |
 | exFAT · PKG · Backport 4.xx | 80 |
-| FPKG · exFAT · Backport 4.xx | 69 |
+| FPKG · exFAT · Backport 4.xx | 70 |
 | exFAT · Folder · Backport | 60 |
-| Backport 4.xx | 48 |
+| Backport 4.xx | 47 |
 | exFAT | 32 |
 | FPKG · PKG · Backport | 31 |
 | exFAT · Backport | 30 |
 | PKG · Backport 4.xx | 28 |
-| FPKG · Backport 4.xx | 24 |
 | FPKG | 23 |
-| Backport | 20 |
+| FPKG · Backport 4.xx | 23 |
+| Backport | 22 |
 | Folder · PKG · Backport 4.xx | 17 |
 | PKG · Backport | 17 |
 | exFAT · APR-EMU · Backport | 16 |
@@ -31,11 +31,11 @@ _**1826** jeux · généré le 2026-12-05 05:28 UTC · régénéré et enrichi �
 | exFAT · APR-EMU | 13 |
 | exFAT · Folder · Backport 4.xx | 13 |
 | FPKG · Folder · Backport 4.xx | 9 |
-| FPKG · FFPFSC · Backport 4.xx | 8 |
 | Folder · Backport 4.xx | 7 |
+| FPKG · FFPFSC · Backport | 7 |
+| FPKG · FFPFSC · Backport 4.xx | 7 |
 | FPKG · PKG | 7 |
 | Backport 5.xx | 6 |
-| FPKG · FFPFSC · Backport | 6 |
 | PKG · APR-EMU | 6 |
 | FPKG · FFPFSC | 5 |
 | Folder · PKG | 4 |
@@ -111,7 +111,7 @@ _**1826** jeux · généré le 2026-12-05 05:28 UTC · régénéré et enrichi �
 | 37 | Afterlife VR | unknown | 01.000.001 |
 | 38 | Agatha Christie Death on The Nile | exFAT · Backport | 01.000 |
 | 39 | Age of Mythology Retold | Backport 4.xx | 01.043 |
-| 40 | Age of Wonders 4 | Backport 4.xx | 01.123.867 |
+| 40 | Age of Wonders 4 | Backport | 01.123.867 |
 | 41 | Agefield High Rock the School | Backport | 01.000.000 |
 | 42 | AI LIMIT | exFAT · Folder · Backport | 01.025 |
 | 43 | AILA | unknown | 01.003.000 |
@@ -473,7 +473,7 @@ _**1826** jeux · généré le 2026-12-05 05:28 UTC · régénéré et enrichi �
 | 399 | Draculas Legacy Remastered | unknown | 01.001.000 |
 | 400 | Dragon Age The Veilguard | FPKG · exFAT · Backport | 01.000.006 |
 | 401 | Dragon Ball Fighter Z | exFAT · PKG · Backport | 01.010 |
-| 402 | Dragon Ball Sparking Zero | FPKG · FFPFSC · Backport 4.xx | 03.000.005 |
+| 402 | DRAGON BALL Sparking ZERO Super Limit Breaking NEO Edition | FPKG · FFPFSC · Backport | 03.000.005 |
 | 403 | Dragon Ball Xenoverse 2 | FPKG · exFAT · Backport | 01.004.002 |
 | 404 | DRAGON BALL XENOVERSE 2 Special Edition | Backport | 01.006 |
 | 405 | Dragon Ball Z Kakarot | PKG | 01.000 |
@@ -502,7 +502,7 @@ _**1826** jeux · généré le 2026-12-05 05:28 UTC · régénéré et enrichi �
 | 428 | Duskfade | unknown | 01.006.000 |
 | 429 | Dying Light 2 Stay Human | FPKG · exFAT · Backport 4.xx | 01.090 |
 | 430 | Dying Light 2 Stay Human Ultimate Edition | exFAT · PKG · Backport | 01.090 |
-| 431 | Dying Light The Beast | FPKG · PKG · Backport | 01.007.001 |
+| 431 | Dying Light The Beast Definitive Edition | FPKG · PKG · Backport | 01.007.001 |
 | 432 | DYNASTY WARRIORS 3 Complete Edition Remastered | Backport 4.xx | 01.001.000 |
 | 433 | DYNASTY WARRIORS ORIGINS | FPKG · exFAT · Backport | 01.008 |
 | 434 | EA SPORTS College Football 25 | exFAT · APR-EMU · Backport 4.xx | 01.026 |
@@ -682,7 +682,7 @@ _**1826** jeux · généré le 2026-12-05 05:28 UTC · régénéré et enrichi �
 | 608 | Gran Turismo 7 | FPKG · PKG · Backport | 01.710 |
 | 609 | Granblue Fantasy Relink | FPKG · exFAT · Backport 4.xx | 02.000.006 |
 | 610 | Granblue Fantasy Relink Special Edition | exFAT · PKG · Backport | 01.003.002 |
-| 611 | Granblue Fantasy Versus Rising | FPKG · PKG · Backport | 02.610.000 |
+| 611 | Granblue Fantasy Versus Rising Legendary Edition | FPKG · PKG · Backport | 02.610.000 |
 | 612 | Grand Theft Auto 3 The Definitive Edition | FPKG · exFAT | 01.007 |
 | 613 | Grand Theft Auto IV Complete Edition (Unofficial Port) | exFAT | 01.000 |
 | 614 | Grand Theft Auto San Andreas The Definitive Edition | FPKG · FFPFSC | 01.007 |
@@ -1240,661 +1240,662 @@ _**1826** jeux · généré le 2026-12-05 05:28 UTC · régénéré et enrichi �
 | 1166 | Ratchet & Clank Size Matters | FPKG · PKG · Backport | 01.000.002 |
 | 1167 | Ratshaker | unknown | 01.006.000 |
 | 1168 | Rayman 30th Anniversary Edition | FPKG · PKG · Backport | 01.002.000 |
-| 1169 | Re Re Ghosted | unknown | 01.000.000 |
-| 1170 | Ready or Not Deluxe Edition | FPKG · exFAT · Backport | 01.001.008 |
-| 1171 | Real Farm Premium Edition | exFAT | 01.000 |
-| 1172 | REANIMAL Deluxe Edition | FPKG · exFAT · Backport | 01.000.012 |
-| 1173 | Rebooted Fate | Backport 4.xx | 01.000.002 |
-| 1174 | Record of Lodoss War Deedlit in Wonder Labyrinth | FPKG · exFAT | 01.001 |
-| 1175 | Red Dead Redemption | FPKG · exFAT · Backport 4.xx | 01.002 |
-| 1176 | Red Dead Redemption Remaster | PKG | 01.040 |
-| 1177 | Red Matter | PKG | 01.002 |
-| 1178 | Red Matter 2 | unknown | 01.000.001 |
-| 1179 | Redemption Reapers | exFAT · PKG · Backport | 01.420 |
-| 1180 | Redout 2 Deluxe Edition | exFAT · PKG | 01.107 |
-| 1181 | Relayer | unknown | 01.000.010 |
-| 1182 | Remnant 2 Ultimate Edition | exFAT · PKG · Backport | 01.039 |
-| 1183 | Remorse The List | unknown | 02.000.000 |
-| 1184 | Repentless | unknown | 01.000.000 |
-| 1185 | Repentless 2 | unknown | 01.000.000 |
-| 1186 | Resident Evil 2 | unknown | 01.000.001 |
-| 1187 | Resident Evil 2 | FPKG · exFAT · Backport | 01.003 |
-| 1188 | Resident Evil 2 Remake | FPKG · exFAT | 01.000.003 |
-| 1189 | Resident Evil 3 | FPKG · exFAT · Backport | 01.000.004 |
-| 1190 | Resident Evil 3 Nemesis | unknown | 01.000.001 |
-| 1191 | Resident Evil 3 Remake | FPKG · exFAT | 01.000.004 |
-| 1192 | Resident Evil 4 Gold Edition | FPKG · exFAT · Backport | 01.590 |
-| 1193 | Resident Evil 4 Remake | FPKG · exFAT · Backport 4.xx | 01.590.000 |
-| 1194 | Resident Evil 7 Biohazard Gold Edition | FPKG · exFAT · Backport 4.xx | 01.000.004 |
-| 1195 | Resident Evil 7 Biohazard Gold Edition | FPKG · exFAT · Backport 4.xx | 01.004 |
-| 1196 | Resident Evil Directors Cut | unknown | 01.000.001 |
-| 1197 | Resident Evil Requiem | FPKG · exFAT · Backport 4.xx | 01.200 |
-| 1198 | RESIDENT EVIL requiem Deluxe Edition | FPKG · exFAT · Backport | 01.310.000 |
-| 1199 | Resident Evil Village Gold Edition | FPKG · exFAT · Backport 4.xx | 01.210 |
-| 1200 | Resident Evil Village Gold Edition | FPKG · exFAT · Backport 4.xx | 01.239.000 |
-| 1201 | Resident Evil Village Maiden Demo | PKG | 01.001 |
-| 1202 | Resistance Retribution | unknown | 01.000.004 |
-| 1203 | Resonance A Plague Tale Legacy | FPKG · PKG · Backport | 01.002.000 |
-| 1204 | RetroRealms | Backport | 01.000 |
-| 1205 | RetroRealms Double Feature Halloween and Ash vs Evil Dead | FPKG · Folder · Backport 4.xx | 01.000.003 |
-| 1206 | Return To Monkey Island | FPKG · Folder · Backport | 01.101 |
-| 1207 | Returnal | FPKG · FFPKG · Backport 4.xx | 03.005 |
-| 1208 | Revenge of The Savage Planet | FPKG · exFAT · Backport | 01.030 |
-| 1209 | Rewind or Die | unknown | 01.000.001 |
-| 1210 | REYNATIS | exFAT · APR-EMU | 01.000 |
-| 1211 | REYNATIS Deluxe Edition | exFAT · PKG | 01.010 |
-| 1212 | Rez Infinite | exFAT · PKG · Backport | 01.008 |
-| 1213 | Richman 11 | PKG | 01.000 |
-| 1214 | RIDE 4 | PKG | 01.023 |
-| 1215 | RIDE 5 | exFAT · PKG · Backport | 01.025 |
-| 1216 | RIDE 6 | unknown | 01.018.000 |
-| 1217 | Riders Republic | exFAT · Folder | 01.000 |
-| 1218 | RIDGE RACER | FPKG · exFAT · Backport | 01.000.002 |
-| 1219 | Ridge Racer 2 | unknown | 01.000.001 |
-| 1220 | RiMS Racing | FPKG · exFAT | 01.006 |
-| 1221 | Rise of The Ronin | FPKG · FFPKG · Backport | 01.009 |
-| 1222 | Rise of the Ronin | PKG · Backport 4.xx | 01.009 |
-| 1223 | Risk of Rain 2 | FPKG · PKG · Backport | 01.004.100 |
-| 1224 | Riven The Sequel to Myst (PS1) | unknown | 01.000.001 |
-| 1225 | River City Girls | FPKG · exFAT | 02.000.000 |
-| 1226 | Road Hell | unknown | 01.000.000 |
-| 1227 | Road Maintenance Simulator | exFAT | 01.000 |
-| 1228 | Road of Death | FPKG · exFAT | 01.000 |
-| 1229 | Roadcraft | exFAT · PKG · Backport | 01.009.610 |
-| 1230 | RoboCop Rogue City | FPKG · exFAT · Backport | 01.006 |
-| 1231 | RoboCop Rogue City | FPKG · exFAT · Backport 4.xx | 01.006.000 |
-| 1232 | RoboCop Rogue City Unfinished Business Deluxe Edition | FPKG · exFAT · Backport | 01.009 |
-| 1233 | Rocket Knight Adventures Re Sparked | FPKG · Backport 4.xx | 1.0 |
-| 1234 | Rollercoaster Tycoon 3 Complete Edition | unknown | 01.070.000 |
-| 1235 | RollerCoaster Tycoon Adventures Deluxe | exFAT · PKG · Backport 4.xx | 01.002 |
-| 1236 | Romance of The Three Kingdoms 8 Remake | PKG | 01.010 |
-| 1237 | Romance of The Three Kingdoms XIV Complete Edition | FPKG · Backport 4.xx | 01.002.000 |
-| 1238 | Romancing SaGa 2 Revenge of the Seven | exFAT · PKG · Backport | 01.010 |
-| 1239 | Romancing SaGa Minstrel Song Remastered International | unknown | 01.000.000 |
-| 1240 | Romeo Is A Dead Man | Backport 4.xx | 01.500 |
-| 1241 | Rubberduck Wave Racer | unknown | 01.001.000 |
-| 1242 | Rugby 25 | exFAT · APR-EMU · Backport | 01.000.062 |
-| 1243 | Rugby League 26 | PKG | 01.000 |
-| 1244 | Rugrats Adventure in Gameland | exFAT · PKG · Backport 4.xx | 01.000 |
-| 1245 | Rune Factory Guardians of Azuma | exFAT · APR-EMU · Backport | 01.001.004 |
-| 1246 | RuneScape Dragonwilds | Backport 5.xx | 01.000.005 |
-| 1247 | RUSHING BEAT X Return Of Brawl Brothers | unknown | 1.0 |
-| 1248 | Rustler | unknown | 01.005.000 |
-| 1249 | Saborus | unknown | 01.000.002 |
-| 1250 | Sackboy A Big Adventure | PKG | 01.014 |
-| 1251 | Sackboy A Big Adventure | FPKG · exFAT | 01.024 |
-| 1252 | SaGa Frontier 2 Remastered | PKG | 01.000 |
-| 1253 | Saga of Sins | exFAT · PKG · Backport | 01.000 |
-| 1254 | Sailing Era | unknown | 01.301.000 |
-| 1255 | Saints Row | exFAT · PKG | 01.017 |
-| 1256 | Saints Row Gold Edition | exFAT · Folder · Backport | 01.017 |
-| 1257 | Saints Row The Third Remastered | FPKG · exFAT | 01.005 |
-| 1258 | Samson A Tyndalston Story | FPKG · Folder · Backport | 01.002.000 |
-| 1259 | Samurai Maiden Deluxe Edition | exFAT · PKG · Backport | 01.060 |
-| 1260 | SAND LAND | exFAT · Folder · Backport 4.xx | 01.007.000 |
-| 1261 | SAROS | FPKG · exFAT · Backport | 01.005.002 |
-| 1262 | Saturnalia | unknown | 02.015.692 |
-| 1263 | Save Next Christmas | unknown | 01.000.000 |
-| 1264 | Save Room | unknown | 01.000.000 |
-| 1265 | Save Room The Merchant | unknown | 01.001.000 |
-| 1266 | Scarlet Nexus | exFAT · PKG | 01.008 |
-| 1267 | Scarlet Nexus | exFAT · APR-EMU | 01.008.000 |
-| 1268 | Scars Above | FPKG · exFAT · Backport | 01.003 |
-| 1269 | Scary Bucketman | unknown | 01.000.000 |
-| 1270 | SCHIZOPHRENIA | unknown | 01.000.001 |
-| 1271 | Scorn | exFAT · Folder · Backport | 00.100.000 |
-| 1272 | Scott Pilgrim EX | unknown | 03.000.000 |
-| 1273 | Screamer | exFAT · Folder · Backport 4.xx | 01.002 |
-| 1274 | SD GUNDAM BATTLE ALLIANCE | exFAT · PKG | 01.040 |
-| 1275 | Sea of Stars | exFAT · PKG · Backport | 01.013 |
-| 1276 | Secret Agent Clank | unknown | 01.000.003 |
-| 1277 | Seed of Life | unknown | 02.000.000 |
-| 1278 | Seeker My Shadow | PKG · Backport 4.xx | 01.002 |
-| 1279 | Sektori | unknown | 01.000.003 |
-| 1280 | Selfloss | exFAT · Folder · Backport | 01.000 |
-| 1281 | Senuas Saga Hellblade 2 | FPKG · Folder · Backport | 01.002 |
-| 1282 | Serious Sam 4 | FPKG · Backport 4.xx | 01.000.001 |
-| 1283 | Serious Sam Siberian Mayhem | FPKG · exFAT · Backport 4.xx | 01.000.002 |
-| 1284 | Session Skate Sim | PKG · Backport | 01.000 |
-| 1285 | Severed Steel | PKG | 01.000 |
-| 1286 | Shadow Gambit The Cursed Crew Complete Edition | FPKG · Folder · Backport | 01.002.004 |
-| 1287 | Shadow Labyrinth | exFAT · PKG · Backport | 01.100 |
-| 1288 | Shadow of The Ninja Reborn | PKG | 01.002 |
-| 1289 | Shadow Tactics Blades of the Shogun | FPKG · Folder · Backport | 01.000.004 |
-| 1290 | Shadow Warrior 3 Definitive Edition | exFAT · PKG · Backport | 01.002 |
-| 1291 | Shadows of The Damned Hella Remastered | exFAT · PKG · Backport | 01.001 |
-| 1292 | Shame Legacy | exFAT · PKG · Backport | 01.030 |
-| 1293 | Shantae | unknown | 01.002.000 |
-| 1294 | Shantae and The Seven Sirens | unknown | 01.000.001 |
-| 1295 | Shantae Half Genie Hero Ultimate Edition | unknown | 01.000.001 |
-| 1296 | Shantae Riskys Revenge Directors Cut | unknown | 01.000.000 |
-| 1297 | Share Factory Studio | Backport 4.xx | 04.510.000 |
-| 1298 | Sherlock Holmes Chapter One | unknown | 01.002.000 |
-| 1299 | Sherlock Holmes The Awakened Deluxe Edition | FPKG · Folder · Backport | 01.002 |
-| 1300 | Shin Megami Tensei V Vengeance | exFAT · Folder · Backport | 01.000 |
-| 1301 | Shin Megami Tensei V Vengeance | FPKG · exFAT · Backport 4.xx | 01.003.000 |
-| 1302 | Shing! | FPKG · exFAT | 01.003.000 |
-| 1303 | SHINOBI Art of Vengeance | FPKG · exFAT · Backport 4.xx | 01.200 |
-| 1304 | Ship of Fools Completely Foolish Edition | FPKG · exFAT · Backport | 01.006.000 |
-| 1305 | Shogun Showdown | FPKG · exFAT · Backport | 01.004.000 |
-| 1306 | Sid Meiers Civilization VII Founders Edition | exFAT · PKG · Backport | 01.019 |
-| 1307 | Sifu | PKG | 01.007 |
-| 1308 | Sifu | FPKG · exFAT | 01.024.000 |
-| 1309 | Silent Hill 2 | FPKG · exFAT · Backport 4.xx | 01.007.000 |
-| 1310 | Silent Hill f | FPKG · exFAT · Backport | 01.003 |
-| 1311 | SILENT HILL The Short Message | exFAT · PKG · Backport | 01.001 |
-| 1312 | Silent Hill Townfall Deluxe Edition | FPKG · exFAT · Backport | 02.003.000 |
-| 1313 | Silt | FPKG · exFAT | 01.003 |
-| 1314 | Sir Lovelot | unknown | 01.000.004 |
-| 1315 | Siren | unknown | 01.000.002 |
-| 1316 | Skautfold Into The Fray | Folder · PKG · Backport 4.xx | 01.000 |
-| 1317 | Skautfold Shrouded in Sanity | unknown | 01.000.000 |
-| 1318 | Sker Ritual | exFAT · PKG · Backport | 01.000 |
-| 1319 | Skull Island Rise of Kong | exFAT · PKG · Backport | 01.200 |
-| 1320 | Sky Oceans Wings For Hire | unknown | 01.000.005 |
-| 1321 | Skydances BEHEMOTH | PKG · Backport 7.xx | 01.014 |
-| 1322 | Slave Zero X | PKG | 01.000 |
-| 1323 | Slave Zero X | exFAT · Folder · Backport | 01.000.006 |
-| 1324 | Slay The Princess The Pristine Cut | PKG | 02.003 |
-| 1325 | Slime Rancher 2 | Backport | 01.010.000 |
-| 1326 | Slitterhead | exFAT · PKG · Backport 4.xx | 01.000 |
-| 1327 | Slitterhead | exFAT · Backport 4.xx | 01.000.021 |
-| 1328 | Sly 2 Band of Thieves | unknown | 01.000.001 |
-| 1329 | Sly 3 Honour Among Thieves | unknown | 01.000.001 |
-| 1330 | Sly Cooper and The Thievius Raccoonus | unknown | 01.000.007 |
-| 1331 | Smalland Survive The Wilds | exFAT · Backport | 01.000 |
-| 1332 | Smurfs Kart | exFAT · PKG | 01.000 |
-| 1333 | Sniper Elite 5 | FPKG · exFAT · Backport | 01.004 |
-| 1334 | Sniper Elite Resistance | FPKG · exFAT · Backport | 01.010 |
-| 1335 | Sniper Ghost Warrior Contracts 2 | exFAT · PKG | 01.001 |
-| 1336 | Sniper Ghost Warrior Contracts 2 | FPKG · exFAT | 01.004 |
-| 1337 | Snoopy and The Great Mystery Club Deluxe Edition | FPKG · exFAT · Backport | 01.000 |
-| 1338 | Snow Scout | unknown | 01.000.015 |
-| 1339 | SnowRunner | FPKG · exFAT · Backport | 01.048 |
-| 1340 | Sofiya and The Ancient Clan | unknown | 01.000.000 |
-| 1341 | Someday Youll Return Directors Cut | unknown | 01.000.002 |
-| 1342 | Song in The Smoke Rekindled | Backport 4.xx | 1.0 |
-| 1343 | Sonic Frontiers | exFAT · PKG · Backport | 01.041 |
-| 1344 | Sonic Origins Plus | FPKG · exFAT | 02.002.000 |
-| 1345 | Sonic Racing CrossWorlds Deluxe Edition | FPKG · exFAT · Backport 4.xx | 01.012 |
-| 1346 | Sonic Superstars | FPKG · exFAT · Backport | 01.001.008 |
-| 1347 | Sonic the Hedgehog 2006 (Unofficial Port) | FPKG · exFAT | 01.000 |
-| 1348 | Sonic Unleashed Recompiled Unofficial Port | FPKG · exFAT | 01.003 |
-| 1349 | Sonic X Shadow Generations Deluxe Edition | exFAT · PKG · Backport | 01.012 |
-| 1350 | Soul Hackers 2 | exFAT · Folder | 01.002 |
-| 1351 | Soul Hackers 2 | PKG | 01.002 |
-| 1352 | Soul Hackers 2 Premium Edition | exFAT | 01.002 |
-| 1353 | SOULCALIBUR 3 | unknown | 01.000.002 |
-| 1354 | Soulcalibur Broken Destiny | FPKG | 01.000.000 |
-| 1355 | Soulstice | exFAT · PKG · Backport | 01.000.100 |
-| 1356 | Source of Madness | unknown | 01.000.003 |
-| 1357 | South of Midnight | FPKG · Folder · Backport | 01.001 |
-| 1358 | SOUTH PARK: SNOW DAY! | exFAT · Folder · Backport 4.xx | 01.023 |
-| 1359 | Space Adventure Cobra The Awakening Gold Edition | exFAT · PKG · Backport | 01.004.000 |
-| 1360 | Spacebase Startopia | exFAT · APR-EMU | 01.004.002 |
-| 1361 | Spacebase Startopia Extended Edition | exFAT · PKG | 01.004 |
-| 1362 | Spectrewoods | unknown | 01.000.000 |
-| 1363 | SpellForce Conquest of Eo | exFAT · Backport | 01.004.300 |
-| 1364 | Spirit of The Island | unknown | 01.000 |
-| 1365 | Spirit of The North 2 | exFAT · PKG · Backport 4.xx | 01.000.019 |
-| 1366 | Spirit of The North Enhanced Edition | exFAT · PKG | 01.000 |
-| 1367 | Spiritfall | Backport | 01.001 |
-| 1368 | Split Fiction | FPKG · FFPKG · Backport | 01.005 |
-| 1369 | SpongeBob SquarePants Titans of The Tide Ghostly Edition | exFAT · PKG · Backport | 01.400 |
-| 1370 | SPY X ANYA Operation Memories Deluxe Edition | exFAT | 01.001 |
+| 1169 | Rayman Legends Retold Deluxe Edition | Backport | 01.000 |
+| 1170 | Re Re Ghosted | unknown | 01.000.000 |
+| 1171 | Ready or Not Deluxe Edition | FPKG · exFAT · Backport | 01.001.008 |
+| 1172 | Real Farm Premium Edition | exFAT | 01.000 |
+| 1173 | REANIMAL Deluxe Edition | FPKG · exFAT · Backport | 01.000.012 |
+| 1174 | Rebooted Fate | Backport 4.xx | 01.000.002 |
+| 1175 | Record of Lodoss War Deedlit in Wonder Labyrinth | FPKG · exFAT | 01.001 |
+| 1176 | Red Dead Redemption | FPKG · exFAT · Backport 4.xx | 01.002 |
+| 1177 | Red Dead Redemption Remaster | PKG | 01.040 |
+| 1178 | Red Matter | PKG | 01.002 |
+| 1179 | Red Matter 2 | unknown | 01.000.001 |
+| 1180 | Redemption Reapers | exFAT · PKG · Backport | 01.420 |
+| 1181 | Redout 2 Deluxe Edition | exFAT · PKG | 01.107 |
+| 1182 | Relayer | unknown | 01.000.010 |
+| 1183 | Remnant 2 Ultimate Edition | exFAT · PKG · Backport | 01.039 |
+| 1184 | Remorse The List | unknown | 02.000.000 |
+| 1185 | Repentless | unknown | 01.000.000 |
+| 1186 | Repentless 2 | unknown | 01.000.000 |
+| 1187 | Resident Evil 2 | unknown | 01.000.001 |
+| 1188 | Resident Evil 2 | FPKG · exFAT · Backport | 01.003 |
+| 1189 | Resident Evil 2 Remake | FPKG · exFAT | 01.000.003 |
+| 1190 | Resident Evil 3 | FPKG · exFAT · Backport | 01.000.004 |
+| 1191 | Resident Evil 3 Nemesis | unknown | 01.000.001 |
+| 1192 | Resident Evil 3 Remake | FPKG · exFAT | 01.000.004 |
+| 1193 | Resident Evil 4 Gold Edition | FPKG · exFAT · Backport | 01.590 |
+| 1194 | Resident Evil 4 Remake | FPKG · exFAT · Backport 4.xx | 01.590.000 |
+| 1195 | Resident Evil 7 Biohazard Gold Edition | FPKG · exFAT · Backport 4.xx | 01.000.004 |
+| 1196 | Resident Evil 7 Biohazard Gold Edition | FPKG · exFAT · Backport 4.xx | 01.004 |
+| 1197 | Resident Evil Directors Cut | unknown | 01.000.001 |
+| 1198 | Resident Evil Requiem | FPKG · exFAT · Backport 4.xx | 01.200 |
+| 1199 | RESIDENT EVIL requiem Deluxe Edition | FPKG · exFAT · Backport | 01.310.000 |
+| 1200 | Resident Evil Village Gold Edition | FPKG · exFAT · Backport 4.xx | 01.210 |
+| 1201 | Resident Evil Village Gold Edition | FPKG · exFAT · Backport 4.xx | 01.239.000 |
+| 1202 | Resident Evil Village Maiden Demo | PKG | 01.001 |
+| 1203 | Resistance Retribution | unknown | 01.000.004 |
+| 1204 | Resonance A Plague Tale Legacy | FPKG · PKG · Backport | 01.002.000 |
+| 1205 | RetroRealms | Backport | 01.000 |
+| 1206 | RetroRealms Double Feature Halloween and Ash vs Evil Dead | FPKG · Folder · Backport 4.xx | 01.000.003 |
+| 1207 | Return To Monkey Island | FPKG · Folder · Backport | 01.101 |
+| 1208 | Returnal | FPKG · FFPKG · Backport 4.xx | 03.005 |
+| 1209 | Revenge of The Savage Planet | FPKG · exFAT · Backport | 01.030 |
+| 1210 | Rewind or Die | unknown | 01.000.001 |
+| 1211 | REYNATIS | exFAT · APR-EMU | 01.000 |
+| 1212 | REYNATIS Deluxe Edition | exFAT · PKG | 01.010 |
+| 1213 | Rez Infinite | exFAT · PKG · Backport | 01.008 |
+| 1214 | Richman 11 | PKG | 01.000 |
+| 1215 | RIDE 4 | PKG | 01.023 |
+| 1216 | RIDE 5 | exFAT · PKG · Backport | 01.025 |
+| 1217 | RIDE 6 | unknown | 01.018.000 |
+| 1218 | Riders Republic | exFAT · Folder | 01.000 |
+| 1219 | RIDGE RACER | FPKG · exFAT · Backport | 01.000.002 |
+| 1220 | Ridge Racer 2 | unknown | 01.000.001 |
+| 1221 | RiMS Racing | FPKG · exFAT | 01.006 |
+| 1222 | Rise of The Ronin | FPKG · FFPKG · Backport | 01.009 |
+| 1223 | Rise of the Ronin | PKG · Backport 4.xx | 01.009 |
+| 1224 | Risk of Rain 2 | FPKG · PKG · Backport | 01.004.100 |
+| 1225 | Riven The Sequel to Myst (PS1) | unknown | 01.000.001 |
+| 1226 | River City Girls | FPKG · exFAT | 02.000.000 |
+| 1227 | Road Hell | unknown | 01.000.000 |
+| 1228 | Road Maintenance Simulator | exFAT | 01.000 |
+| 1229 | Road of Death | FPKG · exFAT | 01.000 |
+| 1230 | Roadcraft | exFAT · PKG · Backport | 01.009.610 |
+| 1231 | RoboCop Rogue City | FPKG · exFAT · Backport | 01.006 |
+| 1232 | RoboCop Rogue City | FPKG · exFAT · Backport 4.xx | 01.006.000 |
+| 1233 | RoboCop Rogue City Unfinished Business Deluxe Edition | FPKG · exFAT · Backport | 01.009 |
+| 1234 | Rocket Knight Adventures Re Sparked | FPKG · Backport 4.xx | 1.0 |
+| 1235 | Rollercoaster Tycoon 3 Complete Edition | unknown | 01.070.000 |
+| 1236 | RollerCoaster Tycoon Adventures Deluxe | exFAT · PKG · Backport 4.xx | 01.002 |
+| 1237 | Romance of The Three Kingdoms 8 Remake | PKG | 01.010 |
+| 1238 | Romance of The Three Kingdoms XIV Complete Edition | FPKG · Backport 4.xx | 01.002.000 |
+| 1239 | Romancing SaGa 2 Revenge of the Seven | exFAT · PKG · Backport | 01.010 |
+| 1240 | Romancing SaGa Minstrel Song Remastered International | unknown | 01.000.000 |
+| 1241 | Romeo Is A Dead Man | Backport 4.xx | 01.500 |
+| 1242 | Rubberduck Wave Racer | unknown | 01.001.000 |
+| 1243 | Rugby 25 | exFAT · APR-EMU · Backport | 01.000.062 |
+| 1244 | Rugby League 26 | PKG | 01.000 |
+| 1245 | Rugrats Adventure in Gameland | exFAT · PKG · Backport 4.xx | 01.000 |
+| 1246 | Rune Factory Guardians of Azuma | exFAT · APR-EMU · Backport | 01.001.004 |
+| 1247 | RuneScape Dragonwilds | Backport 5.xx | 01.000.005 |
+| 1248 | RUSHING BEAT X Return Of Brawl Brothers | unknown | 1.0 |
+| 1249 | Rustler | unknown | 01.005.000 |
+| 1250 | Saborus | unknown | 01.000.002 |
+| 1251 | Sackboy A Big Adventure | PKG | 01.014 |
+| 1252 | Sackboy A Big Adventure | FPKG · exFAT | 01.024 |
+| 1253 | SaGa Frontier 2 Remastered | PKG | 01.000 |
+| 1254 | Saga of Sins | exFAT · PKG · Backport | 01.000 |
+| 1255 | Sailing Era | unknown | 01.301.000 |
+| 1256 | Saints Row | exFAT · PKG | 01.017 |
+| 1257 | Saints Row Gold Edition | exFAT · Folder · Backport | 01.017 |
+| 1258 | Saints Row The Third Remastered | FPKG · exFAT | 01.005 |
+| 1259 | Samson A Tyndalston Story | FPKG · Folder · Backport | 01.002.000 |
+| 1260 | Samurai Maiden Deluxe Edition | exFAT · PKG · Backport | 01.060 |
+| 1261 | SAND LAND | exFAT · Folder · Backport 4.xx | 01.007.000 |
+| 1262 | SAROS | FPKG · exFAT · Backport | 01.005.002 |
+| 1263 | Saturnalia | unknown | 02.015.692 |
+| 1264 | Save Next Christmas | unknown | 01.000.000 |
+| 1265 | Save Room | unknown | 01.000.000 |
+| 1266 | Save Room The Merchant | unknown | 01.001.000 |
+| 1267 | Scarlet Nexus | exFAT · PKG | 01.008 |
+| 1268 | Scarlet Nexus | exFAT · APR-EMU | 01.008.000 |
+| 1269 | Scars Above | FPKG · exFAT · Backport | 01.003 |
+| 1270 | Scary Bucketman | unknown | 01.000.000 |
+| 1271 | SCHIZOPHRENIA | unknown | 01.000.001 |
+| 1272 | Scorn | exFAT · Folder · Backport | 00.100.000 |
+| 1273 | Scott Pilgrim EX | unknown | 03.000.000 |
+| 1274 | Screamer | exFAT · Folder · Backport 4.xx | 01.002 |
+| 1275 | SD GUNDAM BATTLE ALLIANCE | exFAT · PKG | 01.040 |
+| 1276 | Sea of Stars | exFAT · PKG · Backport | 01.013 |
+| 1277 | Secret Agent Clank | unknown | 01.000.003 |
+| 1278 | Seed of Life | unknown | 02.000.000 |
+| 1279 | Seeker My Shadow | PKG · Backport 4.xx | 01.002 |
+| 1280 | Sektori | unknown | 01.000.003 |
+| 1281 | Selfloss | exFAT · Folder · Backport | 01.000 |
+| 1282 | Senuas Saga Hellblade 2 | FPKG · Folder · Backport | 01.002 |
+| 1283 | Serious Sam 4 | FPKG · exFAT · Backport 4.xx | 01.000.001 |
+| 1284 | Serious Sam Siberian Mayhem | FPKG · exFAT · Backport 4.xx | 01.000.002 |
+| 1285 | Session Skate Sim | PKG · Backport | 01.000 |
+| 1286 | Severed Steel | PKG | 01.000 |
+| 1287 | Shadow Gambit The Cursed Crew Complete Edition | FPKG · Folder · Backport | 01.002.004 |
+| 1288 | Shadow Labyrinth | exFAT · PKG · Backport | 01.100 |
+| 1289 | Shadow of The Ninja Reborn | PKG | 01.002 |
+| 1290 | Shadow Tactics Blades of the Shogun | FPKG · Folder · Backport | 01.000.004 |
+| 1291 | Shadow Warrior 3 Definitive Edition | exFAT · PKG · Backport | 01.002 |
+| 1292 | Shadows of The Damned Hella Remastered | exFAT · PKG · Backport | 01.001 |
+| 1293 | Shame Legacy | exFAT · PKG · Backport | 01.030 |
+| 1294 | Shantae | unknown | 01.002.000 |
+| 1295 | Shantae and The Seven Sirens | unknown | 01.000.001 |
+| 1296 | Shantae Half Genie Hero Ultimate Edition | unknown | 01.000.001 |
+| 1297 | Shantae Riskys Revenge Directors Cut | unknown | 01.000.000 |
+| 1298 | Share Factory Studio | Backport 4.xx | 04.510.000 |
+| 1299 | Sherlock Holmes Chapter One | unknown | 01.002.000 |
+| 1300 | Sherlock Holmes The Awakened Deluxe Edition | FPKG · Folder · Backport | 01.002 |
+| 1301 | Shin Megami Tensei V Vengeance | exFAT · Folder · Backport | 01.000 |
+| 1302 | Shin Megami Tensei V Vengeance | FPKG · exFAT · Backport 4.xx | 01.003.000 |
+| 1303 | Shing! | FPKG · exFAT | 01.003.000 |
+| 1304 | SHINOBI Art of Vengeance | FPKG · exFAT · Backport 4.xx | 01.200 |
+| 1305 | Ship of Fools Completely Foolish Edition | FPKG · exFAT · Backport | 01.006.000 |
+| 1306 | Shogun Showdown | FPKG · exFAT · Backport | 01.004.000 |
+| 1307 | Sid Meiers Civilization VII Founders Edition | exFAT · PKG · Backport | 01.019 |
+| 1308 | Sifu | PKG | 01.007 |
+| 1309 | Sifu | FPKG · exFAT | 01.024.000 |
+| 1310 | Silent Hill 2 | FPKG · exFAT · Backport 4.xx | 01.007.000 |
+| 1311 | Silent Hill f | FPKG · exFAT · Backport | 01.003 |
+| 1312 | SILENT HILL The Short Message | exFAT · PKG · Backport | 01.001 |
+| 1313 | Silent Hill Townfall Deluxe Edition | FPKG · exFAT · Backport | 02.003.000 |
+| 1314 | Silt | FPKG · exFAT | 01.003 |
+| 1315 | Sir Lovelot | unknown | 01.000.004 |
+| 1316 | Siren | unknown | 01.000.002 |
+| 1317 | Skautfold Into The Fray | Folder · PKG · Backport 4.xx | 01.000 |
+| 1318 | Skautfold Shrouded in Sanity | unknown | 01.000.000 |
+| 1319 | Sker Ritual | exFAT · PKG · Backport | 01.000 |
+| 1320 | Skull Island Rise of Kong | exFAT · PKG · Backport | 01.200 |
+| 1321 | Sky Oceans Wings For Hire | unknown | 01.000.005 |
+| 1322 | Skydances BEHEMOTH | PKG · Backport 7.xx | 01.014 |
+| 1323 | Slave Zero X | PKG | 01.000 |
+| 1324 | Slave Zero X | exFAT · Folder · Backport | 01.000.006 |
+| 1325 | Slay The Princess The Pristine Cut | PKG | 02.003 |
+| 1326 | Slime Rancher 2 | Backport | 01.010.000 |
+| 1327 | Slitterhead | exFAT · PKG · Backport 4.xx | 01.000 |
+| 1328 | Slitterhead | exFAT · Backport 4.xx | 01.000.021 |
+| 1329 | Sly 2 Band of Thieves | unknown | 01.000.001 |
+| 1330 | Sly 3 Honour Among Thieves | unknown | 01.000.001 |
+| 1331 | Sly Cooper and The Thievius Raccoonus | unknown | 01.000.007 |
+| 1332 | Smalland Survive The Wilds | exFAT · Backport | 01.000 |
+| 1333 | Smurfs Kart | exFAT · PKG | 01.000 |
+| 1334 | Sniper Elite 5 | FPKG · exFAT · Backport | 01.004 |
+| 1335 | Sniper Elite Resistance | FPKG · exFAT · Backport | 01.010 |
+| 1336 | Sniper Ghost Warrior Contracts 2 | exFAT · PKG | 01.001 |
+| 1337 | Sniper Ghost Warrior Contracts 2 | FPKG · exFAT | 01.004 |
+| 1338 | Snoopy and The Great Mystery Club Deluxe Edition | FPKG · exFAT · Backport | 01.000 |
+| 1339 | Snow Scout | unknown | 01.000.015 |
+| 1340 | SnowRunner | FPKG · exFAT · Backport | 01.048 |
+| 1341 | Sofiya and The Ancient Clan | unknown | 01.000.000 |
+| 1342 | Someday Youll Return Directors Cut | unknown | 01.000.002 |
+| 1343 | Song in The Smoke Rekindled | Backport 4.xx | 1.0 |
+| 1344 | Sonic Frontiers | exFAT · PKG · Backport | 01.041 |
+| 1345 | Sonic Origins Plus | FPKG · exFAT | 02.002.000 |
+| 1346 | Sonic Racing CrossWorlds Deluxe Edition | FPKG · exFAT · Backport 4.xx | 01.012 |
+| 1347 | Sonic Superstars | FPKG · exFAT · Backport | 01.001.008 |
+| 1348 | Sonic the Hedgehog 2006 (Unofficial Port) | FPKG · exFAT | 01.000 |
+| 1349 | Sonic Unleashed Recompiled Unofficial Port | FPKG · exFAT | 01.003 |
+| 1350 | Sonic X Shadow Generations Deluxe Edition | exFAT · PKG · Backport | 01.012 |
+| 1351 | Soul Hackers 2 | exFAT · Folder | 01.002 |
+| 1352 | Soul Hackers 2 | PKG | 01.002 |
+| 1353 | Soul Hackers 2 Premium Edition | exFAT | 01.002 |
+| 1354 | SOULCALIBUR 3 | unknown | 01.000.002 |
+| 1355 | Soulcalibur Broken Destiny | FPKG | 01.000.000 |
+| 1356 | Soulstice | exFAT · PKG · Backport | 01.000.100 |
+| 1357 | Source of Madness | unknown | 01.000.003 |
+| 1358 | South of Midnight | FPKG · Folder · Backport | 01.001 |
+| 1359 | SOUTH PARK: SNOW DAY! | exFAT · Folder · Backport 4.xx | 01.023 |
+| 1360 | Space Adventure Cobra The Awakening Gold Edition | exFAT · PKG · Backport | 01.004.000 |
+| 1361 | Spacebase Startopia | exFAT · APR-EMU | 01.004.002 |
+| 1362 | Spacebase Startopia Extended Edition | exFAT · PKG | 01.004 |
+| 1363 | Spectrewoods | unknown | 01.000.000 |
+| 1364 | SpellForce Conquest of Eo | exFAT · Backport | 01.004.300 |
+| 1365 | Spirit of The Island | unknown | 01.000 |
+| 1366 | Spirit of The North 2 | exFAT · PKG · Backport 4.xx | 01.000.019 |
+| 1367 | Spirit of The North Enhanced Edition | exFAT · PKG | 01.000 |
+| 1368 | Spiritfall | Backport | 01.001 |
+| 1369 | Split Fiction | FPKG · FFPKG · Backport | 01.005 |
+| 1370 | SpongeBob SquarePants Titans of The Tide Ghostly Edition | exFAT · PKG · Backport | 01.400 |
 | 1371 | SPY X ANYA Operation Memories Deluxe Edition | exFAT | 01.001 |
-| 1372 | Squirrel With A Gun | exFAT · Folder · Backport | 01.001 |
-| 1373 | STALKER 2 Heart of Chornobyl Ultimate Edition | FPKG · exFAT · Backport | 01.022.000 |
-| 1374 | STALKER Call of Prypiat Enhanced Edition | exFAT · PKG · Backport 4.xx | 01.000.010 |
-| 1375 | STALKER Clear Sky Enhanced Edition | exFAT · PKG · Backport 4.xx | 01.000.010 |
-| 1376 | STALKER Shadow of Chornobyl Enhanced Edition | exFAT · PKG · Backport 4.xx | 01.000.010 |
-| 1377 | Star Ocean The Divine Force | exFAT · PKG · Backport | 01.000 |
-| 1378 | STAR OCEAN THE SECOND STORY R | exFAT · APR-EMU · Backport | 01.010.000 |
-| 1379 | Star Overdrive | unknown | 01.000.004 |
-| 1380 | Star Trek Prodigy Supernova | PKG | 01.000 |
-| 1381 | Star Trek Resurgence | exFAT · Folder · Backport | 01.000 |
-| 1382 | Star Wars Dark Forces Remaster | FPKG · exFAT · Backport | 02.000 |
-| 1383 | Star Wars Demolition | FPKG | 01.000.002 |
-| 1384 | Star Wars Episode I The Phantom Menace | FPKG | 01.000.000 |
-| 1385 | STAR WARS Galactic Racer Deluxe Edition | FPKG · PKG · Backport | 01.003.001 |
-| 1386 | Star Wars Jedi Fallen Order | FPKG · exFAT · Backport | 01.003.000 |
-| 1387 | Star Wars Jedi Survivor Deluxe Edition | FPKG · exFAT · Backport | 01.013 |
-| 1388 | Star Wars Jedi: Fallen Order | PKG · Backport | 01.003 |
-| 1389 | Star Wars Outlaws Ultimate Edition | FPKG · exFAT · Backport 4.xx | 01.007.000 |
-| 1390 | Star Wars Rebel Assault 2 The Hidden Empire | FPKG | 01.000.003 |
-| 1391 | Star Wars Tales From The Galaxys Edge | PKG · Backport 4.xx | 01.000 |
-| 1392 | Star Wars The Clone Wars | FPKG | 01.000.003 |
-| 1393 | Star Wars Zero Company Deluxe Edition | FPKG · PKG · Backport | 01.000.003 |
-| 1394 | Starfield | FPKG · exFAT · Backport | 01.000.002 |
-| 1395 | Starsand Island | unknown | 01.000.016 |
-| 1396 | Startenders Intergalactic Bartending | unknown | 01.003.000 |
-| 1397 | SteamWorld Build Deluxe Edition | FPKG · exFAT · Backport | 01.000.013 |
-| 1398 | SteamWorld Heist 2 | Backport | 01.005 |
-| 1399 | SteamWorld Heist 2 | FPKG · Folder · Backport 4.xx | 01.005.008 |
-| 1400 | Steel Seed Deluxe Edition | exFAT · PKG · Backport 4.xx | 01.004 |
-| 1401 | Steelrising | FPKG · exFAT · Backport | 01.006.000 |
-| 1402 | STEINSGATE REBOOT | FPKG · Folder · Backport | 01.002.000 |
-| 1403 | Stellar Blade | FPKG · FFPFSC · Backport 4.xx | 01.014.001 |
-| 1404 | Stellar Blade Complete Edition | exFAT · PKG · Backport 4.xx | 01.014.001 |
-| 1405 | Stellaris Console Edition | FPKG · Folder · Backport | 02.002.000 |
-| 1406 | Still Wakes The Deep | exFAT · Folder · Backport | 01.001 |
-| 1407 | Still Wakes the Deep The Complete Collection | exFAT · Folder · Backport | 01.600.001 |
-| 1408 | STORY OF SEASONS A Wonderful Life | Backport | 01.002 |
-| 1409 | STORY OF SEASONS A Wonderful Life | FPKG · exFAT · Backport 4.xx | 01.002.000 |
-| 1410 | STORY OF SEASONS Grand Bazaar | FPKG · Folder · Backport | 01.005.000 |
-| 1411 | STORY OF SEASONS: A Wonderful Life | exFAT · PKG · Backport 4.xx | 01.002 |
-| 1412 | Stranger of Paradise Final Fantasy Origin Deluxe Edition | exFAT · PKG | 01.302 |
-| 1413 | Stray | FPKG · FFPFSC | 01.005 |
-| 1414 | Street Fighter 6 | exFAT · Folder · Backport 4.xx | 01.000 |
-| 1415 | Street Fighter 6 Fighters Edition | FPKG · exFAT · Backport | 01.000.034 |
-| 1416 | Street Outlaws 2 Winner Takes All | exFAT · PKG | 01.003 |
-| 1417 | Stroke The Dik Dik | unknown | 01.000.000 |
-| 1418 | Stroke The Snake | exFAT · Backport | 01.000 |
-| 1419 | Stupid Never Dies | Backport 5.xx | 01.002.000 |
-| 1420 | Styx Blades of Greed | exFAT · Folder · Backport | 01.003 |
-| 1421 | Subnautica | FPKG · exFAT | 01.022.394 |
-| 1422 | Subnautica Below Zero | FPKG · exFAT | 01.022.125 |
-| 1423 | Subnautica: Below Zero | PKG | 01.021.397 |
-| 1424 | Sudden Strike 5 Deluxe Edition | FPKG · Folder · Backport | 01.090 |
-| 1425 | Suicide Guy The Lost Dreams | unknown | 01.000.000 |
-| 1426 | Suicide Guy VR Deluxe | unknown | 01.100.000 |
-| 1427 | Suicide Squad Kill The Justice League | FPKG · exFAT · Backport | 01.024 |
-| 1428 | Suika Game | FPKG · Folder · Backport | 01.002 |
-| 1429 | Suikoden I&II HD Remaster Gate Rune and Dunan Unification Wars | unknown | 01.000 |
-| 1430 | Summer Sports Games 4K Edition | exFAT · APR-EMU | 01.001 |
-| 1431 | Summers Heartbeat | Backport 4.xx | 01.000.002 |
-| 1432 | Summum Aeterna | unknown | 01.001.002 |
-| 1433 | Super Bomberman R 2 | exFAT · Backport 4.xx | 01.003.001 |
-| 1434 | Super Bomberman R 2 | PKG · Backport 4.xx | 01.003.001 |
-| 1435 | Super Crazy Rhythm Castle | exFAT · PKG | 01.002 |
-| 1436 | Super Meat Boy 3D | FPKG · PKG · Backport | 02.000.001 |
-| 1437 | Super Mega Baseball 4 Ballpark Edition | FPKG · exFAT · Backport | 01.008.000 |
-| 1438 | Super Monkey Ball Banana Mania | exFAT · PKG · Backport | 01.004 |
-| 1439 | Super Robot Wars Y | FPKG | 01.000 |
-| 1440 | Super Robot Wars Y | FPKG | 01.004.000 |
-| 1441 | Super Sami Roll | exFAT · APR-EMU · Backport | 02.005 |
-| 1442 | Super Woden GP | exFAT · Backport | 01.003 |
-| 1443 | Superliminal | exFAT · PKG · Backport | 01.010 |
-| 1444 | Survival Fountain of Youth | FPKG · Folder · Backport | 01.007 |
-| 1445 | Sword and Fairy Together Forever | unknown | 01.160.011 |
-| 1446 | Sword Art Online Fractured Daydream | FPKG · exFAT · Backport | 01.001 |
-| 1447 | Sword Art Online Last Recollection | exFAT · PKG · Backport | 01.021 |
-| 1448 | Sword of The Sea | FPKG · Backport 4.xx | 01.510.000 |
-| 1449 | Syberia Remastered | FPKG · exFAT · Backport | 01.003.000 |
-| 1450 | Syberia The World Before | FPKG · exFAT · Backport | 01.003.000 |
-| 1451 | Synapse | PKG | 01.002 |
-| 1452 | Syphon Filter | Backport 4.xx | 01.003 |
-| 1453 | Syphon Filter | Backport 4.xx | 01.005 |
-| 1454 | Syphon Filter 2 | FPKG · exFAT · Backport | 01.000.002 |
-| 1455 | Syphon Filter 3 | unknown | 01.000.004 |
-| 1456 | Syphon Filter Dark Mirror | FPKG | 01.000.005 |
-| 1457 | Syphon Filter Logans Shadow | FPKG | 01.000.004 |
-| 1458 | System of Souls | FPKG · exFAT · Backport | 01.000.000 |
-| 1459 | System Shock | exFAT · Folder · Backport | 01.000 |
-| 1460 | t Campus | exFAT · PKG · Backport 4.xx | 01.029 |
-| 1461 | Tactics Ogre Reborn | PKG · Backport 4.xx | 01.008 |
-| 1462 | Tactics Ogre: Reborn | exFAT · PKG · Backport 4.xx | 01.008 |
-| 1463 | Tactics Ogre: Reborn | exFAT · Backport 4.xx | 01.008 |
-| 1464 | Tad The Lost Explorer | unknown | 01.000.009 |
-| 1465 | Taiko no Tatsujin Donderful Festival Demo | unknown | 01.001 |
-| 1466 | Taiko no Tatsujin Rhythm Festival | Folder · PKG | 01.003 |
-| 1467 | Tails of Iron | exFAT | 01.000 |
-| 1468 | Tainted Grail Fall of Avalon Excalibur Edition | FPKG · PKG · Backport | 01.025.000 |
-| 1469 | Tales of Arise | FPKG · exFAT · Backport | 01.004 |
-| 1470 | Tales of Berseria Remastered | FPKG · PKG · Backport 4.xx | 01.000.005 |
-| 1471 | Tales of Eternia Remastered | unknown | 02.000.000 |
-| 1472 | Tales of Graces F Remastered | exFAT | 01.000 |
-| 1473 | Tales of Graces F Remastered | exFAT · PKG · Backport 4.xx | 01.000.006 |
-| 1474 | Tales of Kenzera ZAU | FPKG · Folder · Backport | 01.005.000 |
-| 1475 | Tales of The Shire A The Lord of The Rings Game | unknown | 01.008.000 |
-| 1476 | Tales of Xillia Remastered | FPKG · PKG · Backport | 01.000.003 |
-| 1477 | TAPE Unveil The Memories | exFAT · Backport | 01.002 |
-| 1478 | Taxi Chaos 2 | exFAT · Folder · Backport | 01.007 |
-| 1479 | Taxi Life A City Driving Simulator | Folder · PKG · Backport 4.xx | 01.000 |
-| 1480 | Taxi Life A City Driving Simulator | Folder · Backport 4.xx | 01.018.000 |
-| 1481 | TCG Card Shop Simulator | FPKG · Folder · Backport | 01.300.000 |
-| 1482 | Tchia Oléti Edition | unknown | 01.011 |
-| 1483 | Teardown | exFAT · Folder · Backport | 01.070.100 |
-| 1484 | Teenage Mutant Ninja Turtles Arcade Wrath of The Mutants | exFAT · PKG · Backport | 01.000.002 |
-| 1485 | Teenage Mutant Ninja Turtles Mutants Unleashed | RAR | 01.000 |
-| 1486 | Teenage Mutant Ninja Turtles Mutants Unleashed Deluxe Edition | exFAT · PKG · Backport | 01.004 |
-| 1487 | Teenage Mutant Ninja Turtles Shredders Revenge Ultimate Edition | FPKG · Folder · Backport | 01.010.000 |
-| 1488 | Teenage Mutant Ninja Turtles Splintered Fate | PKG | 01.021.000 |
-| 1489 | Teenage Mutant Ninja Turtles The Cowabunga Collection | exFAT · PKG | 01.004 |
-| 1490 | Tekken 2 | unknown | 01.000.002 |
-| 1491 | TEKKEN 3 | FPKG · exFAT · Backport | 01.000.001 |
-| 1492 | Tekken 6 | FPKG | 01.000.000 |
-| 1493 | TEKKEN 8 | FPKG · exFAT · Backport | 03.000.001 |
-| 1494 | TEKKEN DARK RESURRECTION | FPKG · exFAT · Backport | 01.000.002 |
-| 1495 | Tennis On Court | PKG | 01.004 |
-| 1496 | Tennis World Tour 2 Complete Edition | FPKG · exFAT · Backport 4.xx | 01.000.007 |
-| 1497 | Tentacular | unknown | 01.002.000 |
-| 1498 | Terminator 2D NO FATE | exFAT · PKG · Backport | 01.002 |
-| 1499 | Terminator Resistance Enhanced | FPKG · exFAT | 01.000.500 |
-| 1500 | TERRIFIER The ArtCade Game | FPKG · Folder · Backport | 01.000.005 |
-| 1501 | Tetris Effect Connected | FPKG · exFAT · Backport | 02.000.022 |
-| 1502 | Tetris Forever | FPKG · exFAT · Backport | 01.007 |
-| 1503 | TEVI | exFAT · Backport 4.xx | 01.000 |
-| 1504 | TEVI | exFAT · Backport 4.xx | 01.006.000 |
-| 1505 | Thank Goodness You’re Here! | PKG | 01.000 |
-| 1506 | That Time I Got Reincarnated as a Slime ISEKAI Chronicles | FPKG | 01.000.003 |
-| 1507 | The 7th Guest | unknown | 01.200.000 |
-| 1508 | The 7th Guest Remake | unknown | 01.009.000 |
-| 1509 | The 7th Guest VR | unknown | 01.006 |
-| 1510 | The Adventures of Elliot The Millennium Tales | unknown | 01.100 |
-| 1511 | The Adventures of Elliot The Millennium Tales Deluxe Edition | FPKG · Folder · Backport | 01.100.000 |
-| 1512 | The Alters | exFAT · PKG · Backport | 01.000.013 |
-| 1513 | The Ascent | exFAT · PKG | 01.006 |
-| 1514 | The Bearer & The Last Flame | exFAT · PKG · Backport 4.xx | 01.000 |
-| 1515 | The Beast Inside | FPKG · Folder · Backport | 01.000.000 |
-| 1516 | The Binding of Isaac Repentance | exFAT · PKG | 01.000 |
-| 1517 | The Blood of Dawnwalker | FPKG · exFAT · Backport | 01.005.000 |
-| 1518 | The Bounty Huntress | unknown | 01.001.000 |
-| 1519 | The Bridge Curse 2 The Extrication | Folder · Backport 4.xx | 01.000 |
-| 1520 | The Bunker | unknown | 01.001.000 |
-| 1521 | The Caligula Effect 2 Deluxe Edition | exFAT · PKG · Backport | 01.000 |
-| 1522 | The Caligula Effect Overdose Deluxe Edition | exFAT · PKG · Backport | 01.000 |
-| 1523 | The Callisto Protocol | exFAT · PKG | 01.033 |
-| 1524 | The Callisto Protocol | FPKG · exFAT · Backport 4.xx | 01.033 |
-| 1525 | The Casting of Frank Stone | exFAT · PKG · Backport | 01.012 |
-| 1526 | The Chant | FPKG · exFAT · Backport | 01.004.011 |
-| 1527 | The Crown of Wu | exFAT · PKG · Backport | 01.008 |
-| 1528 | The Dark Pictures Anthology House of Ashes | exFAT · PKG | 01.007 |
-| 1529 | The Dark Pictures Anthology Little Hope | unknown | 01.012.000 |
-| 1530 | The Dark Pictures Anthology Man of Medan | unknown | 01.020.000 |
-| 1531 | The Dark Pictures Anthology The Devil in Me | exFAT · Folder · Backport | 01.000.000 |
-| 1532 | The Dark Pictures Switchback VR | unknown | 01.110 |
-| 1533 | The Dead Tree of Ranchiuna | unknown | 01.000.000 |
-| 1534 | The Devil Within Satgat | unknown | 03.010.000 |
-| 1535 | The DioField Chronicle | PKG | 01.002.001 |
-| 1536 | The Dungeon of Naheulbeuk: the Amulet of Chaos | exFAT · PKG | 01.000 |
-| 1537 | The Elder Scrolls 3 Morrowind | FPKG | 01.000.001 |
-| 1538 | The Elder Scrolls IV Oblivion Remastered | FPKG · exFAT · Backport | 01.512.105 |
-| 1539 | The Elder Scrolls V Skyrim Special Edition | FPKG · exFAT · Backport | 01.001.010 |
-| 1540 | The Enigma Machine | unknown | 01.000.000 |
-| 1541 | The Eternal Cylinder | exFAT · PKG · Backport | 01.003 |
-| 1542 | The Exit 8 \| Platform 8 | Backport 4.xx | 01.004.000 |
-| 1543 | The Exit 9 | FPKG · exFAT · Backport | 01.000.000 |
-| 1544 | The First Berserker Khazan | FPKG · exFAT · Backport 4.xx | 01.021.003 |
-| 1545 | The Forest Cathedral | unknown | 01.000.001 |
-| 1546 | The Forgotten City | FPKG · exFAT | 01.005 |
-| 1547 | The Forgotten Tribe | unknown | 01.000.000 |
-| 1548 | The Grinch Christmas Adventures | FPKG · Folder · Backport | 01.000.003 |
-| 1549 | The House of The Dead 2 Remake | exFAT · Backport | 02.000 |
-| 1550 | The House of the Dead Remake | exFAT · PKG · Backport | 02.000 |
-| 1551 | The House of the Dead Remake | PKG · Backport 4.xx | 02.000 |
-| 1552 | The Invincible | FPKG · exFAT · Backport | 01.000.000 |
-| 1553 | The Karate Kid Street Rumble | unknown | 01.001.000 |
-| 1554 | The King is Watching | PKG | 01.000.300 |
-| 1555 | The King of Fighters XV | exFAT · PKG | 02.004.002 |
-| 1556 | The Knight Witch | unknown | 01.004.000 |
-| 1557 | The Last Faith | PKG | 08.000 |
-| 1558 | The Last of Us Part I | FPKG · exFAT · Backport 4.xx | 01.000 |
-| 1559 | The Last of Us Part I Deluxe Edition | FPKG · exFAT · Backport | 02.002.000 |
-| 1560 | The Last of Us Part II Remastered | PKG | 01.001.030 |
-| 1561 | The Last of Us Part II Remastered Deluxe Edition | FPKG · FFPFSC · Backport 4.xx | 02.001.010 |
-| 1562 | The Last Oricru | FPKG · exFAT | 01.005 |
-| 1563 | The Last Stand Aftermath | exFAT · APR-EMU | 01.050 |
-| 1564 | The Legend of Heroes Trails beyond the Horizon | FPKG · Folder · Backport | 01.006 |
-| 1565 | The Legend of Heroes Trails beyond The Horizon | FPKG · Folder · Backport 4.xx | 01.006.000 |
-| 1566 | The Legend of Heroes Trails From Zero | unknown | 01.005.005 |
-| 1567 | The Legend of Heroes Trails into Reverie | unknown | 01.005.000 |
-| 1568 | The Legend of Heroes Trails of Cold Steel 3 | unknown | 01.001.000 |
-| 1569 | The Legend of Heroes Trails of Cold Steel 4 | unknown | 01.001.000 |
-| 1570 | The Legend of Heroes Trails through Daybreak 2 Ultimate Edition | FPKG · Folder · Backport | 01.002.000 |
-| 1571 | The Legend of Heroes Trails through Daybreak Ultimate Edition | FPKG · exFAT | 01.002.000 |
-| 1572 | The Legend of Heroes Trails to Azure | unknown | 01.002.005 |
-| 1573 | The Legend of Tianding | Backport 4.xx | 01.000.300 |
-| 1574 | The Light Brigade | exFAT · PKG · Backport 4.xx | 02.013 |
-| 1575 | The Long Dark | FPKG · Folder · Backport | 02.055.000 |
-| 1576 | The Lord of The Rings Gollum Precious Edition | FPKG · exFAT · Backport | 01.004 |
-| 1577 | The Lord of The Rings Return to Moria | FPKG · Backport 4.xx | 01.000 |
-| 1578 | The Loves Ordeal | Backport 4.xx | 01.000.001 |
-| 1579 | The Matrix Awakens An Unreal Engine 5 Experience | FPKG | 01.000.002 |
-| 1580 | The Medium | exFAT · PKG | 01.003 |
-| 1581 | The Medium | exFAT | 01.007 |
-| 1582 | The Messenger | exFAT · PKG | 01.000 |
-| 1583 | The Messenger | exFAT · Backport 4.xx | 01.000 |
-| 1584 | The Midnight Walk | exFAT · PKG · Backport | 01.005 |
-| 1585 | The Mortuary Assistant | unknown | 02.000.003 |
-| 1586 | The Mound Omen of Cthulhu | FPKG · PKG · Backport | 01.000.000 |
-| 1587 | The Oregon Trail | exFAT · PKG · Backport 4.xx | 02.000.001 |
-| 1588 | The Oregon Trail | exFAT · Backport 4.xx | 02.000.001 |
-| 1589 | The Outer Worlds 2 | FPKG · exFAT · Backport 4.xx | 01.100.001 |
-| 1590 | The Outer Worlds Spacers Choice Edition | FPKG · exFAT · Backport | 01.006.000 |
-| 1591 | The Pathless | PKG | 02.000 |
-| 1592 | The Pathless | FPKG · exFAT | 02.000.000 |
-| 1593 | The Persistence Enhanced | PKG | 01.200 |
-| 1594 | The Persistence Enhanced Edition | exFAT | 01.600 |
-| 1595 | THE PLANE EFFECT | unknown | 01.501.006 |
-| 1596 | The Plucky Squire | FPKG · exFAT · Backport | 02.002 |
-| 1597 | The Precinct | exFAT · PKG · Backport | 01.011 |
-| 1598 | The Quarry | exFAT · Backport 4.xx | 01.007 |
-| 1599 | The Quarry Deluxe Edition | exFAT · PKG · Backport 4.xx | 01.007 |
-| 1600 | The Relic First Guardian | FPKG · PKG · Backport | 01.000.027 |
-| 1601 | The Riftbreaker | exFAT · PKG · Backport | 01.020 |
-| 1602 | The Rogue Prince of Persia | FPKG · Folder · Backport | 01.006.000 |
-| 1603 | The Saviors Gang | unknown | 01.000.000 |
-| 1604 | The Sinking City 2 Premium Edition | FPKG · exFAT · Backport | 01.000.003 |
-| 1605 | The Sinking City Remastered Deluxe Edition | FPKG · Folder · Backport | 01.004.000 |
-| 1606 | The Sinking Forest | FPKG · Folder · Backport | 01.000.008 |
-| 1607 | The Smurfs 2 The Prisoner of the Green Stone | exFAT · PKG · Backport 4.xx | 01.000 |
-| 1608 | The Smurfs Dreams Deluxe Edition | FPKG · exFAT · Backport | 01.002 |
-| 1609 | The Smurfs Mission Vileaf | PKG | 01.000.001 |
-| 1610 | The Stanley Parable Ultra Deluxe | unknown | 01.050.000 |
-| 1611 | The Street 10 | unknown | 01.000.000 |
-| 1612 | The Suicide of Rachel Foster | unknown | 01.000.001 |
-| 1613 | The Tale of Onogoro | PKG · Backport 4.xx | 01.000 |
-| 1614 | The Talos Principle 2 | PKG | 02.013 |
-| 1615 | The Talos Principle 2 | FPKG · Backport 4.xx | 02.013.000 |
-| 1616 | The Thaumaturge | Backport | 01.200.000 |
-| 1617 | The Thing Remastered | exFAT · PKG · Backport | 02.000 |
-| 1618 | The Walking Dead Destinies | Backport 6.xx | 01.004 |
-| 1619 | The Walking Dead Saints and Sinners | unknown | 01.001 |
-| 1620 | The Walking Dead Saints and Sinners Chapter 2 Retribution | Backport 4.xx | 01.009.000 |
-| 1621 | The Walking Dead Streets of Survival Deluxe Edition | FPKG · Folder · Backport | 01.000.001 |
-| 1622 | The Walking Dead: Saints & Sinners - Chapter 2: Retribution | PKG | 01.000 |
-| 1623 | The Witcher 3 Wild Hunt Complete Edition | FPKG · exFAT · Backport | 04.040.100 |
-| 1624 | This War of Mine Final Cut | FPKG · exFAT | 01.001.000 |
-| 1625 | Three Minutes To Eight | unknown | 01.000.000 |
-| 1626 | Thymesia | PKG | 01.000 |
-| 1627 | Thymesia | FPKG · exFAT | 01.004 |
-| 1628 | Tides of Tomorrow | exFAT · PKG · Backport 4.xx | 01.000 |
-| 1629 | TIEBREAK Official game of the ATP and WTA Ace Edition | exFAT · PKG · Backport | 01.000.046 |
-| 1630 | Tiger Blade | Folder · PKG · Backport 4.xx | 01.001.309 |
-| 1631 | TIME CRISIS | unknown | 01.000.001 |
-| 1632 | TimeSplitters | unknown | 01.000.001 |
-| 1633 | TimeSplitters 2 | unknown | 01.000.002 |
-| 1634 | TimeSplitters Future Perfect | unknown | 01.000.001 |
-| 1635 | Tintin Reporter Cigars of The Pharaoh | exFAT · Backport | 01.000 |
-| 1636 | Tiny Bookshop | unknown | 01.001.002 |
-| 1637 | Tiny Tina's Wonderlands | exFAT · PKG | 01.012 |
-| 1638 | TOEM | FPKG · exFAT · Backport | 03.000.010 |
-| 1639 | Together Moon Escape | Backport 5.xx | 01.000.003 |
-| 1640 | Tokyo Xtreme Racer | FPKG · exFAT · Backport 4.xx | 01.003.003 |
-| 1641 | Tomb Raider I-III Remastered | FPKG · exFAT · Backport 4.xx | 01.001.000 |
-| 1642 | Tomb Raider IV-VI Remastered | FPKG · Folder | 01.000.005 |
-| 1643 | Tomb Raider Legend | FPKG | 01.000.004 |
-| 1644 | Tomba 2 The Evil Swine Return Special Edition | exFAT · PKG · Backport 4.xx | 01.400.100 |
-| 1645 | Tomba Special Edition | exFAT · PKG · Backport 4.xx | 01.003 |
-| 1646 | Tony Hawks Pro Skater 1 + 2 | exFAT · PKG | 01.004 |
-| 1647 | Tony Hawks Pro Skater 1 + 2 | FPKG · exFAT | 01.004 |
-| 1648 | Tony Hawks Pro Skater 3 + 4 | FPKG · exFAT · Backport 4.xx | 01.000.007 |
-| 1649 | TopSpin 2K25 | exFAT · PKG · Backport 4.xx | 01.017 |
-| 1650 | Tormented Souls | PKG · Backport | 01.009 |
-| 1651 | Tormented Souls | FPKG · exFAT · Backport 4.xx | 01.009 |
-| 1652 | Tormented Souls 2 | FPKG · exFAT · Backport 4.xx | 01.006 |
-| 1653 | Total Chaos | exFAT · Backport | 01.002.002 |
-| 1654 | Totally Accurate Battle Simulator | FPKG · Folder · Backport | 01.000 |
-| 1655 | Totally Reliable Delivery Service | exFAT · PKG · Backport | 01.001 |
-| 1656 | Touhou Koumakyou New Classic The Embodiment of Scarlet Devil | unknown | 01.005.000 |
-| 1657 | Touhou Luna Nights | Backport 4.xx | 01.000.003 |
-| 1658 | Touhou New World | Backport 4.xx | 01.050.000 |
-| 1659 | Tour de France 2023 | exFAT · Backport | 01.005 |
-| 1660 | Tour de France 2024 | exFAT · Folder · Backport | 01.008 |
-| 1661 | Tour de France 2025 | exFAT · PKG · Backport 4.xx | 01.007 |
-| 1662 | Tourist Bus Simulator | exFAT · PKG | 01.000.000 |
-| 1663 | Towa and The Guardians of The Sacred Tree | PKG | 01.300 |
-| 1664 | Towerborne | unknown | 01.489.202 |
-| 1665 | Toy Story 3 Complete Edition | FPKG · Folder · Backport | 01.000.000 |
-| 1666 | Toy Story Retro Roundup! | Backport | 01.000 |
-| 1667 | Trackmania Free Starter Access | Backport 4.xx | 01.026.000 |
-| 1668 | Trails in The Sky 1st Chapter | exFAT · PKG · Backport | 01.007.000 |
-| 1669 | Trails in The Sky 2nd Chapter Deluxe Edition | FPKG · exFAT · Backport | 01.003.000 |
-| 1670 | Train Life A Railway Simulator | PKG · Backport | 01.000 |
-| 1671 | Train Sim World 2 Rush Hour Deluxe Edition | PKG | 01.001 |
-| 1672 | Train Sim World 3 | Folder · Backport 4.xx | 01.001 |
-| 1673 | Train Sim World 3 | Folder · PKG · Backport 4.xx | 01.048 |
-| 1674 | Train Sim World 4 | Folder · PKG · Backport 4.xx | 01.049 |
-| 1675 | Train Sim World 5 | Folder · PKG · Backport 4.xx | 01.049 |
-| 1676 | Train Sim World 6 | Folder · PKG · Backport 4.xx | 01.024 |
-| 1677 | Transformer Galactic Trails | exFAT · Folder · Backport | 01.000 |
-| 1678 | Transformers Earthspark Expedition | exFAT · PKG · Backport | 01.000.003 |
-| 1679 | Transport Fever 2 Console Edition | PKG | 01.012.000 |
-| 1680 | Treasures of The Aegean | exFAT · PKG | 01.002 |
-| 1681 | Trek To Yomi | FPKG · exFAT | 02.000 |
-| 1682 | Trepang2 | PKG · Backport | 01.000 |
-| 1683 | Trepang2 | exFAT · Backport 4.xx | 01.000 |
-| 1684 | TRIANGLE STRATEGY | exFAT · PKG · Backport | 01.001 |
-| 1685 | Trifox | exFAT · PKG · Backport | 01.002 |
-| 1686 | Trine 5 A Clockwork Conspiracy | PKG · Backport 4.xx | 01.001.004 |
-| 1687 | Trinity Trigger | PKG | 01.000 |
-| 1688 | Tropico 6 El Prez Edition | exFAT · PKG | 16.001 |
-| 1689 | TROX | unknown | 01.000.000 |
-| 1690 | Tunic | unknown | 01.000.002 |
-| 1691 | Turbo Overkill | PKG | 01.002.002 |
-| 1692 | Turok | exFAT · APR-EMU · Backport | 01.001 |
-| 1693 | Turok 2 Seeds of Evil | Backport | 01.000 |
-| 1694 | Turok 3 Shadow of Oblivion | PKG · Backport | 01.000 |
-| 1695 | Twisted Metal | unknown | 01.000.003 |
-| 1696 | Twisted Metal 2 | unknown | 01.000.004 |
-| 1697 | Twisted Metal 3 | unknown | 01.000.001 |
-| 1698 | Twisted Metal 4 | unknown | 01.000.002 |
-| 1699 | Two Point Museum | exFAT · PKG · Backport 4.xx | 01.000 |
-| 1700 | UFO Robot Grendizer The Feast of The Wolves Deluxe Edition | exFAT · PKG · Backport 4.xx | 01.007 |
-| 1701 | Ufouria The Saga 2 | PKG · APR-EMU | 01.000 |
-| 1702 | Ultrawings 2 | unknown | 01.013.000 |
-| 1703 | Ultros | FPKG · Folder · Backport | 01.380 |
-| 1704 | Umbraclaw | unknown | 01.001.000 |
-| 1705 | UNABLES | unknown | 01.000.000 |
-| 1706 | Unbound Worlds Apart | FPKG · exFAT | 01.000 |
-| 1707 | Uncharted Legacy of Thieves Collection | PKG | 01.002 |
-| 1708 | Uncharted Legacy of Thieves Collection | FPKG · exFAT · Backport | 01.002.000 |
-| 1709 | Undefeated | exFAT · Folder · Backport | 01.000 |
-| 1710 | Under The Warehouse | unknown | 01.000.001 |
-| 1711 | Under The Waves | PKG · Backport 4.xx | 01.009 |
-| 1712 | Underdog Detective | unknown | 01.001.000 |
-| 1713 | Undisputed | exFAT · PKG · Backport | 01.000 |
-| 1714 | Undisputed Championship Edition | FPKG · exFAT · Backport | 02.005 |
-| 1715 | Unholy | unknown | 01.002.000 |
-| 1716 | Unicorn Overlord | PKG | 01.000 |
-| 1717 | Unicorn Overlord | unknown | 01.005.000 |
-| 1718 | Unknown 9 Awakening Deluxe Edition | FPKG · exFAT · Backport | 01.000.003 |
-| 1719 | Unpacking | exFAT · APR-EMU · Backport | 01.000 |
-| 1720 | Until Dawn | FPKG · exFAT · Backport | 01.005 |
-| 1721 | V Rising | FPKG · Folder · Backport | 01.113.001 |
-| 1722 | Vacation Simulator | unknown | 01.000.001 |
-| 1723 | Valheim | Backport 5.xx | 01.000.015 |
-| 1724 | Valkyrie Elysium | PKG | 01.000 |
-| 1725 | Valkyrie Elysium | FPKG · Folder · Backport 4.xx | 01.003 |
-| 1726 | Valkyrie Profile Lenneth | FPKG · Backport 4.xx | 01.000.001 |
-| 1727 | Valor Mortis Deluxe Edition | FPKG · Folder · Backport | 01.000.000 |
-| 1728 | Valthirian Arc Hero School Story 2 | exFAT | 01.000 |
-| 1729 | Vampire Crawlers The Turbo Wildcard from Vampire Survivors | PKG | 01.510.000 |
-| 1730 | Vampire Survivors | FPKG · Folder · Backport | 01.016.107 |
-| 1731 | Vampire The Masquerade Bloodlines 2 | FPKG · exFAT · Backport | 01.013 |
-| 1732 | Vampire The Masquerade Justice | Backport 4.xx | 01.013 |
-| 1733 | Vampire The Masquerade Swansong | FPKG · PKG | 01.000 |
-| 1734 | Vanity Fair The Pursuit | Backport 4.xx | 01.000.002 |
-| 1735 | VARLET | exFAT · PKG · Backport 4.xx | 01.001 |
-| 1736 | Venatrix | unknown | 01.000.000 |
-| 1737 | Venba | FPKG · Folder · Backport | 02.000 |
-| 1738 | Venus Vacation PRISM DEAD OR ALIVE Xtreme | PKG | 01.005 |
-| 1739 | Vertigo 2 | Folder · PKG · Backport 4.xx | 01.000.011 |
-| 1740 | VIEWFINDER | exFAT · PKG · Backport | 01.003.000 |
-| 1741 | Village in The Shade | Backport 4.xx | 01.000.000 |
-| 1742 | Violet Wisteria | unknown | 01.000.001 |
-| 1743 | Violetti Goottii | unknown | 01.000.000 |
-| 1744 | Visage | FPKG · exFAT | 01.001.000 |
-| 1745 | Visions of Mana | exFAT · PKG · Backport 4.xx | 01.003 |
-| 1746 | Void tRrLM Void Terrarium | FPKG · exFAT | 01.200.000 |
-| 1747 | VR Skater | Folder · Backport 4.xx | 01.013 |
-| 1748 | Waltz of The Wizard | unknown | 01.000.017 |
-| 1749 | Wanted Dead | Folder · PKG · Backport 4.xx | 01.001 |
-| 1750 | War Mongrels | exFAT · PKG · Backport | 01.020.000 |
-| 1751 | Warhammer 40,000 Space Marine 2 | exFAT · PKG · Backport 7.xx | 01.010.002 |
-| 1752 | Warhammer 40000 Boltgun Forges of Corruption Edition | FPKG · Folder · Backport | 01.007.000 |
-| 1753 | Warhammer 40000 Space Marine 2 Gold Edition | FPKG · exFAT · Backport | 01.012.002 |
-| 1754 | Warhammer Age of Sigmar Realms of Ruin Deluxe Edition | exFAT · PKG · Backport 4.xx | 01.007 |
-| 1755 | WARRIORS Abyss | FPKG · Folder · Backport | 01.008 |
-| 1756 | Watch Dogs Legion | exFAT · PKG | 01.190 |
-| 1757 | Watch Dogs Legion | FPKG · exFAT | 01.191.000 |
-| 1758 | Way of The Hunter | exFAT · PKG | 01.000 |
-| 1759 | We Love Katamari Reroll+ Royal Reverie | Folder · PKG | 01.003 |
-| 1760 | Weird West Definitive Edition | exFAT · PKG · Backport | 01.000 |
-| 1761 | Welcome to ParadiZe | PKG | 01.014.000 |
-| 1762 | Well Dweller | Backport 4.xx | 01.000.002 |
-| 1763 | Werewolf The Apocalypse Earthblood | FPKG · PKG | 01.005 |
-| 1764 | Werewolf: The Apocalypse – Earthblood | PKG | 01.005 |
-| 1765 | What Remains of Edith Finch | FPKG · Folder · Backport | 01.001.000 |
-| 1766 | White Day 2 The Flower That Tells Lies Complete Edition | FPKG · Folder · Backport | 01.000.103 |
-| 1767 | White Day A Labyrinth Named School | FPKG · exFAT | 01.000.001 |
-| 1768 | Who Wants To Be A Millionaire New Edition | exFAT | 01.008 |
-| 1769 | Why Pizza? | unknown | 01.000.000 |
-| 1770 | WILD HEARTS | FPKG · exFAT · Backport 4.xx | 01.033.000 |
-| 1771 | WILD HEARTS Karakuri Edition | exFAT · PKG · Backport | 01.033.000 |
-| 1772 | Wingspan | unknown | 01.025.000 |
-| 1773 | Winter Sports Games 4K Edition | APR-EMU | 01.000 |
-| 1774 | WinX Club The Magic is Back | Backport | 01.050.000 |
-| 1775 | WIPER | unknown | 01.000.000 |
-| 1776 | Witch Spring R | exFAT · Folder · Backport | 02.112 |
-| 1777 | Withering Rooms | Backport 4.xx | 01.000 |
-| 1778 | Withering Rooms | unknown | 01.000.006 |
-| 1779 | Wizard With A Gun | unknown | 01.004.610 |
-| 1780 | Wo Long Fallen Dynasty | exFAT · PKG · Backport | 01.027 |
-| 1781 | Wobbly Life | FPKG · exFAT · Backport | 01.160.000 |
-| 1782 | WONDER BOY Asha in Monster World | unknown | 01.000.000 |
-| 1783 | Wonder Boy The Dragons Trap | FPKG · exFAT · Backport 4.xx | 01.001.000 |
-| 1784 | Woodo | Backport 4.xx | 01.000.003 |
-| 1785 | World War Z Aftermath | FPKG · exFAT · Backport | 01.037 |
-| 1786 | Worms Armageddon: Anniversary Edition | exFAT · PKG · Backport | 01.000 |
-| 1787 | WRC 10 Deluxe Edition | FPKG · exFAT · Backport 4.xx | 01.007 |
-| 1788 | WRC Generations | exFAT · PKG · Backport | 01.004 |
-| 1789 | Wreckfest Complete Edition | FPKG · exFAT · Backport | 01.022 |
-| 1790 | Wreckreation | exFAT · PKG · Backport | 01.900.008 |
-| 1791 | WUCHANG Fallen Feathers Deluxe Edition | FPKG · exFAT · Backport | 01.000.013 |
-| 1792 | WUCHANG Fallen Feathers Deluxe Edition | exFAT · PKG · Backport 4.xx | 01.011 |
-| 1793 | WWE 2K22 nWo 4-Life Edition | FPKG · exFAT · Backport 4.xx | 01.021 |
-| 1794 | WWE 2K23 | PKG · Backport | 01.022 |
-| 1795 | WWE 2K24 Forty Years of WrestleMania Edition | FPKG · exFAT · Backport | 01.025 |
-| 1796 | WWE 2K25 | exFAT · PKG · Backport 4.xx | 01.029 |
-| 1797 | WWE 2K25 The Bloodline Edition | Backport | 01.029 |
-| 1798 | WWE 2K26 Monday Night War Edition | FPKG · exFAT · Backport | 01.018 |
-| 1799 | WWI Isonzo Ultimate Edition | exFAT · PKG · Backport | 01.051 |
-| 1800 | Wytchwood | exFAT · PKG | 01.000.005 |
-| 1801 | XIII | exFAT | 01.002 |
-| 1802 | XIII | PKG | 01.002 |
-| 1803 | Yakuza 0 Directors Cut | exFAT · PKG · Backport | 01.015 |
-| 1804 | Yakuza Kiwami | exFAT · APR-EMU · Backport | 01.012 |
-| 1805 | Yakuza Kiwami 2 | PKG · APR-EMU · Backport | 01.014 |
-| 1806 | Yakuza Kiwami 3 and Dark Ties Deluxe Edition | exFAT · PKG · Backport | 01.015 |
-| 1807 | Yakuza Like A Dragon | exFAT · PKG | 01.003 |
-| 1808 | Yakuza Like A Dragon Hero Edition | exFAT · PKG | 01.003 |
-| 1809 | Yakuza Like A Dragon Hero Edition | exFAT · APR-EMU | 01.003.000 |
-| 1810 | Yasha Legends of The Demon Blade | unknown | 01.063.390 |
-| 1811 | Yatzi | FPKG · exFAT · Backport | 01.000.100 |
-| 1812 | YinYang Street | FPKG · Folder · Backport | 01.000.002 |
-| 1813 | YinYang Street Separate Ways | FPKG · Backport 4.xx | 01.000.000 |
-| 1814 | Yohane The Parhelion BLAZE in The DEEPBLUE | unknown | 01.000.000 |
-| 1815 | Yonder The Cloud Catcher Chronicles | exFAT | 01.000 |
-| 1816 | Yooka Replaylee | FPKG · exFAT · Backport | 02.000 |
-| 1817 | You Suck At Parking | FPKG · Folder · Backport | 01.007.000 |
-| 1818 | Ys IX Monstrum Nox Deluxe Edition | FPKG · Folder · Backport | 01.001.000 |
-| 1819 | Ys Memoire The Oath In Felghana | unknown | 01.000.000 |
-| 1820 | Ys VIII Lacrimosa of Dana | unknown | 01.001.000 |
-| 1821 | Ys X Proud Nordics Ultimate Edition | exFAT · PKG · Backport | 01.003 |
-| 1822 | Yuoni | unknown | 01.004.000 |
-| 1823 | Zombie Cure Lab | exFAT · PKG · Backport | 01.000.004 |
-| 1824 | Zorro The Chronicles | unknown | 01.001 |
-| 1825 | 審判之逝：湮滅的記憶 | exFAT · PKG | 01.011 |
-| 1826 | 귀멸의 칼날 히노카미 혈풍담2 | exFAT · PKG · Backport 4.xx | 01.000 |
+| 1372 | SPY X ANYA Operation Memories Deluxe Edition | exFAT | 01.001 |
+| 1373 | Squirrel With A Gun | exFAT · Folder · Backport | 01.001 |
+| 1374 | STALKER 2 Heart of Chornobyl Ultimate Edition | FPKG · exFAT · Backport | 01.022.000 |
+| 1375 | STALKER Call of Prypiat Enhanced Edition | exFAT · PKG · Backport 4.xx | 01.000.010 |
+| 1376 | STALKER Clear Sky Enhanced Edition | exFAT · PKG · Backport 4.xx | 01.000.010 |
+| 1377 | STALKER Shadow of Chornobyl Enhanced Edition | exFAT · PKG · Backport 4.xx | 01.000.010 |
+| 1378 | Star Ocean The Divine Force | exFAT · PKG · Backport | 01.000 |
+| 1379 | STAR OCEAN THE SECOND STORY R | exFAT · APR-EMU · Backport | 01.010.000 |
+| 1380 | Star Overdrive | unknown | 01.000.004 |
+| 1381 | Star Trek Prodigy Supernova | PKG | 01.000 |
+| 1382 | Star Trek Resurgence | exFAT · Folder · Backport | 01.000 |
+| 1383 | Star Wars Dark Forces Remaster | FPKG · exFAT · Backport | 02.000 |
+| 1384 | Star Wars Demolition | FPKG | 01.000.002 |
+| 1385 | Star Wars Episode I The Phantom Menace | FPKG | 01.000.000 |
+| 1386 | STAR WARS Galactic Racer Deluxe Edition | FPKG · PKG · Backport | 01.003.001 |
+| 1387 | Star Wars Jedi Fallen Order | FPKG · exFAT · Backport | 01.003.000 |
+| 1388 | Star Wars Jedi Survivor Deluxe Edition | FPKG · exFAT · Backport | 01.013 |
+| 1389 | Star Wars Jedi: Fallen Order | PKG · Backport | 01.003 |
+| 1390 | Star Wars Outlaws Ultimate Edition | FPKG · exFAT · Backport 4.xx | 01.007.000 |
+| 1391 | Star Wars Rebel Assault 2 The Hidden Empire | FPKG | 01.000.003 |
+| 1392 | Star Wars Tales From The Galaxys Edge | PKG · Backport 4.xx | 01.000 |
+| 1393 | Star Wars The Clone Wars | FPKG | 01.000.003 |
+| 1394 | Star Wars Zero Company Deluxe Edition | FPKG · PKG · Backport | 01.000.003 |
+| 1395 | Starfield | FPKG · exFAT · Backport | 01.000.002 |
+| 1396 | Starsand Island | unknown | 01.000.016 |
+| 1397 | Startenders Intergalactic Bartending | unknown | 01.003.000 |
+| 1398 | SteamWorld Build Deluxe Edition | FPKG · exFAT · Backport | 01.000.013 |
+| 1399 | SteamWorld Heist 2 | Backport | 01.005 |
+| 1400 | SteamWorld Heist 2 | FPKG · Folder · Backport 4.xx | 01.005.008 |
+| 1401 | Steel Seed Deluxe Edition | exFAT · PKG · Backport 4.xx | 01.004 |
+| 1402 | Steelrising | FPKG · exFAT · Backport | 01.006.000 |
+| 1403 | STEINSGATE REBOOT | FPKG · Folder · Backport | 01.002.000 |
+| 1404 | Stellar Blade | FPKG · FFPFSC · Backport 4.xx | 01.014.001 |
+| 1405 | Stellar Blade Complete Edition | exFAT · PKG · Backport 4.xx | 01.014.001 |
+| 1406 | Stellaris Console Edition | FPKG · Folder · Backport | 02.002.000 |
+| 1407 | Still Wakes The Deep | exFAT · Folder · Backport | 01.001 |
+| 1408 | Still Wakes the Deep The Complete Collection | exFAT · Folder · Backport | 01.600.001 |
+| 1409 | STORY OF SEASONS A Wonderful Life | Backport | 01.002 |
+| 1410 | STORY OF SEASONS A Wonderful Life | FPKG · exFAT · Backport 4.xx | 01.002.000 |
+| 1411 | STORY OF SEASONS Grand Bazaar | FPKG · Folder · Backport | 01.005.000 |
+| 1412 | STORY OF SEASONS: A Wonderful Life | exFAT · PKG · Backport 4.xx | 01.002 |
+| 1413 | Stranger of Paradise Final Fantasy Origin Deluxe Edition | exFAT · PKG | 01.302 |
+| 1414 | Stray | FPKG · FFPFSC | 01.005 |
+| 1415 | Street Fighter 6 | exFAT · Folder · Backport 4.xx | 01.000 |
+| 1416 | Street Fighter 6 Fighters Edition | FPKG · exFAT · Backport | 01.000.034 |
+| 1417 | Street Outlaws 2 Winner Takes All | exFAT · PKG | 01.003 |
+| 1418 | Stroke The Dik Dik | unknown | 01.000.000 |
+| 1419 | Stroke The Snake | exFAT · Backport | 01.000 |
+| 1420 | Stupid Never Dies | Backport 5.xx | 01.002.000 |
+| 1421 | Styx Blades of Greed | exFAT · Folder · Backport | 01.003 |
+| 1422 | Subnautica | FPKG · exFAT | 01.022.394 |
+| 1423 | Subnautica Below Zero | FPKG · exFAT | 01.022.125 |
+| 1424 | Subnautica: Below Zero | PKG | 01.021.397 |
+| 1425 | Sudden Strike 5 Deluxe Edition | FPKG · Folder · Backport | 01.090 |
+| 1426 | Suicide Guy The Lost Dreams | unknown | 01.000.000 |
+| 1427 | Suicide Guy VR Deluxe | unknown | 01.100.000 |
+| 1428 | Suicide Squad Kill The Justice League | FPKG · exFAT · Backport | 01.024 |
+| 1429 | Suika Game | FPKG · Folder · Backport | 01.002 |
+| 1430 | Suikoden I&II HD Remaster Gate Rune and Dunan Unification Wars | unknown | 01.000 |
+| 1431 | Summer Sports Games 4K Edition | exFAT · APR-EMU | 01.001 |
+| 1432 | Summers Heartbeat | Backport 4.xx | 01.000.002 |
+| 1433 | Summum Aeterna | unknown | 01.001.002 |
+| 1434 | Super Bomberman R 2 | exFAT · Backport 4.xx | 01.003.001 |
+| 1435 | Super Bomberman R 2 | PKG · Backport 4.xx | 01.003.001 |
+| 1436 | Super Crazy Rhythm Castle | exFAT · PKG | 01.002 |
+| 1437 | Super Meat Boy 3D | FPKG · PKG · Backport | 02.000.001 |
+| 1438 | Super Mega Baseball 4 Ballpark Edition | FPKG · exFAT · Backport | 01.008.000 |
+| 1439 | Super Monkey Ball Banana Mania | exFAT · PKG · Backport | 01.004 |
+| 1440 | Super Robot Wars Y | FPKG | 01.000 |
+| 1441 | Super Robot Wars Y | FPKG | 01.004.000 |
+| 1442 | Super Sami Roll | exFAT · APR-EMU · Backport | 02.005 |
+| 1443 | Super Woden GP | exFAT · Backport | 01.003 |
+| 1444 | Superliminal | exFAT · PKG · Backport | 01.010 |
+| 1445 | Survival Fountain of Youth | FPKG · Folder · Backport | 01.007 |
+| 1446 | Sword and Fairy Together Forever | unknown | 01.160.011 |
+| 1447 | Sword Art Online Fractured Daydream | FPKG · exFAT · Backport | 01.001 |
+| 1448 | Sword Art Online Last Recollection | exFAT · PKG · Backport | 01.021 |
+| 1449 | Sword of The Sea | FPKG · Backport 4.xx | 01.510.000 |
+| 1450 | Syberia Remastered | FPKG · exFAT · Backport | 01.003.000 |
+| 1451 | Syberia The World Before | FPKG · exFAT · Backport | 01.003.000 |
+| 1452 | Synapse | PKG | 01.002 |
+| 1453 | Syphon Filter | Backport 4.xx | 01.003 |
+| 1454 | Syphon Filter | Backport 4.xx | 01.005 |
+| 1455 | Syphon Filter 2 | FPKG · exFAT · Backport | 01.000.002 |
+| 1456 | Syphon Filter 3 | unknown | 01.000.004 |
+| 1457 | Syphon Filter Dark Mirror | FPKG | 01.000.005 |
+| 1458 | Syphon Filter Logans Shadow | FPKG | 01.000.004 |
+| 1459 | System of Souls | FPKG · exFAT · Backport | 01.000.000 |
+| 1460 | System Shock | exFAT · Folder · Backport | 01.000 |
+| 1461 | t Campus | exFAT · PKG · Backport 4.xx | 01.029 |
+| 1462 | Tactics Ogre Reborn | PKG · Backport 4.xx | 01.008 |
+| 1463 | Tactics Ogre: Reborn | exFAT · PKG · Backport 4.xx | 01.008 |
+| 1464 | Tactics Ogre: Reborn | exFAT · Backport 4.xx | 01.008 |
+| 1465 | Tad The Lost Explorer | unknown | 01.000.009 |
+| 1466 | Taiko no Tatsujin Donderful Festival Demo | unknown | 01.001 |
+| 1467 | Taiko no Tatsujin Rhythm Festival | Folder · PKG | 01.003 |
+| 1468 | Tails of Iron | exFAT | 01.000 |
+| 1469 | Tainted Grail Fall of Avalon Excalibur Edition | FPKG · PKG · Backport | 01.025.000 |
+| 1470 | Tales of Arise | FPKG · exFAT · Backport | 01.004 |
+| 1471 | Tales of Berseria Remastered | FPKG · PKG · Backport 4.xx | 01.000.005 |
+| 1472 | Tales of Eternia Remastered | unknown | 02.000.000 |
+| 1473 | Tales of Graces F Remastered | exFAT | 01.000 |
+| 1474 | Tales of Graces F Remastered | exFAT · PKG · Backport 4.xx | 01.000.006 |
+| 1475 | Tales of Kenzera ZAU | FPKG · Folder · Backport | 01.005.000 |
+| 1476 | Tales of The Shire A The Lord of The Rings Game | unknown | 01.008.000 |
+| 1477 | Tales of Xillia Remastered | FPKG · PKG · Backport | 01.000.003 |
+| 1478 | TAPE Unveil The Memories | exFAT · Backport | 01.002 |
+| 1479 | Taxi Chaos 2 | exFAT · Folder · Backport | 01.007 |
+| 1480 | Taxi Life A City Driving Simulator | Folder · PKG · Backport 4.xx | 01.000 |
+| 1481 | Taxi Life A City Driving Simulator | Folder · Backport 4.xx | 01.018.000 |
+| 1482 | TCG Card Shop Simulator | FPKG · Folder · Backport | 01.300.000 |
+| 1483 | Tchia Oléti Edition | unknown | 01.011 |
+| 1484 | Teardown | exFAT · Folder · Backport | 01.070.100 |
+| 1485 | Teenage Mutant Ninja Turtles Arcade Wrath of The Mutants | exFAT · PKG · Backport | 01.000.002 |
+| 1486 | Teenage Mutant Ninja Turtles Mutants Unleashed | RAR | 01.000 |
+| 1487 | Teenage Mutant Ninja Turtles Mutants Unleashed Deluxe Edition | exFAT · PKG · Backport | 01.004 |
+| 1488 | Teenage Mutant Ninja Turtles Shredders Revenge Ultimate Edition | FPKG · Folder · Backport | 01.010.000 |
+| 1489 | Teenage Mutant Ninja Turtles Splintered Fate | PKG | 01.021.000 |
+| 1490 | Teenage Mutant Ninja Turtles The Cowabunga Collection | exFAT · PKG | 01.004 |
+| 1491 | Tekken 2 | unknown | 01.000.002 |
+| 1492 | TEKKEN 3 | FPKG · exFAT · Backport | 01.000.001 |
+| 1493 | Tekken 6 | FPKG | 01.000.000 |
+| 1494 | TEKKEN 8 | FPKG · exFAT · Backport | 03.000.001 |
+| 1495 | TEKKEN DARK RESURRECTION | FPKG · exFAT · Backport | 01.000.002 |
+| 1496 | Tennis On Court | PKG | 01.004 |
+| 1497 | Tennis World Tour 2 Complete Edition | FPKG · exFAT · Backport 4.xx | 01.000.007 |
+| 1498 | Tentacular | unknown | 01.002.000 |
+| 1499 | Terminator 2D NO FATE | exFAT · PKG · Backport | 01.002 |
+| 1500 | Terminator Resistance Enhanced | FPKG · exFAT | 01.000.500 |
+| 1501 | TERRIFIER The ArtCade Game | FPKG · Folder · Backport | 01.000.005 |
+| 1502 | Tetris Effect Connected | FPKG · exFAT · Backport | 02.000.022 |
+| 1503 | Tetris Forever | FPKG · exFAT · Backport | 01.007 |
+| 1504 | TEVI | exFAT · Backport 4.xx | 01.000 |
+| 1505 | TEVI | exFAT · Backport 4.xx | 01.006.000 |
+| 1506 | Thank Goodness You’re Here! | PKG | 01.000 |
+| 1507 | That Time I Got Reincarnated as a Slime ISEKAI Chronicles | FPKG | 01.000.003 |
+| 1508 | The 7th Guest | unknown | 01.200.000 |
+| 1509 | The 7th Guest Remake | unknown | 01.009.000 |
+| 1510 | The 7th Guest VR | unknown | 01.006 |
+| 1511 | The Adventures of Elliot The Millennium Tales | unknown | 01.100 |
+| 1512 | The Adventures of Elliot The Millennium Tales Deluxe Edition | FPKG · Folder · Backport | 01.100.000 |
+| 1513 | The Alters | exFAT · PKG · Backport | 01.000.013 |
+| 1514 | The Ascent | exFAT · PKG | 01.006 |
+| 1515 | The Bearer & The Last Flame | exFAT · PKG · Backport 4.xx | 01.000 |
+| 1516 | The Beast Inside | FPKG · Folder · Backport | 01.000.000 |
+| 1517 | The Binding of Isaac Repentance | exFAT · PKG | 01.000 |
+| 1518 | The Blood of Dawnwalker | FPKG · exFAT · Backport | 01.005.000 |
+| 1519 | The Bounty Huntress | unknown | 01.001.000 |
+| 1520 | The Bridge Curse 2 The Extrication | Folder · Backport 4.xx | 01.000 |
+| 1521 | The Bunker | unknown | 01.001.000 |
+| 1522 | The Caligula Effect 2 Deluxe Edition | exFAT · PKG · Backport | 01.000 |
+| 1523 | The Caligula Effect Overdose Deluxe Edition | exFAT · PKG · Backport | 01.000 |
+| 1524 | The Callisto Protocol | exFAT · PKG | 01.033 |
+| 1525 | The Callisto Protocol | FPKG · exFAT · Backport 4.xx | 01.033 |
+| 1526 | The Casting of Frank Stone | exFAT · PKG · Backport | 01.012 |
+| 1527 | The Chant | FPKG · exFAT · Backport | 01.004.011 |
+| 1528 | The Crown of Wu | exFAT · PKG · Backport | 01.008 |
+| 1529 | The Dark Pictures Anthology House of Ashes | exFAT · PKG | 01.007 |
+| 1530 | The Dark Pictures Anthology Little Hope | unknown | 01.012.000 |
+| 1531 | The Dark Pictures Anthology Man of Medan | unknown | 01.020.000 |
+| 1532 | The Dark Pictures Anthology The Devil in Me | exFAT · Folder · Backport | 01.000.000 |
+| 1533 | The Dark Pictures Switchback VR | unknown | 01.110 |
+| 1534 | The Dead Tree of Ranchiuna | unknown | 01.000.000 |
+| 1535 | The Devil Within Satgat | unknown | 03.010.000 |
+| 1536 | The DioField Chronicle | PKG | 01.002.001 |
+| 1537 | The Dungeon of Naheulbeuk: the Amulet of Chaos | exFAT · PKG | 01.000 |
+| 1538 | The Elder Scrolls 3 Morrowind | FPKG | 01.000.001 |
+| 1539 | The Elder Scrolls IV Oblivion Remastered | FPKG · exFAT · Backport | 01.512.105 |
+| 1540 | The Elder Scrolls V Skyrim Special Edition | FPKG · exFAT · Backport | 01.001.010 |
+| 1541 | The Enigma Machine | unknown | 01.000.000 |
+| 1542 | The Eternal Cylinder | exFAT · PKG · Backport | 01.003 |
+| 1543 | The Exit 8 \| Platform 8 | Backport 4.xx | 01.004.000 |
+| 1544 | The Exit 9 | FPKG · exFAT · Backport | 01.000.000 |
+| 1545 | The First Berserker Khazan | FPKG · exFAT · Backport 4.xx | 01.021.003 |
+| 1546 | The Forest Cathedral | unknown | 01.000.001 |
+| 1547 | The Forgotten City | FPKG · exFAT | 01.005 |
+| 1548 | The Forgotten Tribe | unknown | 01.000.000 |
+| 1549 | The Grinch Christmas Adventures | FPKG · Folder · Backport | 01.000.003 |
+| 1550 | The House of The Dead 2 Remake | exFAT · Backport | 02.000 |
+| 1551 | The House of the Dead Remake | exFAT · PKG · Backport | 02.000 |
+| 1552 | The House of the Dead Remake | PKG · Backport 4.xx | 02.000 |
+| 1553 | The Invincible | FPKG · exFAT · Backport | 01.000.000 |
+| 1554 | The Karate Kid Street Rumble | unknown | 01.001.000 |
+| 1555 | The King is Watching | PKG | 01.000.300 |
+| 1556 | The King of Fighters XV | exFAT · PKG | 02.004.002 |
+| 1557 | The Knight Witch | unknown | 01.004.000 |
+| 1558 | The Last Faith | PKG | 08.000 |
+| 1559 | The Last of Us Part I | FPKG · exFAT · Backport 4.xx | 01.000 |
+| 1560 | The Last of Us Part I Deluxe Edition | FPKG · exFAT · Backport | 02.002.000 |
+| 1561 | The Last of Us Part II Remastered | PKG | 01.001.030 |
+| 1562 | The Last of Us Part II Remastered Deluxe Edition | FPKG · FFPFSC · Backport 4.xx | 02.001.010 |
+| 1563 | The Last Oricru | FPKG · exFAT | 01.005 |
+| 1564 | The Last Stand Aftermath | exFAT · APR-EMU | 01.050 |
+| 1565 | The Legend of Heroes Trails beyond the Horizon | FPKG · Folder · Backport | 01.006 |
+| 1566 | The Legend of Heroes Trails beyond The Horizon | FPKG · Folder · Backport 4.xx | 01.006.000 |
+| 1567 | The Legend of Heroes Trails From Zero | unknown | 01.005.005 |
+| 1568 | The Legend of Heroes Trails into Reverie | unknown | 01.005.000 |
+| 1569 | The Legend of Heroes Trails of Cold Steel 3 | unknown | 01.001.000 |
+| 1570 | The Legend of Heroes Trails of Cold Steel 4 | unknown | 01.001.000 |
+| 1571 | The Legend of Heroes Trails through Daybreak 2 Ultimate Edition | FPKG · Folder · Backport | 01.002.000 |
+| 1572 | The Legend of Heroes Trails through Daybreak Ultimate Edition | FPKG · exFAT | 01.002.000 |
+| 1573 | The Legend of Heroes Trails to Azure | unknown | 01.002.005 |
+| 1574 | The Legend of Tianding | Backport 4.xx | 01.000.300 |
+| 1575 | The Light Brigade | exFAT · PKG · Backport 4.xx | 02.013 |
+| 1576 | The Long Dark | FPKG · Folder · Backport | 02.055.000 |
+| 1577 | The Lord of The Rings Gollum Precious Edition | FPKG · exFAT · Backport | 01.004 |
+| 1578 | The Lord of The Rings Return to Moria | FPKG · Backport 4.xx | 01.000 |
+| 1579 | The Loves Ordeal | Backport 4.xx | 01.000.001 |
+| 1580 | The Matrix Awakens An Unreal Engine 5 Experience | FPKG | 01.000.002 |
+| 1581 | The Medium | exFAT · PKG | 01.003 |
+| 1582 | The Medium | exFAT | 01.007 |
+| 1583 | The Messenger | exFAT · PKG | 01.000 |
+| 1584 | The Messenger | exFAT · Backport 4.xx | 01.000 |
+| 1585 | The Midnight Walk | exFAT · PKG · Backport | 01.005 |
+| 1586 | The Mortuary Assistant | unknown | 02.000.003 |
+| 1587 | The Mound Omen of Cthulhu | FPKG · PKG · Backport | 01.000.000 |
+| 1588 | The Oregon Trail | exFAT · PKG · Backport 4.xx | 02.000.001 |
+| 1589 | The Oregon Trail | exFAT · Backport 4.xx | 02.000.001 |
+| 1590 | The Outer Worlds 2 | FPKG · exFAT · Backport 4.xx | 01.100.001 |
+| 1591 | The Outer Worlds Spacers Choice Edition | FPKG · exFAT · Backport | 01.006.000 |
+| 1592 | The Pathless | PKG | 02.000 |
+| 1593 | The Pathless | FPKG · exFAT | 02.000.000 |
+| 1594 | The Persistence Enhanced | PKG | 01.200 |
+| 1595 | The Persistence Enhanced Edition | exFAT | 01.600 |
+| 1596 | THE PLANE EFFECT | unknown | 01.501.006 |
+| 1597 | The Plucky Squire | FPKG · exFAT · Backport | 02.002 |
+| 1598 | The Precinct | exFAT · PKG · Backport | 01.011 |
+| 1599 | The Quarry | exFAT · Backport 4.xx | 01.007 |
+| 1600 | The Quarry Deluxe Edition | exFAT · PKG · Backport 4.xx | 01.007 |
+| 1601 | The Relic First Guardian | FPKG · PKG · Backport | 01.000.027 |
+| 1602 | The Riftbreaker | exFAT · PKG · Backport | 01.020 |
+| 1603 | The Rogue Prince of Persia | FPKG · Folder · Backport | 01.006.000 |
+| 1604 | The Saviors Gang | unknown | 01.000.000 |
+| 1605 | The Sinking City 2 Premium Edition | FPKG · exFAT · Backport | 01.000.003 |
+| 1606 | The Sinking City Remastered Deluxe Edition | FPKG · Folder · Backport | 01.004.000 |
+| 1607 | The Sinking Forest | FPKG · Folder · Backport | 01.000.008 |
+| 1608 | The Smurfs 2 The Prisoner of the Green Stone | exFAT · PKG · Backport 4.xx | 01.000 |
+| 1609 | The Smurfs Dreams Deluxe Edition | FPKG · exFAT · Backport | 01.002 |
+| 1610 | The Smurfs Mission Vileaf | PKG | 01.000.001 |
+| 1611 | The Stanley Parable Ultra Deluxe | unknown | 01.050.000 |
+| 1612 | The Street 10 | unknown | 01.000.000 |
+| 1613 | The Suicide of Rachel Foster | unknown | 01.000.001 |
+| 1614 | The Tale of Onogoro | PKG · Backport 4.xx | 01.000 |
+| 1615 | The Talos Principle 2 | PKG | 02.013 |
+| 1616 | The Talos Principle 2 | FPKG · Backport 4.xx | 02.013.000 |
+| 1617 | The Thaumaturge | Backport | 01.200.000 |
+| 1618 | The Thing Remastered | exFAT · PKG · Backport | 02.000 |
+| 1619 | The Walking Dead Destinies | Backport 6.xx | 01.004 |
+| 1620 | The Walking Dead Saints and Sinners | unknown | 01.001 |
+| 1621 | The Walking Dead Saints and Sinners Chapter 2 Retribution | Backport 4.xx | 01.009.000 |
+| 1622 | The Walking Dead Streets of Survival Deluxe Edition | FPKG · Folder · Backport | 01.000.001 |
+| 1623 | The Walking Dead: Saints & Sinners - Chapter 2: Retribution | PKG | 01.000 |
+| 1624 | The Witcher 3 Wild Hunt Complete Edition | FPKG · exFAT · Backport | 04.040.100 |
+| 1625 | This War of Mine Final Cut | FPKG · exFAT | 01.001.000 |
+| 1626 | Three Minutes To Eight | unknown | 01.000.000 |
+| 1627 | Thymesia | PKG | 01.000 |
+| 1628 | Thymesia | FPKG · exFAT | 01.004 |
+| 1629 | Tides of Tomorrow | exFAT · PKG · Backport 4.xx | 01.000 |
+| 1630 | TIEBREAK Official game of the ATP and WTA Ace Edition | exFAT · PKG · Backport | 01.000.046 |
+| 1631 | Tiger Blade | Folder · PKG · Backport 4.xx | 01.001.309 |
+| 1632 | TIME CRISIS | unknown | 01.000.001 |
+| 1633 | TimeSplitters | unknown | 01.000.001 |
+| 1634 | TimeSplitters 2 | unknown | 01.000.002 |
+| 1635 | TimeSplitters Future Perfect | unknown | 01.000.001 |
+| 1636 | Tintin Reporter Cigars of The Pharaoh | exFAT · Backport | 01.000 |
+| 1637 | Tiny Bookshop | unknown | 01.001.002 |
+| 1638 | Tiny Tina's Wonderlands | exFAT · PKG | 01.012 |
+| 1639 | TOEM | FPKG · exFAT · Backport | 03.000.010 |
+| 1640 | Together Moon Escape | Backport 5.xx | 01.000.003 |
+| 1641 | Tokyo Xtreme Racer | FPKG · exFAT · Backport 4.xx | 01.003.003 |
+| 1642 | Tomb Raider I-III Remastered | FPKG · exFAT · Backport 4.xx | 01.001.000 |
+| 1643 | Tomb Raider IV-VI Remastered | FPKG · Folder | 01.000.005 |
+| 1644 | Tomb Raider Legend | FPKG | 01.000.004 |
+| 1645 | Tomba 2 The Evil Swine Return Special Edition | exFAT · PKG · Backport 4.xx | 01.400.100 |
+| 1646 | Tomba Special Edition | exFAT · PKG · Backport 4.xx | 01.003 |
+| 1647 | Tony Hawks Pro Skater 1 + 2 | exFAT · PKG | 01.004 |
+| 1648 | Tony Hawks Pro Skater 1 + 2 | FPKG · exFAT | 01.004 |
+| 1649 | Tony Hawks Pro Skater 3 + 4 | FPKG · exFAT · Backport 4.xx | 01.000.007 |
+| 1650 | TopSpin 2K25 | exFAT · PKG · Backport 4.xx | 01.017 |
+| 1651 | Tormented Souls | PKG · Backport | 01.009 |
+| 1652 | Tormented Souls | FPKG · exFAT · Backport 4.xx | 01.009 |
+| 1653 | Tormented Souls 2 | FPKG · exFAT · Backport 4.xx | 01.006 |
+| 1654 | Total Chaos | exFAT · Backport | 01.002.002 |
+| 1655 | Totally Accurate Battle Simulator | FPKG · Folder · Backport | 01.000 |
+| 1656 | Totally Reliable Delivery Service | exFAT · PKG · Backport | 01.001 |
+| 1657 | Touhou Koumakyou New Classic The Embodiment of Scarlet Devil | unknown | 01.005.000 |
+| 1658 | Touhou Luna Nights | Backport 4.xx | 01.000.003 |
+| 1659 | Touhou New World | Backport 4.xx | 01.050.000 |
+| 1660 | Tour de France 2023 | exFAT · Backport | 01.005 |
+| 1661 | Tour de France 2024 | exFAT · Folder · Backport | 01.008 |
+| 1662 | Tour de France 2025 | exFAT · PKG · Backport 4.xx | 01.007 |
+| 1663 | Tourist Bus Simulator | exFAT · PKG | 01.000.000 |
+| 1664 | Towa and The Guardians of The Sacred Tree | PKG | 01.300 |
+| 1665 | Towerborne | unknown | 01.489.202 |
+| 1666 | Toy Story 3 Complete Edition | FPKG · Folder · Backport | 01.000.000 |
+| 1667 | Toy Story Retro Roundup! | Backport | 01.000 |
+| 1668 | Trackmania Free Starter Access | Backport 4.xx | 01.026.000 |
+| 1669 | Trails in The Sky 1st Chapter | exFAT · PKG · Backport | 01.007.000 |
+| 1670 | Trails in The Sky 2nd Chapter Deluxe Edition | FPKG · exFAT · Backport | 01.003.000 |
+| 1671 | Train Life A Railway Simulator | PKG · Backport | 01.000 |
+| 1672 | Train Sim World 2 Rush Hour Deluxe Edition | PKG | 01.001 |
+| 1673 | Train Sim World 3 | Folder · Backport 4.xx | 01.001 |
+| 1674 | Train Sim World 3 | Folder · PKG · Backport 4.xx | 01.048 |
+| 1675 | Train Sim World 4 | Folder · PKG · Backport 4.xx | 01.049 |
+| 1676 | Train Sim World 5 | Folder · PKG · Backport 4.xx | 01.049 |
+| 1677 | Train Sim World 6 | Folder · PKG · Backport 4.xx | 01.024 |
+| 1678 | Transformer Galactic Trails | exFAT · Folder · Backport | 01.000 |
+| 1679 | Transformers Earthspark Expedition | exFAT · PKG · Backport | 01.000.003 |
+| 1680 | Transport Fever 2 Console Edition | PKG | 01.012.000 |
+| 1681 | Treasures of The Aegean | exFAT · PKG | 01.002 |
+| 1682 | Trek To Yomi | FPKG · exFAT | 02.000 |
+| 1683 | Trepang2 | PKG · Backport | 01.000 |
+| 1684 | Trepang2 | exFAT · Backport 4.xx | 01.000 |
+| 1685 | TRIANGLE STRATEGY | exFAT · PKG · Backport | 01.001 |
+| 1686 | Trifox | exFAT · PKG · Backport | 01.002 |
+| 1687 | Trine 5 A Clockwork Conspiracy | PKG · Backport 4.xx | 01.001.004 |
+| 1688 | Trinity Trigger | PKG | 01.000 |
+| 1689 | Tropico 6 El Prez Edition | exFAT · PKG | 16.001 |
+| 1690 | TROX | unknown | 01.000.000 |
+| 1691 | Tunic | unknown | 01.000.002 |
+| 1692 | Turbo Overkill | PKG | 01.002.002 |
+| 1693 | Turok | exFAT · APR-EMU · Backport | 01.001 |
+| 1694 | Turok 2 Seeds of Evil | Backport | 01.000 |
+| 1695 | Turok 3 Shadow of Oblivion | PKG · Backport | 01.000 |
+| 1696 | Twisted Metal | unknown | 01.000.003 |
+| 1697 | Twisted Metal 2 | unknown | 01.000.004 |
+| 1698 | Twisted Metal 3 | unknown | 01.000.001 |
+| 1699 | Twisted Metal 4 | unknown | 01.000.002 |
+| 1700 | Two Point Museum | exFAT · PKG · Backport 4.xx | 01.000 |
+| 1701 | UFO Robot Grendizer The Feast of The Wolves Deluxe Edition | exFAT · PKG · Backport 4.xx | 01.007 |
+| 1702 | Ufouria The Saga 2 | PKG · APR-EMU | 01.000 |
+| 1703 | Ultrawings 2 | unknown | 01.013.000 |
+| 1704 | Ultros | FPKG · Folder · Backport | 01.380 |
+| 1705 | Umbraclaw | unknown | 01.001.000 |
+| 1706 | UNABLES | unknown | 01.000.000 |
+| 1707 | Unbound Worlds Apart | FPKG · exFAT | 01.000 |
+| 1708 | Uncharted Legacy of Thieves Collection | PKG | 01.002 |
+| 1709 | Uncharted Legacy of Thieves Collection | FPKG · exFAT · Backport | 01.002.000 |
+| 1710 | Undefeated | exFAT · Folder · Backport | 01.000 |
+| 1711 | Under The Warehouse | unknown | 01.000.001 |
+| 1712 | Under The Waves | PKG · Backport 4.xx | 01.009 |
+| 1713 | Underdog Detective | unknown | 01.001.000 |
+| 1714 | Undisputed | exFAT · PKG · Backport | 01.000 |
+| 1715 | Undisputed Championship Edition | FPKG · exFAT · Backport | 02.005 |
+| 1716 | Unholy | unknown | 01.002.000 |
+| 1717 | Unicorn Overlord | PKG | 01.000 |
+| 1718 | Unicorn Overlord | unknown | 01.005.000 |
+| 1719 | Unknown 9 Awakening Deluxe Edition | FPKG · exFAT · Backport | 01.000.003 |
+| 1720 | Unpacking | exFAT · APR-EMU · Backport | 01.000 |
+| 1721 | Until Dawn | FPKG · exFAT · Backport | 01.005 |
+| 1722 | V Rising | FPKG · Folder · Backport | 01.113.001 |
+| 1723 | Vacation Simulator | unknown | 01.000.001 |
+| 1724 | Valheim | Backport 5.xx | 01.000.015 |
+| 1725 | Valkyrie Elysium | PKG | 01.000 |
+| 1726 | Valkyrie Elysium | FPKG · Folder · Backport 4.xx | 01.003 |
+| 1727 | Valkyrie Profile Lenneth | FPKG · Backport 4.xx | 01.000.001 |
+| 1728 | Valor Mortis Deluxe Edition | FPKG · Folder · Backport | 01.000.000 |
+| 1729 | Valthirian Arc Hero School Story 2 | exFAT | 01.000 |
+| 1730 | Vampire Crawlers The Turbo Wildcard from Vampire Survivors | PKG | 01.510.000 |
+| 1731 | Vampire Survivors | FPKG · Folder · Backport | 01.016.107 |
+| 1732 | Vampire The Masquerade Bloodlines 2 | FPKG · exFAT · Backport | 01.013 |
+| 1733 | Vampire The Masquerade Justice | Backport 4.xx | 01.013 |
+| 1734 | Vampire The Masquerade Swansong | FPKG · PKG | 01.000 |
+| 1735 | Vanity Fair The Pursuit | Backport 4.xx | 01.000.002 |
+| 1736 | VARLET | exFAT · PKG · Backport 4.xx | 01.001 |
+| 1737 | Venatrix | unknown | 01.000.000 |
+| 1738 | Venba | FPKG · Folder · Backport | 02.000 |
+| 1739 | Venus Vacation PRISM DEAD OR ALIVE Xtreme | PKG | 01.005 |
+| 1740 | Vertigo 2 | Folder · PKG · Backport 4.xx | 01.000.011 |
+| 1741 | VIEWFINDER | exFAT · PKG · Backport | 01.003.000 |
+| 1742 | Village in The Shade | Backport 4.xx | 01.000.000 |
+| 1743 | Violet Wisteria | unknown | 01.000.001 |
+| 1744 | Violetti Goottii | unknown | 01.000.000 |
+| 1745 | Visage | FPKG · exFAT | 01.001.000 |
+| 1746 | Visions of Mana | exFAT · PKG · Backport 4.xx | 01.003 |
+| 1747 | Void tRrLM Void Terrarium | FPKG · exFAT | 01.200.000 |
+| 1748 | VR Skater | Folder · Backport 4.xx | 01.013 |
+| 1749 | Waltz of The Wizard | unknown | 01.000.017 |
+| 1750 | Wanted Dead | Folder · PKG · Backport 4.xx | 01.001 |
+| 1751 | War Mongrels | exFAT · PKG · Backport | 01.020.000 |
+| 1752 | Warhammer 40,000 Space Marine 2 | exFAT · PKG · Backport 7.xx | 01.010.002 |
+| 1753 | Warhammer 40000 Boltgun Forges of Corruption Edition | FPKG · Folder · Backport | 01.007.000 |
+| 1754 | Warhammer 40000 Space Marine 2 Gold Edition | FPKG · exFAT · Backport | 01.012.002 |
+| 1755 | Warhammer Age of Sigmar Realms of Ruin Deluxe Edition | exFAT · PKG · Backport 4.xx | 01.007 |
+| 1756 | WARRIORS Abyss | FPKG · Folder · Backport | 01.008 |
+| 1757 | Watch Dogs Legion | exFAT · PKG | 01.190 |
+| 1758 | Watch Dogs Legion | FPKG · exFAT | 01.191.000 |
+| 1759 | Way of The Hunter | exFAT · PKG | 01.000 |
+| 1760 | We Love Katamari Reroll+ Royal Reverie | Folder · PKG | 01.003 |
+| 1761 | Weird West Definitive Edition | exFAT · PKG · Backport | 01.000 |
+| 1762 | Welcome to ParadiZe | PKG | 01.014.000 |
+| 1763 | Well Dweller | Backport 4.xx | 01.000.002 |
+| 1764 | Werewolf The Apocalypse Earthblood | FPKG · PKG | 01.005 |
+| 1765 | Werewolf: The Apocalypse – Earthblood | PKG | 01.005 |
+| 1766 | What Remains of Edith Finch | FPKG · Folder · Backport | 01.001.000 |
+| 1767 | White Day 2 The Flower That Tells Lies Complete Edition | FPKG · Folder · Backport | 01.000.103 |
+| 1768 | White Day A Labyrinth Named School | FPKG · exFAT | 01.000.001 |
+| 1769 | Who Wants To Be A Millionaire New Edition | exFAT | 01.008 |
+| 1770 | Why Pizza? | unknown | 01.000.000 |
+| 1771 | WILD HEARTS | FPKG · exFAT · Backport 4.xx | 01.033.000 |
+| 1772 | WILD HEARTS Karakuri Edition | exFAT · PKG · Backport | 01.033.000 |
+| 1773 | Wingspan | unknown | 01.025.000 |
+| 1774 | Winter Sports Games 4K Edition | APR-EMU | 01.000 |
+| 1775 | WinX Club The Magic is Back | Backport | 01.050.000 |
+| 1776 | WIPER | unknown | 01.000.000 |
+| 1777 | Witch Spring R | exFAT · Folder · Backport | 02.112 |
+| 1778 | Withering Rooms | Backport 4.xx | 01.000 |
+| 1779 | Withering Rooms | unknown | 01.000.006 |
+| 1780 | Wizard With A Gun | unknown | 01.004.610 |
+| 1781 | Wo Long Fallen Dynasty | exFAT · PKG · Backport | 01.027 |
+| 1782 | Wobbly Life | FPKG · exFAT · Backport | 01.160.000 |
+| 1783 | WONDER BOY Asha in Monster World | unknown | 01.000.000 |
+| 1784 | Wonder Boy The Dragons Trap | FPKG · exFAT · Backport 4.xx | 01.001.000 |
+| 1785 | Woodo | Backport 4.xx | 01.000.003 |
+| 1786 | World War Z Aftermath | FPKG · exFAT · Backport | 01.037 |
+| 1787 | Worms Armageddon: Anniversary Edition | exFAT · PKG · Backport | 01.000 |
+| 1788 | WRC 10 Deluxe Edition | FPKG · exFAT · Backport 4.xx | 01.007 |
+| 1789 | WRC Generations | exFAT · PKG · Backport | 01.004 |
+| 1790 | Wreckfest Complete Edition | FPKG · exFAT · Backport | 01.022 |
+| 1791 | Wreckreation | exFAT · PKG · Backport | 01.900.008 |
+| 1792 | WUCHANG Fallen Feathers Deluxe Edition | FPKG · exFAT · Backport | 01.000.013 |
+| 1793 | WUCHANG Fallen Feathers Deluxe Edition | exFAT · PKG · Backport 4.xx | 01.011 |
+| 1794 | WWE 2K22 nWo 4-Life Edition | FPKG · exFAT · Backport 4.xx | 01.021 |
+| 1795 | WWE 2K23 | PKG · Backport | 01.022 |
+| 1796 | WWE 2K24 Forty Years of WrestleMania Edition | FPKG · exFAT · Backport | 01.025 |
+| 1797 | WWE 2K25 | exFAT · PKG · Backport 4.xx | 01.029 |
+| 1798 | WWE 2K25 The Bloodline Edition | Backport | 01.029 |
+| 1799 | WWE 2K26 Monday Night War Edition | FPKG · exFAT · Backport | 01.018 |
+| 1800 | WWI Isonzo Ultimate Edition | exFAT · PKG · Backport | 01.051 |
+| 1801 | Wytchwood | exFAT · PKG | 01.000.005 |
+| 1802 | XIII | exFAT | 01.002 |
+| 1803 | XIII | PKG | 01.002 |
+| 1804 | Yakuza 0 Directors Cut | exFAT · PKG · Backport | 01.015 |
+| 1805 | Yakuza Kiwami | exFAT · APR-EMU · Backport | 01.012 |
+| 1806 | Yakuza Kiwami 2 | PKG · APR-EMU · Backport | 01.014 |
+| 1807 | Yakuza Kiwami 3 and Dark Ties Deluxe Edition | exFAT · PKG · Backport | 01.015 |
+| 1808 | Yakuza Like A Dragon | exFAT · PKG | 01.003 |
+| 1809 | Yakuza Like A Dragon Hero Edition | exFAT · PKG | 01.003 |
+| 1810 | Yakuza Like A Dragon Hero Edition | exFAT · APR-EMU | 01.003.000 |
+| 1811 | Yasha Legends of The Demon Blade | unknown | 01.063.390 |
+| 1812 | Yatzi | FPKG · exFAT · Backport | 01.000.100 |
+| 1813 | YinYang Street | FPKG · Folder · Backport | 01.000.002 |
+| 1814 | YinYang Street Separate Ways | FPKG · Backport 4.xx | 01.000.000 |
+| 1815 | Yohane The Parhelion BLAZE in The DEEPBLUE | unknown | 01.000.000 |
+| 1816 | Yonder The Cloud Catcher Chronicles | exFAT | 01.000 |
+| 1817 | Yooka Replaylee | FPKG · exFAT · Backport | 02.000 |
+| 1818 | You Suck At Parking | FPKG · Folder · Backport | 01.007.000 |
+| 1819 | Ys IX Monstrum Nox Deluxe Edition | FPKG · Folder · Backport | 01.001.000 |
+| 1820 | Ys Memoire The Oath In Felghana | unknown | 01.000.000 |
+| 1821 | Ys VIII Lacrimosa of Dana | unknown | 01.001.000 |
+| 1822 | Ys X Proud Nordics Ultimate Edition | exFAT · PKG · Backport | 01.003 |
+| 1823 | Yuoni | unknown | 01.004.000 |
+| 1824 | Zombie Cure Lab | exFAT · PKG · Backport | 01.000.004 |
+| 1825 | Zorro The Chronicles | unknown | 01.001 |
+| 1826 | 審判之逝：湮滅的記憶 | exFAT · PKG | 01.011 |
+| 1827 | 귀멸의 칼날 히노카미 혈풍담2 | exFAT · PKG · Backport 4.xx | 01.000 |

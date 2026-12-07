@@ -837,9 +837,9 @@
         },
         {
           "name": "[GAME exFAT BP 4.xx]",
-          "url": "https://link-vault.org/c/oVqvG42X#AkiraBox",
+          "url": "https://link-vault.org/c/oVqvG42X#VikingFile",
           "group": "exFAT · Backport 4.xx",
-          "mirror": "Akia"
+          "mirror": "Viki"
         }
       ],
       "sizeBytes": 1017118720,
@@ -3807,14 +3807,29 @@
       "title": "Age of Wonders 4",
       "version": "01.123.867",
       "category": "game",
-      "posterUrl": "https://dlpsgame.com/wp-content/uploads/2026/11/1-jds-1.jpg",
-      "description": "Format: Backport 4.xx\nTags: PPSA07433, v1.123.867, 4.xx, 6.xx",
-      "downloadLinks": [],
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Age_of_Wonders_4.avif",
+      "description": "Format: Backport\nTags: PPSA07433, v1.123.867, 4.xx, 6.xx\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
+      "downloadLinks": [
+        {
+          "name": "[GAME exFAT Dump]",
+          "url": "https://link-vault.org/c/m5TszYxk#AkiraBox",
+          "group": "exFAT · Dump",
+          "mirror": "Akia"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx]",
+          "url": "https://link-vault.org/c/ifBWaCD3#AkiraBox",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Akia"
+        }
+      ],
+      "sizeBytes": 54760833024,
       "downloadSource": "https://phoenixdl.com",
       "source": [
-        "Backport 4.xx"
+        "Backport"
       ],
       "fileFormat": [
+        "Backport",
         "Backport 4.xx"
       ],
       "_enrichedAt": "2026-12-01T05:23:10.655829+00:00",
@@ -3830,7 +3845,7 @@
         ],
         "rawgBackground": "https://media.rawg.io/media/games/4a8/4a84700a81e3efe0959bc0ee26c07d08.jpg"
       },
-      "formatLabel": "Backport 4.xx"
+      "formatLabel": "Backport"
     },
     {
       "titleId": "PPSA37142",
@@ -7940,13 +7955,6 @@
           "fileName": "[SuperPSX]-Arcadegeddon-PPSA04020-USA-PS5.rar",
           "sizeBytes": 6646461890,
           "mirror": "1File"
-        },
-        {
-          "name": "[UPD PKG v1.360]",
-          "url": "https://akirabox.com/jJD3V9aOma5Q/file",
-          "group": "Standard",
-          "version": "01.360",
-          "mirror": "Akia"
         }
       ],
       "sizeBytes": 21474836480,
@@ -14980,6 +14988,14 @@
           "mirror": "Vault"
         },
         {
+          "name": "[GAME exFAT BP 4.xx 52 Go]",
+          "url": "https://link-vault.org/c/oVqvG42X#AkiraBox",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Akia",
+          "fileName": "PPSA10696.7z",
+          "sizeBytes": 56285546414
+        },
+        {
           "name": "[UPD PKG EUR v1.011]",
           "url": "https://vikingfile.com/f/22e4CReuuS",
           "version": "01.011.000",
@@ -15007,6 +15023,23 @@
           "name": "[UPD PKG 52 Go v2.000]",
           "url": "https://buzzheavier.com/mfoi5c8e5p7h",
           "version": "02.000",
+          "mirror": "Buzz",
+          "fileName": "PPSA10696.7z",
+          "sizeBytes": 56285546414
+        },
+        {
+          "name": "[UPD PKG 52 Go v1.360]",
+          "url": "https://akirabox.com/jJD3V9aOma5Q/file",
+          "group": "Standard",
+          "version": "01.360",
+          "mirror": "Akia",
+          "fileName": "PPSA10696.7z",
+          "sizeBytes": 56285546414
+        },
+        {
+          "name": "[UPD PKG 52 Go v1.028]",
+          "url": "https://buzzheavier.com/pnxw8llaozwe",
+          "version": "01.028",
           "mirror": "Buzz",
           "fileName": "PPSA10696.7z",
           "sizeBytes": 56285546414
@@ -15099,15 +15132,21 @@
       "downloadLinks": [
         {
           "name": "[GAME exFAT BP 4.xx]",
-          "url": "https://akirabox.com/LJlGnWOAVm15/file",
+          "url": "https://vikingfile.com/f/1Uh2ipiv9q",
           "group": "exFAT · Backport 4.xx",
-          "mirror": "Akia"
+          "mirror": "Viki"
         },
         {
           "name": "[GAME exFAT BP 4.xx]",
-          "url": "https://datanodes.to/nrrph9im59cx",
+          "url": "https://filekeeper.net/3hfvafqkpr1m",
           "group": "exFAT · Backport 4.xx",
-          "mirror": "Data"
+          "mirror": "Filek"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx]",
+          "url": "https://datavaults.co/raxfki3lzc7r",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Vault"
         },
         {
           "name": "[#01 GAME PKG EUR]",
@@ -29914,12 +29953,6 @@
           "mirror": "Viki"
         },
         {
-          "name": "[GAME PKG]",
-          "url": "https://buzzheavier.com/pnxw8llaozwe",
-          "version": "01.028",
-          "mirror": "Buzz"
-        },
-        {
           "url": "https://gofile.io/d/4XFPW8zd",
           "name": "[01/03 GAME PKG 10 Go USA]",
           "mirror": "Gofile",
@@ -38752,6 +38785,12 @@
           "mirror": "Akia"
         },
         {
+          "name": "[GAME exFAT BP 4.xx]",
+          "url": "https://vikingfile.com/f/wwt22u6ycT",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Viki"
+        },
+        {
           "name": "[GAME exFAT BP 4.xx USA]",
           "url": "https://buzzheavier.com/k771uobz5dkl",
           "group": "exFAT · Backport 4.xx",
@@ -38863,6 +38902,12 @@
           "fileName": "DLC_Psykzhack.rar",
           "sizeBytes": 824064,
           "mirror": "Akia"
+        },
+        {
+          "name": "[DLC exFAT]",
+          "url": "https://vikingfile.com/f/fp8UM6vz9P",
+          "group": "exFAT · DLC",
+          "mirror": "Viki"
         },
         {
           "name": "[DLC FPKG PKG 1 Mo USA]",
@@ -40729,6 +40774,12 @@
           "fileName": "PPSA01670.exfat",
           "sizeBytes": 77395310673,
           "mirror": "Akia"
+        },
+        {
+          "name": "[GAME exFAT]",
+          "url": "https://vikingfile.com/f/zmdHhtGsWO",
+          "group": "exFAT",
+          "mirror": "Viki"
         },
         {
           "name": "[GAME exFAT 72 Go]",
@@ -43516,7 +43567,7 @@
         "FPKG",
         "PKG"
       ],
-      "_enrichedAt": "2026-11-21T05:12:28.623584+00:00",
+      "_enrichedAt": "2026-12-07T05:12:46.052632+00:00",
       "_rawgMatched": false,
       "metadata": {
         "rawgSlug": "diablo-ii-resurrected",
@@ -44293,10 +44344,11 @@
           "mirror": "Data"
         },
         {
-          "name": "[GAME exFAT]",
+          "name": "[GAME FPKG]",
           "url": "https://link-vault.org/c/oQ0dKlhp#AkiraBox",
           "group": "exFAT",
-          "mirror": "Akia"
+          "mirror": "Akia",
+          "fileName": "Disco Elysium The Final Cut (v01.025) - PPSA03329 - FPKG"
         }
       ],
       "sizeBytes": 9663676416,
@@ -48967,12 +49019,24 @@
     },
     {
       "titleId": "PPSA15210",
-      "title": "Dragon Ball Sparking Zero",
+      "title": "DRAGON BALL Sparking ZERO Super Limit Breaking NEO Edition",
       "version": "03.000.005",
       "category": "game",
       "posterUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co8bhn.jpg",
-      "description": "Format: FPKG · FFPFSC · Backport 4.xx\nTags: PPSA15210, v01.003.003, EUR\nSize: 60GB\nPassword: SuperPSX\nVoices: English, Japanese\nWorks on 9.xx and higher\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
+      "description": "Format: FPKG · FFPFSC · Backport\nTags: PPSA15210, v01.003.003, EUR\nSize: 60GB\nPassword: SuperPSX\nVoices: English, Japanese\nWorks on 9.xx and higher\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
+        {
+          "name": "[GAME exFAT Dump]",
+          "url": "https://link-vault.org/c/ZLR-wqER#AkiraBox",
+          "group": "exFAT · Dump",
+          "mirror": "Akia"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx]",
+          "url": "https://link-vault.org/c/DlfNBXKH#AkiraBox",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Akia"
+        },
         {
           "name": "[GAME BP exFAT 63 Go EUR v2.000.013]",
           "url": "https://akirabox.com/Zvqzl0l7BzaD/file",
@@ -49170,11 +49234,13 @@
           "mirror": "Rootz"
         }
       ],
+      "sizeBytes": 98784247808,
       "downloadSource": "https://phoenixdl.com",
       "source": [
-        "FPKG · FFPFSC · Backport 4.xx"
+        "FPKG · FFPFSC · Backport"
       ],
       "fileFormat": [
+        "Backport",
         "FPKG",
         "FFPFSC",
         "exFAT",
@@ -49183,7 +49249,6 @@
         "Backport 4.xx",
         "Backport 9.xx"
       ],
-      "sizeBytes": 98784247808,
       "_enrichedAt": "2026-11-29T05:12:45.844184+00:00",
       "_rawgMatched": true,
       "metadata": {
@@ -49200,7 +49265,7 @@
       },
       "_igdbEnrichedAt": "2026-06-28T21:36:13.588781+00:00",
       "_igdbMatched": true,
-      "formatLabel": "FPKG · FFPFSC · Backport 4.xx"
+      "formatLabel": "FPKG · FFPFSC · Backport"
     },
     {
       "titleId": "PPSA08587",
@@ -49353,16 +49418,17 @@
       "description": "Format: Backport\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
-          "name": "[GAME exFAT Dump]",
-          "url": "https://link-vault.org/c/ygFRpxMH#DataNodes",
-          "group": "exFAT · Dump",
-          "mirror": "Data"
-        },
-        {
           "name": "[GAME exFAT BP 4.xx]",
           "url": "https://link-vault.org/c/3eeagwlQ#AkiraBox",
           "group": "exFAT · Backport 4.xx",
           "mirror": "Akia"
+        },
+        {
+          "name": "[FIX exFAT Dump BP]",
+          "url": "https://link-vault.org/c/ygFRpxMH#DataNodes",
+          "group": "exFAT · Dump",
+          "mirror": "Data",
+          "fileName": "DRAGON BALL XENOVERSE 2 Special Edition (v01.006) - BP 4.xx - PPSA08586 - Dump"
         }
       ],
       "sizeBytes": 41875931136,
@@ -49523,6 +49589,12 @@
           "fileName": "PPSA08084.exfat",
           "sizeBytes": 85233625989,
           "mirror": "Akia"
+        },
+        {
+          "name": "[GAME exFAT]",
+          "url": "https://vikingfile.com/f/FsPFEuqPjp",
+          "group": "exFAT",
+          "mirror": "Viki"
         },
         {
           "name": "[GAME exFAT 79 Go USA]",
@@ -53057,12 +53129,24 @@
     },
     {
       "titleId": "PPSA24003",
-      "title": "Dying Light The Beast",
+      "title": "Dying Light The Beast Definitive Edition",
       "version": "01.007.001",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_2/Dying_Light_The_Beast.webp",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Dying_Light_The_Beast_Definitive_Edition.webp",
       "description": "Format: FPKG · PKG · Backport\nTags: PPSA24003, v01.007.001, EUR\nSize: 53 GB\nPassword: SuperPSX\nVoices: English\nWorks on 11.xx and higher\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
+        {
+          "name": "[GAME exFAT Dump]",
+          "url": "https://link-vault.org/c/zTP0Zksr#DataNodes",
+          "group": "exFAT · Dump",
+          "mirror": "Data"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx]",
+          "url": "https://link-vault.org/c/4NtOcIBZ#AkiraBox",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Akia"
+        },
         {
           "name": "[GAME FPKG PKG APR-EMU EUR]",
           "url": "https://link-vault.org/c/Vx30TZuQ",
@@ -53165,7 +53249,7 @@
           "fileName": "Dying Light The Beast (v01.007.001) – BP 4.xx – PPSA24003 – Dump"
         }
       ],
-      "sizeBytes": 56908316672,
+      "sizeBytes": 65498251264,
       "downloadSource": "https://phoenixdl.com",
       "source": [
         "FPKG · PKG · Backport"
@@ -56356,15 +56440,9 @@
         },
         {
           "name": "[GAME exFAT BP 4.xx]",
-          "url": "https://datanodes.to/xj024ppcyjni",
+          "url": "https://vikingfile.com/f/rkEjlTYtBu",
           "group": "exFAT · Backport 4.xx",
-          "mirror": "Data"
-        },
-        {
-          "name": "[GAME exFAT BP 4.xx]",
-          "url": "https://datavaults.co/9oh5if0dzuek",
-          "group": "exFAT · Backport 4.xx",
-          "mirror": "Vault"
+          "mirror": "Viki"
         },
         {
           "name": "[GAME exFAT BP EUR v1.000]",
@@ -61182,51 +61260,15 @@
       "downloadLinks": [
         {
           "name": "[GAME exFAT Dump]",
-          "url": "https://akirabox.com/rk9zKW1wyz0l/file",
+          "url": "https://vikingfile.com/f/4bsjoMRrxp",
           "group": "exFAT · Dump",
-          "mirror": "Akia"
-        },
-        {
-          "name": "[GAME exFAT Dump]",
-          "url": "https://datanodes.to/cdstxasfxx3z",
-          "group": "exFAT · Dump",
-          "mirror": "Data"
-        },
-        {
-          "name": "[GAME exFAT Dump]",
-          "url": "https://filekeeper.net/9molr4f65p9q",
-          "group": "exFAT · Dump",
-          "mirror": "Filek"
-        },
-        {
-          "name": "[GAME exFAT Dump]",
-          "url": "https://datavaults.co/w6wp9dwciny2",
-          "group": "exFAT · Dump",
-          "mirror": "Vault"
-        },
-        {
-          "name": "[GAME exFAT BP 4.xx]",
-          "url": "https://vikingfile.com/f/MQOHVfDwMx",
-          "group": "exFAT · Backport 4.xx",
           "mirror": "Viki"
         },
         {
           "name": "[GAME exFAT BP 4.xx]",
-          "url": "https://datanodes.to/xk905zjezp5g",
+          "url": "https://akirabox.com/9QWmpAr7L3EB/file",
           "group": "exFAT · Backport 4.xx",
-          "mirror": "Data"
-        },
-        {
-          "name": "[GAME exFAT BP 4.xx]",
-          "url": "https://filekeeper.net/9jnmq8g8wh8o",
-          "group": "exFAT · Backport 4.xx",
-          "mirror": "Filek"
-        },
-        {
-          "name": "[#01 GAME exFAT BP 4.xx]",
-          "url": "https://datavaults.co/xf2bqbiefu3e",
-          "group": "exFAT · Backport 4.xx",
-          "mirror": "Vault"
+          "mirror": "Akia"
         },
         {
           "name": "[GAME exFAT BP 4.xx 76 Go]",
@@ -61261,7 +61303,7 @@
           "mirror": "Filek"
         },
         {
-          "name": "[#02 GAME exFAT BP 4.xx]",
+          "name": "[#01 GAME exFAT BP 4.xx]",
           "url": "https://datavaults.co/160fyetpz3wy",
           "group": "exFAT · Backport 4.xx",
           "fileName": "PPSA24662 exfat",
@@ -61300,7 +61342,7 @@
           "sizeBytes": 71725953843
         },
         {
-          "name": "[#03 GAME exFAT BP 4.xx]",
+          "name": "[#02 GAME exFAT BP 4.xx]",
           "url": "https://datavaults.co/z1f4anuzbu73",
           "group": "exFAT · Backport 4.xx",
           "mirror": "Vault",
@@ -66444,7 +66486,7 @@
         "APR-EMU",
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-11-23T05:12:16.912861+00:00",
+      "_enrichedAt": "2026-12-07T05:12:46.052641+00:00",
       "_rawgMatched": false,
       "formatLabel": "FPKG · Folder · Backport"
     },
@@ -75638,12 +75680,24 @@
     },
     {
       "titleId": "PPSA16603",
-      "title": "Granblue Fantasy Versus Rising",
+      "title": "Granblue Fantasy Versus Rising Legendary Edition",
       "version": "02.610.000",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_2/Granblue_Fantasy_Versus_Rising.avif",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Granblue_Fantasy_Versus_Rising_LE.avif",
       "description": "Format: FPKG · PKG · Backport\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
+        {
+          "name": "[GAME exFAT Dump]",
+          "url": "https://link-vault.org/c/D2_Yi5Io#AkiraBox",
+          "group": "exFAT · Dump",
+          "mirror": "Akia"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx]",
+          "url": "https://link-vault.org/c/c4yatluw#AkiraBox",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Akia"
+        },
         {
           "name": "[GAME exFAT Dump 24 Go]",
           "url": "https://datanodes.to/9w1arsywa3sn",
@@ -75742,14 +75796,14 @@
           "sizeBytes": 26027501813
         }
       ],
-      "sizeBytes": 106300440576,
+      "sizeBytes": 113816633344,
       "downloadSource": "https://phoenixdl.com",
       "source": [
         "FPKG · PKG · Backport"
       ],
       "fileFormat": [
-        "7z",
         "Backport",
+        "7z",
         "FPKG",
         "APR-EMU",
         "PKG"
@@ -83126,6 +83180,12 @@
           "mirror": "Akia",
           "fileName": "PPSA17905.7z",
           "sizeBytes": 124543314165
+        },
+        {
+          "name": "[GAME exFAT BP]",
+          "url": "https://vikingfile.com/f/ytlAdbExPm",
+          "group": "exFAT · Backport",
+          "mirror": "Viki"
         },
         {
           "name": "[GAME exFAT BP 116 Go]",
@@ -94822,7 +94882,7 @@
         "APR-EMU",
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-11-21T05:12:28.325743+00:00",
+      "_enrichedAt": "2026-12-07T05:12:46.052648+00:00",
       "_rawgMatched": false,
       "formatLabel": "FPKG · Folder · Backport"
     },
@@ -100499,6 +100559,12 @@
           "sizeBytes": 27992449351
         },
         {
+          "name": "[GAME exFAT BP]",
+          "url": "https://vikingfile.com/f/XkiG2vMkBp",
+          "group": "exFAT · Backport",
+          "mirror": "Viki"
+        },
+        {
           "name": "[GAME PKG USA]",
           "url": "https://vikingfile.com/f/2hlmuAlxRy",
           "group": "Standard",
@@ -100539,6 +100605,12 @@
           "mirror": "Akia",
           "fileName": "All_6DLCs_Pkykzhack.rar",
           "sizeBytes": 5788139
+        },
+        {
+          "name": "[DLC exFAT]",
+          "url": "https://vikingfile.com/f/Sx06PutuWZ",
+          "group": "exFAT · DLC",
+          "mirror": "Viki"
         },
         {
           "name": "[FIX BP 39 Mo USA]",
@@ -109066,16 +109138,18 @@
           "name": "[GAME exFAT Dump]",
           "url": "https://link-vault.org/c/NTrqm8-9#DataNodes",
           "group": "exFAT · Dump",
-          "mirror": "Data"
+          "mirror": "Data",
+          "fileName": "Max Payne 3 Complete Edition RePrescribed (Unofficial Port)(v01.005) - PPSA95454 - Dump"
         },
         {
-          "name": "[#01 GAME exFAT]",
+          "name": "[GAME FPKG]",
           "url": "https://link-vault.org/c/i7llhIyR#AkiraBox",
           "group": "exFAT",
-          "mirror": "Akia"
+          "mirror": "Akia",
+          "fileName": "Max Payne 3 Complete Edition RePrescribed (Unofficial Port)(v01.005) - PPSA95454 - FPKG"
         },
         {
-          "name": "[#02 GAME exFAT]",
+          "name": "[GAME exFAT]",
           "url": "https://link-vault.org/c/N-D01fp7#AkiraBox",
           "group": "exFAT",
           "mirror": "Akia"
@@ -111516,7 +111590,7 @@
         "APR-EMU",
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-11-23T05:12:16.912892+00:00",
+      "_enrichedAt": "2026-12-07T05:12:46.269280+00:00",
       "_rawgMatched": false,
       "formatLabel": "FPKG · Folder · Backport"
     },
@@ -119574,17 +119648,18 @@
       "description": "Format: Backport\nTags: PPSA26175, v1.000.007\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
-          "name": "[GAME exFAT BP 4.xx]",
-          "url": "https://link-vault.org/c/4YF5XbqD#AkiraBox",
-          "group": "exFAT · Backport 4.xx",
-          "mirror": "Akia"
-        },
-        {
           "name": "[FIX exFAT Dump BP]",
           "url": "https://link-vault.org/c/9bYFXzUs#DataNodes",
           "group": "exFAT · Dump",
           "mirror": "Data",
           "fileName": "MY HERO ACADEMIA Alls Justice Ultimate Edition (v01.000.007) - BP 4.xx - PPSA26175 - Dump"
+        },
+        {
+          "name": "[FIX FPKG BP 4.xx]",
+          "url": "https://link-vault.org/c/4YF5XbqD#AkiraBox",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Akia",
+          "fileName": "MY HERO ACADEMIA Alls Justice Ultimate Edition (v01.000.007) - BP 4.xx - PPSA26175 - FPKG"
         }
       ],
       "sizeBytes": 48318382080,
@@ -122716,12 +122791,6 @@
           "mirror": "Akia",
           "fileName": "PPSA01716-Compressed.7z",
           "sizeBytes": 33264521707
-        },
-        {
-          "name": "[GAME exFAT BP 4.xx]",
-          "url": "https://vikingfile.com/f/89suBBgK5i",
-          "group": "exFAT · Backport 4.xx",
-          "mirror": "Viki"
         },
         {
           "name": "[GAME exFAT BP 4.xx 31 Go]",
@@ -136337,6 +136406,12 @@
           "mirror": "Filek"
         },
         {
+          "name": "[GAME exFAT Dump]",
+          "url": "https://akirabox.com/gXeGOAwaA3Aa/file",
+          "group": "exFAT · Dump",
+          "mirror": "Akia"
+        },
+        {
           "name": "[#01 GAME exFAT Dump]",
           "url": "https://fileditchfiles.st/balpha25/47f8c8cfe7361e9a491f/PPSA25063.7z",
           "group": "exFAT · Dump",
@@ -136347,6 +136422,12 @@
           "url": "https://vikingfile.com/f/W1MP1dRI4L",
           "group": "exFAT · Dump",
           "mirror": "Viki"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx]",
+          "url": "https://akirabox.com/0rpmvpBYgzRg/file",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Akia"
         },
         {
           "name": "[#01 GAME exFAT BP 4.xx]",
@@ -136689,7 +136770,8 @@
           "name": "[GAME exFAT Dump]",
           "url": "https://link-vault.org/c/8fbATSr4#DataNodes",
           "group": "exFAT · Dump",
-          "mirror": "Data"
+          "mirror": "Data",
+          "fileName": "Port World (Unofficial Port)(v01.000) - PPSA99180 - Dump"
         },
         {
           "name": "[GAME FPKG]",
@@ -141081,6 +141163,56 @@
       "_enrichedAt": "2026-12-01T05:26:17.247104+00:00",
       "_rawgMatched": false,
       "formatLabel": "FPKG · PKG · Backport"
+    },
+    {
+      "titleId": "PPSA34056",
+      "title": "Rayman Legends Retold Deluxe Edition",
+      "version": "01.000",
+      "category": "game",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Rayman_Legends_Retold_DE.avif",
+      "description": "Format: Backport\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
+      "downloadLinks": [
+        {
+          "name": "[GAME exFAT Dump]",
+          "url": "https://link-vault.org/c/s9rtNrPS#AkiraBox",
+          "group": "exFAT · Dump",
+          "mirror": "Akia"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx]",
+          "url": "https://link-vault.org/c/0ES5vAj5#AkiraBox",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Akia"
+        },
+        {
+          "name": "[DLC exFAT]",
+          "url": "https://link-vault.org/c/NHWgK3_m#DataNodes",
+          "group": "exFAT · DLC",
+          "mirror": "Data"
+        }
+      ],
+      "sizeBytes": 50465865728,
+      "downloadSource": "https://phoenixdl.com",
+      "source": [
+        "Backport"
+      ],
+      "fileFormat": [
+        "Backport"
+      ],
+      "_enrichedAt": "2026-12-07T05:12:46.052603+00:00",
+      "_rawgMatched": true,
+      "metadata": {
+        "rawgSlug": "rayman-legends-retold",
+        "rawgName": "Rayman Legends Retold",
+        "rating": 0.0,
+        "metacritic": null,
+        "released": "2026-12-03",
+        "genres": [
+          "Platformer"
+        ],
+        "rawgBackground": "https://media.rawg.io/media/games/ed9/ed92bdc98d563301e94ae3e9663e8107.jpg"
+      },
+      "formatLabel": "Backport"
     },
     {
       "titleId": "PPSA37049",
@@ -150144,13 +150276,15 @@
       "description": "Format: FPKG · exFAT · Backport 4.xx\nTags: PPSA05059, v1.006.000, 7.xx, USA\nSize: 37 GB\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
-          "name": "[UPD FPKG PKG Folder EUR v1.000]",
+          "name": "[UPD FPKG PKG Folder 82 Go EUR v1.000]",
           "url": "https://akirabox.com/N2p3DE0pRzMa/file",
           "group": "Standard",
           "version": "01.000.000",
           "region": "EUR",
           "editionId": "PPSA05059",
-          "mirror": "Akia"
+          "mirror": "Akia",
+          "fileName": "RRC_ PS5-DUPLEX - [DLPSGAME.COM].rar",
+          "sizeBytes": 88293790187
         },
         {
           "name": "[UPD FPKG PKG Folder EUR v1.000]",
@@ -155180,20 +155314,35 @@
       "title": "Serious Sam 4",
       "version": "01.000.001",
       "category": "game",
-      "posterUrl": "https://dlpsgame.com/wp-content/uploads/2026/11/6-yre.jpg",
-      "description": "Format: FPKG · Backport 4.xx\nTags: PPSA03751, v1.000.001, 4.xx",
-      "downloadLinks": [],
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Serious_Sam_4.avif",
+      "description": "Format: FPKG · exFAT · Backport 4.xx\nTags: PPSA03751, v1.000.001, 4.xx\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
+      "downloadLinks": [
+        {
+          "name": "[GAME exFAT Dump]",
+          "url": "https://link-vault.org/c/bgXt82Cg#AkiraBox",
+          "group": "exFAT · Dump",
+          "mirror": "Akia"
+        },
+        {
+          "name": "[GAME exFAT]",
+          "url": "https://link-vault.org/c/M-MI-EkM#AkiraBox",
+          "group": "exFAT",
+          "mirror": "Akia"
+        }
+      ],
+      "sizeBytes": 33285996544,
       "downloadSource": "https://phoenixdl.com",
       "source": [
-        "FPKG · Backport 4.xx"
+        "FPKG · exFAT · Backport 4.xx"
       ],
       "fileFormat": [
+        "exFAT",
         "FPKG",
         "Backport 4.xx"
       ],
       "_enrichedAt": "2026-12-01T05:24:04.399982+00:00",
       "_rawgMatched": false,
-      "formatLabel": "FPKG · Backport 4.xx"
+      "formatLabel": "FPKG · exFAT · Backport 4.xx"
     },
     {
       "titleId": "PPSA07020",
@@ -165545,16 +165694,18 @@
       "description": "Format: Backport\nTags: PPSA28158, v1.001\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
-          "name": "[GAME exFAT Dump]",
+          "name": "[FIX exFAT Dump BP]",
           "url": "https://link-vault.org/c/7IjqYNSf#DataNodes",
           "group": "exFAT · Dump",
-          "mirror": "Data"
+          "mirror": "Data",
+          "fileName": "Spiritfall (v01.001) - BP 4.xx - PPSA28158 - Dump"
         },
         {
-          "name": "[GAME exFAT BP 4.xx]",
+          "name": "[FIX FPKG BP 4.xx]",
           "url": "https://link-vault.org/c/gvUoFrTD#AkiraBox",
           "group": "exFAT · Backport 4.xx",
-          "mirror": "Akia"
+          "mirror": "Akia",
+          "fileName": "Spiritfall (v01.001) - BP 4.xx - PPSA28158 - FPKG"
         }
       ],
       "sizeBytes": 8589934592,
@@ -181107,7 +181258,7 @@
         "PKG",
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-11-21T05:12:28.623557+00:00",
+      "_enrichedAt": "2026-12-07T05:12:46.577315+00:00",
       "_rawgMatched": false,
       "formatLabel": "FPKG · Folder · Backport"
     },
@@ -185215,6 +185366,18 @@
       "posterUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4rff.jpg",
       "description": "Format: FPKG · exFAT · Backport\nTags: PPSA03618, v01.004.011, EUR\nSize: 79GB\nPassword: SuperPSX\nVoices: English, French (France), Spanish, German, Russian, Italian\nBackport 5.xx\nWorks on 7.xx and higher\nFW REQUIRED: 5.xx and beyond. (BackPort)PSVR2 Only.\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
+        {
+          "name": "[GAME exFAT Dump]",
+          "url": "https://link-vault.org/c/dPtZi6Bj#AkiraBox",
+          "group": "exFAT · Dump",
+          "mirror": "Akia"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx]",
+          "url": "https://link-vault.org/c/LQXnaUBh#AkiraBox",
+          "group": "exFAT · Backport 4.xx",
+          "mirror": "Akia"
+        },
         {
           "name": "[GAME exFAT BP 4.xx 50 Go]",
           "url": "https://akirabox.com/qLQ36qaEPm19/file",
@@ -191382,7 +191545,7 @@
         "FPKG",
         "PKG"
       ],
-      "_enrichedAt": "2026-11-23T05:12:16.912901+00:00",
+      "_enrichedAt": "2026-12-07T05:12:46.797591+00:00",
       "_rawgMatched": false,
       "formatLabel": "FPKG · exFAT"
     },
@@ -195951,14 +196114,6 @@
         },
         {
           "name": "[GAME exFAT USA]",
-          "url": "https://akirabox.com/vgKGxXW14G8Q/file",
-          "group": "exFAT",
-          "version": "02.013.000",
-          "region": "USA",
-          "mirror": "Akia"
-        },
-        {
-          "name": "[GAME exFAT USA]",
           "url": "https://vikingfile.com/f/tjI7YnjdDr",
           "group": "exFAT",
           "version": "02.013.000",
@@ -197538,7 +197693,7 @@
         "PKG",
         "APR-EMU"
       ],
-      "_enrichedAt": "2026-11-23T05:12:17.072001+00:00",
+      "_enrichedAt": "2026-12-07T05:12:46.797622+00:00",
       "_rawgMatched": false,
       "formatLabel": "FPKG · exFAT"
     },
@@ -213753,6 +213908,12 @@
         },
         {
           "name": "[GAME exFAT BP]",
+          "url": "https://akirabox.com/Z9dzBPQ85mk1/file",
+          "group": "exFAT · Backport",
+          "mirror": "Akia"
+        },
+        {
+          "name": "[GAME exFAT BP]",
           "url": "https://vikingfile.com/f/lGE0geMH6Z",
           "group": "exFAT · Backport",
           "mirror": "Viki"
@@ -219672,7 +219833,7 @@
         "APR-EMU",
         "Backport 4.xx"
       ],
-      "_enrichedAt": "2026-11-23T05:12:17.266585+00:00",
+      "_enrichedAt": "2026-12-07T05:12:47.156788+00:00",
       "_rawgMatched": false,
       "formatLabel": "FPKG · Folder · Backport"
     },

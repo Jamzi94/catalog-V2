@@ -38,7 +38,7 @@ Afterimage,PPSA14052,exFAT · PKG · Backport 4.xx,"exFAT, PKG, RAR, Backport 4.
 Afterlife VR,PPSA14650,unknown,unknown,01.000.001
 Agatha Christie Death on The Nile,PPSA27765,exFAT · Backport,"Backport, exFAT, Backport 4.xx, unknown",01.000
 Age of Mythology Retold,PPSA18653,Backport 4.xx,Backport 4.xx,01.043
-Age of Wonders 4,PPSA07433,Backport 4.xx,Backport 4.xx,01.123.867
+Age of Wonders 4,PPSA07433,Backport,"Backport, Backport 4.xx",01.123.867
 Agefield High Rock the School,PPSA37142,Backport,"Backport, unknown",01.000.000
 AI LIMIT,PPSA27366,exFAT · Folder · Backport,"Backport, exFAT, APR-EMU, Backport 4.xx, Folder, PKG, RAR",01.025
 AILA,PPSA28503,unknown,unknown,01.003.000
@@ -400,7 +400,7 @@ Double Dragon Revive,PPSA23000,FPKG · exFAT · Backport 4.xx,"exFAT, FPKG, Back
 Draculas Legacy Remastered,PPSA03146,unknown,unknown,01.001.000
 Dragon Age The Veilguard,PPSA01390,FPKG · exFAT · Backport,"Backport, FPKG, exFAT, Folder, PKG, APR-EMU, Backport 4.xx, Backport 5.xx, RAR, ZIP",01.000.006
 Dragon Ball Fighter Z,PPSA09790,exFAT · PKG · Backport,"Backport, exFAT, PKG, APR-EMU, Backport 4.xx",01.010
-Dragon Ball Sparking Zero,PPSA15210,FPKG · FFPFSC · Backport 4.xx,"FPKG, FFPFSC, exFAT, Folder, PKG, Backport 4.xx, Backport 9.xx",03.000.005
+DRAGON BALL Sparking ZERO Super Limit Breaking NEO Edition,PPSA15210,FPKG · FFPFSC · Backport,"Backport, FPKG, FFPFSC, exFAT, Folder, PKG, Backport 4.xx, Backport 9.xx",03.000.005
 Dragon Ball Xenoverse 2,PPSA08587,FPKG · exFAT · Backport,"Backport, FPKG, exFAT, PKG, APR-EMU, Backport 4.xx, Folder, RAR",01.004.002
 DRAGON BALL XENOVERSE 2 Special Edition,PPSA08586,Backport,Backport,01.006
 Dragon Ball Z Kakarot,PPSA08083,PKG,PKG,01.000
@@ -429,7 +429,7 @@ Dusk Diver 2,PPSA06565,exFAT · PKG,"exFAT, PKG, unknown",01.000.000
 Duskfade,PPSA29264,unknown,unknown,01.006.000
 Dying Light 2 Stay Human,PPSA02261,FPKG · exFAT · Backport 4.xx,"FPKG, exFAT, APR-EMU, Backport 4.xx, RAR",01.090
 Dying Light 2 Stay Human Ultimate Edition,PPSA02262,exFAT · PKG · Backport,"Backport, PKG, Backport 4.xx, exFAT, APR-EMU, RAR",01.090
-Dying Light The Beast,PPSA24003,FPKG · PKG · Backport,"Backport, FPKG, APR-EMU, Backport 4.xx, PKG, 7z, unknown",01.007.001
+Dying Light The Beast Definitive Edition,PPSA24003,FPKG · PKG · Backport,"Backport, FPKG, APR-EMU, Backport 4.xx, PKG, 7z, unknown",01.007.001
 DYNASTY WARRIORS 3 Complete Edition Remastered,PPSA32935,Backport 4.xx,Backport 4.xx,01.001.000
 DYNASTY WARRIORS ORIGINS,PPSA15972,FPKG · exFAT · Backport,"7z, Backport, FPKG, exFAT, APR-EMU, Backport 4.xx, PKG",01.008
 EA SPORTS College Football 25,PPSA04184,exFAT · APR-EMU · Backport 4.xx,"exFAT, APR-EMU, Backport 4.xx, Backport 7.xx, RAR",01.026
@@ -609,7 +609,7 @@ Gothic Classic,PPSA26049,unknown,unknown,01.000.100
 Gran Turismo 7,PPSA01317,FPKG · PKG · Backport,"Backport, FPKG, APR-EMU, Backport 4.xx, Backport 5.xx, PKG",01.710
 Granblue Fantasy Relink,PPSA06954,FPKG · exFAT · Backport 4.xx,"FPKG, exFAT, PKG, APR-EMU, Backport 4.xx",02.000.006
 Granblue Fantasy Relink Special Edition,PPSA06955,exFAT · PKG · Backport,"Backport, PKG, 7z, exFAT, Backport 4.xx, unknown",01.003.002
-Granblue Fantasy Versus Rising,PPSA16603,FPKG · PKG · Backport,"7z, Backport, FPKG, APR-EMU, PKG",02.610.000
+Granblue Fantasy Versus Rising Legendary Edition,PPSA16603,FPKG · PKG · Backport,"Backport, 7z, FPKG, APR-EMU, PKG",02.610.000
 Grand Theft Auto 3 The Definitive Edition,PPSA03527,FPKG · exFAT,"exFAT, FPKG, PKG, unknown",01.007
 Grand Theft Auto IV Complete Edition (Unofficial Port),PPSA94004,exFAT,exFAT,01.000
 Grand Theft Auto San Andreas The Definitive Edition,PPSA03524,FPKG · FFPFSC,"exFAT, FPKG, FFPFSC, PKG, RAR, unknown",01.007
@@ -1167,6 +1167,7 @@ Ratchet & Clank Rift Apart,PPSA01474,FPKG · FFPFSC · Backport 4.xx,"exFAT, FPK
 Ratchet & Clank Size Matters,PPSA14431,FPKG · PKG · Backport,"Backport, FPKG, PKG, Backport 4.xx",01.000.002
 Ratshaker,PPSA29298,unknown,unknown,01.006.000
 Rayman 30th Anniversary Edition,PPSA33016,FPKG · PKG · Backport,"Backport, FPKG, PKG, Backport 4.xx",01.002.000
+Rayman Legends Retold Deluxe Edition,PPSA34056,Backport,Backport,01.000
 Re Re Ghosted,PPSA37049,unknown,unknown,01.000.000
 Ready or Not Deluxe Edition,PPSA18605,FPKG · exFAT · Backport,"7z, Backport, FPKG, exFAT, PKG, APR-EMU, Backport 4.xx",01.001.008
 Real Farm Premium Edition,PPSA03535,exFAT,"exFAT, unknown",01.000
@@ -1280,7 +1281,7 @@ Seeker My Shadow,PPSA12500,PKG · Backport 4.xx,"ZIP, Backport 4.xx, Backport 5.
 Sektori,PPSA27604,unknown,unknown,01.000.003
 Selfloss,PPSA21085,exFAT · Folder · Backport,"Backport, exFAT, Folder, RAR, Backport 4.xx, PKG, ZIP, Backport 5.xx",01.000
 Senuas Saga Hellblade 2,PPSA25991,FPKG · Folder · Backport,"Backport, FPKG, Folder, PKG, APR-EMU, unknown",01.002
-Serious Sam 4,PPSA03751,FPKG · Backport 4.xx,"FPKG, Backport 4.xx",01.000.001
+Serious Sam 4,PPSA03751,FPKG · exFAT · Backport 4.xx,"exFAT, FPKG, Backport 4.xx",01.000.001
 Serious Sam Siberian Mayhem,PPSA07020,FPKG · exFAT · Backport 4.xx,"exFAT, FPKG, APR-EMU, Backport 4.xx",01.000.002
 Session Skate Sim,PPSA06510,PKG · Backport,"Backport, PKG",01.000
 Severed Steel,PPSA05106,PKG,"unknown, PKG",01.000

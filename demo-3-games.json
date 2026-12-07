@@ -3,172 +3,157 @@
   "version": 1,
   "packages": [
     {
-      "titleId": "PPSA04354",
-      "title": "TOEM",
-      "version": "03.000.010",
-      "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_1/TOEM.webp",
-      "description": "Format: FPKG · exFAT · Backport\nTags: PPSA04354, v03.000.010, USA\nSize: 500 MB\nPassword: SuperPSX\nDUMP – Works on 4.xx and higherPS5 FPKG only works on 11.60 or below, use EXFAT if you are above\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
-      "downloadLinks": [
-        {
-          "name": "[GAME exFAT USA]",
-          "url": "https://link-vault.org/c/NpDf2r3c",
-          "group": "exFAT",
-          "version": "03.000.010",
-          "mirror": "Multihost",
-          "fileName": "[SuperPSX]-TOEM-PPSA04354-USA-(EXFAT)-PS5"
-        },
-        {
-          "name": "[FIX exFAT Dump BP]",
-          "url": "https://link-vault.org/c/08VbF4si#DataNodes",
-          "group": "exFAT · Dump",
-          "mirror": "Data",
-          "fileName": "TOEM (v03.000.010) – BP 4.xx – PPSA04354 - Dump"
-        },
-        {
-          "name": "[FIX FPKG BP 4.xx]",
-          "url": "https://link-vault.org/c/7StKbVRy#AkiraBox",
-          "group": "exFAT · Backport 4.xx",
-          "mirror": "Akia",
-          "fileName": "TOEM (v03.000.010) – BP 4.xx – PPSA04354 - FPKG"
-        },
-        {
-          "name": "[#01 FIX BP USA]",
-          "url": "https://link-vault.org/c/DPrTCxiv",
-          "group": "Backport",
-          "version": "03.000.010",
-          "mirror": "Multihost",
-          "fileName": "[SuperPSX]-TOEM-PPSA04354-USA-Game (v03.000.010) (Backport 4.xx+)-PS5"
-        },
-        {
-          "name": "[#02 FIX BP USA]",
-          "url": "https://link-vault.org/c/GKLB53qp",
-          "group": "Backport",
-          "version": "03.000.010",
-          "mirror": "Multihost",
-          "fileName": "[SuperPSX]-TOEM-PPSA04354-USA-Game (v03.000.010) (Backport 4.xx+)-(FPKG)-PS5"
-        }
-      ],
-      "sizeBytes": 556793856,
-      "downloadSource": "https://phoenixdl.com",
-      "source": [
-        "FPKG · exFAT · Backport"
-      ],
-      "fileFormat": [
-        "Backport",
-        "FPKG",
-        "Folder",
-        "PKG",
-        "APR-EMU",
-        "Backport 4.xx",
-        "exFAT"
-      ],
-      "_enrichedAt": "2026-11-19T05:12:46.113121+00:00",
-      "_rawgMatched": true,
-      "metadata": {
-        "rawgSlug": "toem",
-        "rawgName": "TOEM",
-        "rating": 4.06,
-        "metacritic": 79,
-        "released": "2021-09-16",
-        "genres": [
-          "Casual",
-          "Indie",
-          "Adventure"
-        ],
-        "rawgBackground": "https://media.rawg.io/media/games/1e5/1e59099701f55d861ae26905164156fa.jpg"
-      },
-      "formatLabel": "FPKG · exFAT · Backport"
-    },
-    {
-      "titleId": "PPSA03463",
-      "title": "Mighty Goose",
-      "version": "02.000.001",
-      "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_3/Mighty_Goose.avif",
-      "description": "Format: FPKG · exFAT\nTags: PPSA03463, v2.000.001, 4.xx, EUR\nSize: 224 MB\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
-      "downloadLinks": [
-        {
-          "name": "[GAME exFAT Dump]",
-          "url": "https://link-vault.org/c/6R3ukoS6#DataNodes",
-          "group": "exFAT · Dump",
-          "mirror": "Data",
-          "fileName": "Mighty Goose (v02.000.001) - PPSA03463 - Dump"
-        },
-        {
-          "name": "[GAME FPKG]",
-          "url": "https://link-vault.org/c/S6SQRRMK#AkiraBox",
-          "group": "exFAT",
-          "mirror": "Akia",
-          "fileName": "Mighty Goose (v02.000.001) - PPSA03463 - FPKG"
-        }
-      ],
-      "sizeBytes": 234881024,
-      "downloadSource": "https://phoenixdl.com",
-      "source": [
-        "FPKG · exFAT"
-      ],
-      "fileFormat": [
-        "exFAT",
-        "FPKG",
-        "APR-EMU"
-      ],
-      "_enrichedAt": "2026-11-19T05:12:27.377068+00:00",
-      "_rawgMatched": true,
-      "metadata": {
-        "rawgSlug": "mighty-goose",
-        "rawgName": "Mighty Goose",
-        "rating": 3.86,
-        "metacritic": 72,
-        "released": "2021-06-05",
-        "genres": [
-          "Platformer",
-          "Indie",
-          "Action"
-        ],
-        "rawgBackground": "https://media.rawg.io/media/screenshots/b76/b761b37e518d4578f1abffc7587e25bd.jpg"
-      },
-      "formatLabel": "FPKG · exFAT"
-    },
-    {
-      "titleId": "PPSA37001",
-      "title": "Is This Seat Taken?",
+      "titleId": "PPSA10240",
+      "title": "Stroke The Snake",
       "version": "01.000",
       "category": "game",
-      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_2/Is_This_Seat_Taken.jpg",
-      "description": "Format: FPKG · Folder · Backport\nTags: PPSA37001, v1.000, 4.xx, JPN\nSize: 480 MB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
+      "posterUrl": "https://raw.githubusercontent.com/Pippo26442999/decode-encode/refs/heads/main/Library%20Images/Library_Saves_1/Stroke_The_Snake.avif",
+      "description": "Format: exFAT · Backport\nTags: PPSA10240, v1.000, 4.xx, 5.xx, USA\nSize: 292 MB\nBP = Backport\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
       "downloadLinks": [
         {
-          "name": "[FIX FPKG BP 4.xx]",
-          "url": "https://link-vault.org/c/Wpk9JM2E#AkiraBox",
+          "name": "[GAME exFAT BP 4.xx 292 Mo]",
+          "url": "https://akirabox.com/wgWGq7xEQ34o/file",
           "group": "exFAT · Backport 4.xx",
           "mirror": "Akia",
-          "fileName": "Is This Seat Taken? (v01.000) - BP 4.xx - PPSA37001 - FPKG"
+          "fileName": "PPSA10240.exfat",
+          "sizeBytes": 306184192
         },
         {
-          "name": "[FIX exFAT Dump BP]",
-          "url": "https://link-vault.org/c/d-fRKM1c#DataNodes",
-          "group": "exFAT · Dump",
-          "mirror": "Data",
-          "fileName": "Is This Seat Taken? (v01.000) - BP 4.xx - PPSA37001 - Dump"
+          "name": "[GAME exFAT BP 4.xx 292 Mo]",
+          "url": "https://vikingfile.com/f/uyl0iqiQWG",
+          "group": "exFAT · Backport 4.xx",
+          "fileName": "PPSA10240.exfat",
+          "sizeBytes": 306184192,
+          "mirror": "Viki"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx 292 Mo]",
+          "url": "https://datanodes.to/nsz5al1349a3",
+          "group": "exFAT · Backport 4.xx",
+          "fileName": "PPSA10240.exfat",
+          "sizeBytes": 306184192,
+          "mirror": "Data"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx 292 Mo]",
+          "url": "https://filekeeper.net/li74mkxkud6k",
+          "group": "exFAT · Backport 4.xx",
+          "fileName": "PPSA10240.exfat",
+          "sizeBytes": 306184192,
+          "mirror": "Filek"
+        },
+        {
+          "name": "[GAME exFAT BP 4.xx]",
+          "url": "https://datavaults.co/22qqqzqerm8r",
+          "group": "exFAT · Backport 4.xx",
+          "fileName": "PPSA10240 exfat",
+          "mirror": "Vault"
+        },
+        {
+          "name": "[GAME exFAT BP USA]",
+          "url": "https://www.rootz.so/d/uNXJQ",
+          "group": "Standard",
+          "version": "01.000",
+          "region": "USA",
+          "editionId": "PPSA10240",
+          "fileName": "[DLPSGAME.COM]-01.000.000 PPSA10240.rar",
+          "mirror": "Rootz"
         }
       ],
-      "sizeBytes": 503316480,
+      "sizeBytes": 306184192,
       "downloadSource": "https://phoenixdl.com",
       "source": [
-        "FPKG · Folder · Backport"
+        "exFAT · Backport"
       ],
       "fileFormat": [
         "Backport",
-        "FPKG",
-        "Folder",
-        "PKG",
-        "APR-EMU",
-        "Backport 4.xx"
+        "exFAT",
+        "Backport 4.xx",
+        "unknown"
       ],
-      "_enrichedAt": "2026-11-29T05:12:58.092939+00:00",
+      "_enrichedAt": "2026-12-03T05:12:33.676914+00:00",
       "_rawgMatched": false,
-      "formatLabel": "FPKG · Folder · Backport"
+      "formatLabel": "exFAT · Backport"
+    },
+    {
+      "titleId": "PPSA03596",
+      "title": "Among Us",
+      "version": "1.0",
+      "category": "game",
+      "posterUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co6kqt.jpg",
+      "description": "Tags: PPSA03596, 9.xx, 8.xx\nSize: 550 MB\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
+      "downloadLinks": [
+        {
+          "name": "[GAME]",
+          "url": "https://vikingfile.com/f/KQdZ5Lh0hE",
+          "group": "Standard",
+          "fileName": "PPSA03596-[DLPSGAME.COM].rar",
+          "mirror": "Viki"
+        },
+        {
+          "name": "[FIX 210 Mo]",
+          "url": "https://akirabox.com/9QWmpgloXGEB/file",
+          "group": "Standard",
+          "fileName": "PPSA03596-[DLPSGAME.COM].rar",
+          "sizeBytes": 219687157,
+          "mirror": "Akia"
+        }
+      ],
+      "downloadSource": "https://phoenixdl.com",
+      "source": [
+        "PS5"
+      ],
+      "fileFormat": [
+        "unknown"
+      ],
+      "sizeBytes": 576716800,
+      "_enrichedAt": "2026-11-25T05:12:16.286074+00:00",
+      "_rawgMatched": true,
+      "metadata": {
+        "rawgSlug": "among-us",
+        "rawgName": "Among Us",
+        "rating": 3.83,
+        "metacritic": 82,
+        "released": "2018-07-25",
+        "genres": [
+          "Casual",
+          "Action",
+          "Simulation"
+        ],
+        "rawgBackground": "https://media.rawg.io/media/games/e74/e74458058b35e01c1ae3feeb39a3f724.jpg"
+      },
+      "_igdbEnrichedAt": "2026-06-28T21:35:19.199919+00:00",
+      "_igdbMatched": true
+    },
+    {
+      "titleId": "PPSA34959",
+      "title": "The King is Watching",
+      "version": "01.000.300",
+      "category": "game",
+      "posterUrl": "https://dlpsgame.com/wp-content/uploads/2026/10/17-gdb.jpg",
+      "description": "Format: PKG\nTags: PPSA34959, v01.000.300, USA\nSize: 500 MB\nPassword: SuperPSX\nWorks on 12.xx and higher\nGAME = le jeu · UPD = mise a jour · DLC = contenu additionnel · FIX = binaire a deposer",
+      "downloadLinks": [
+        {
+          "name": "[GAME PKG USA]",
+          "url": "https://link-vault.org/c/sNmOGzSL",
+          "group": "Standard",
+          "version": "01.000.300",
+          "mirror": "Multihost",
+          "fileName": "[SuperPSX]-The.King.is.Watching-PPSA34959-USA-Game (v01.000.300)-PS5"
+        }
+      ],
+      "downloadSource": "https://phoenixdl.com",
+      "source": [
+        "PKG"
+      ],
+      "fileFormat": [
+        "unknown",
+        "PKG"
+      ],
+      "sizeBytes": 524288000,
+      "_enrichedAt": "2026-12-03T05:12:56.983832+00:00",
+      "_rawgMatched": false,
+      "formatLabel": "PKG"
     }
   ]
 }
