@@ -289,7 +289,7 @@ Crimson Desert Enhanced,PPSA25286,FPKG · exFAT · Backport,"Backport, FPKG, exF
 Crimson Spires,PPSA03568,PKG,"unknown, PKG",01.003
 Cris Tales,PPSA02121,exFAT · PKG,"exFAT, APR-EMU, PKG, RAR",01.000
 Crisis Core Final Fantasy VII Reunion,PPSA07809,FPKG · exFAT · Backport,"Backport, FPKG, exFAT, PKG, APR-EMU, Backport 4.xx, RAR",01.004
-Crisol Theater of Idols,PPSA28603,unknown,unknown,1.0
+Crisol Theater of Idols,PPSA28603,Backport,"Backport, unknown",01.006
 Cronos The New Dawn,PPSA24096,FPKG · exFAT · Backport 4.xx,"exFAT, FPKG, Backport 4.xx, RAR, Backport 7.xx, PKG",01.010.000
 Crossfire Sierra Squad,PPSA13339,PKG · Backport 4.xx,"Backport 4.xx, PKG, unknown",01.008.001
 Crow Country,PPSA19068,FPKG · Backport 4.xx,"FPKG, Backport 4.xx, unknown",02.000.000
@@ -495,7 +495,7 @@ FANTASIAN Neo Dimension,PPSA22265,exFAT · PKG · Backport,"Backport, exFAT, APR
 Fantasy Life i The Girl Who Steals Time Deluxe Edition,PPSA27625,exFAT · Backport,"Backport, exFAT, RAR, Backport 4.xx, Backport 5.xx",01.000.000
 FAR Changing Tides,PPSA03766,FPKG · exFAT,"exFAT, FPKG",01.000.002
 Far Cry 6,PPSA01870,exFAT · PKG · Backport,"Backport, exFAT, APR-EMU, Backport 4.xx, PKG, RAR",01.000.013
-Farmagia,PPSA21484,unknown,unknown,01.000.001
+Farmagia Deluxe Edition,PPSA21484,Backport,"Backport, unknown",01.000.001
 Farming Simulator 22,PPSA02385,exFAT · PKG,"exFAT, PKG",01.070.000
 Farming Simulator 25,PPSA19644,FPKG · exFAT · Backport,"Backport, FPKG, exFAT, Folder, PKG, APR-EMU, Backport 4.xx, RAR",01.400.000
 Fast and Furious Arcade Edition,PPSA30138,exFAT · PKG · Backport,"Backport, exFAT, Backport 4.xx, PKG",01.001
@@ -946,6 +946,9 @@ Monster Hunter Wilds Premium Edition,PPSA07862,Backport,Backport,01.041
 Monster Jam Showdown,PPSA16159,Folder · Backport 4.xx,"Folder, ZIP, Backport 4.xx, Backport 5.xx",01.000
 Monster Jam Showdown,PPSA16160,exFAT · Folder · Backport,"Backport, exFAT, Folder, ZIP, Backport 4.xx, Backport 5.xx, RAR",01.012
 Monster Truck Championship,PPSA01902,PKG,PKG,01.000.001
+Monument Valley,PPSA27038,Backport,Backport,01.001
+Monument Valley 2,PPSA27039,Backport,Backport,01.001
+Monument Valley 3,PPSA28915,Backport,Backport,01.001
 Morbid The Lords of Ire,PPSA13524,exFAT · PKG · Backport,"Backport, exFAT, Backport 4.xx, PKG, ZIP, Backport 5.xx",01.400.100
 Mordhau,PPSA08087,PKG,"unknown, PKG",01.012.900
 Morkull Ragasts Rage,PPSA21605,unknown,unknown,01.002.000
@@ -1569,7 +1572,7 @@ The Last Stand Aftermath,PPSA04460,exFAT · APR-EMU,"exFAT, APR-EMU, RAR, unknow
 The Legend of Heroes Trails beyond the Horizon,PPSA26392,FPKG · Folder · Backport,"Backport, FPKG, Folder, PKG, APR-EMU, Backport 4.xx",01.006
 The Legend of Heroes Trails beyond The Horizon,PPSA26391,FPKG · Folder · Backport 4.xx,"FPKG, Folder, PKG, APR-EMU, Backport 4.xx",01.006.000
 The Legend of Heroes Trails From Zero,PPSA36136,unknown,unknown,01.005.005
-The Legend of Heroes Trails into Reverie,PPSA11307,unknown,unknown,01.005.000
+The Legend of Heroes Trails into Reverie Ultimate Edition,PPSA11307,Backport,"Backport, unknown",01.005.000
 The Legend of Heroes Trails of Cold Steel 3,PPSA17672,unknown,unknown,01.001.000
 The Legend of Heroes Trails of Cold Steel 4,PPSA17675,unknown,unknown,01.001.000
 The Legend of Heroes Trails through Daybreak 2 Ultimate Edition,PPSA24326,FPKG · Folder · Backport,"Backport, FPKG, Folder, PKG, APR-EMU, Backport 4.xx",01.002.000
